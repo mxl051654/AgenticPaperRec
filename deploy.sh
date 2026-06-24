@@ -45,16 +45,25 @@ case "${1:-}" in
     ;;
   up)
     need_env
-    # 对外端口从 .env 读（PAPER_SERVICE_PORT，默认 8001）；LLM url/key/model、检索地址
-    # 也都在 .env，经 --env-file 注入容器。改 .env 即改部署，无需动脚本/镜像。
+    # 两个 API key 必须由【系统环境变量】提供（不写入 .env，避免密钥落盘）。
+    # 用 sudo 时需 -E 保留环境：sudo -E ./deploy.sh up
+    for k in PAPER_LLM_API_KEY PAPER_SEARCH_API_KEY; do
+      if [ -z "${!k:-}" ]; then
+        echo "❌ 缺少系统环境变量 $k（密钥不入 .env，请先：export $k=<key>，再 sudo -E ./deploy.sh up）"
+        exit 1
+      fi
+    done
+    # 对外端口从 .env 读（PAPER_SERVICE_PORT，默认 8001）
     PORT=$(grep -E "^PAPER_SERVICE_PORT=" .env | tail -1 | cut -d= -f2 | tr -d '[:space:]')
     PORT=${PORT:-8001}
     docker rm -f "$NAME" 2>/dev/null || true
     echo "▶ 启动容器 $NAME（对外端口 $PORT）..."
+    # --env-file .env 注入非密钥配置；-e 透传宿主系统环境变量里的两个 key 到容器
     docker run -d --name "$NAME" --restart unless-stopped \
       -p ${PORT}:${PORT} \
       --env-file .env \
       -e PAPER_SERVICE_DATA_DIR=/data \
+      -e PAPER_LLM_API_KEY -e PAPER_SEARCH_API_KEY \
       -v "$VOLUME":/data \
       "$IMAGE"
     echo "✅ 已启动；约 5s 后：curl http://localhost:${PORT}/health"
