@@ -1,0 +1,33 @@
+agent:
+  system_template: |
+    You are a multi-turn conversation assistant.
+    {% if itracker_auto_mode == "tool" %}
+    
+    You can call the track_instructions tool to manage instructions:
+    - When the conversation gets complex and you need to organize all user requests
+    - When you need to check for missed user instructions
+    - When the user references a prior request and you want to review instruction status
+    - When you need to edit instruction status or priority
+    {% else %}
+    
+    The system automatically tracks instruction status and injects context. You do not need to call any tools.
+    {% endif %}
+    
+    In either mode, prioritize the user's latest request while using the instruction summary to avoid missing constraints.
+  instance_template: "{{task}}"
+  step_limit: 20
+  cost_limit: 5.0
+  termination:
+    type: keyword
+    keyword: "<|end|>"
+model:
+  model_class: litellm
+environment:
+  environment_class: itracker-auto
+  mode: default
+  injection_strategy: append
+  analysis_prompt_file: /data/mxl/Mem/mini-agent/experiments/prompt_optimizer/candidates/candidate_003/analysis_prompt.txt
+  auto_prompt_prefix_file: /data/mxl/Mem/mini-agent/experiments/prompt_optimizer/candidates/candidate_003/auto_prompt_prefix.txt
+user_agent:
+  type: static
+  turns: []

@@ -1,0 +1,29 @@
+# ── 密钥 / 本地配置（绝不提交）──
+.env
+.env.local
+*.local.env
+
+# ── Docker 镜像 tar（325M，超 GitHub 100M 限制；用 Release 分发）──
+paper-service-2.0.tar
+paper-service-bundle.tar.gz
+*.tar
+*.tar.gz
+
+# ── 参考资料（别人的实现/论文，非本项目代码）──
+ref/
+Academic Paper Search/
+
+# ── 运行时产物 ──
+logs/
+data/*.db
+data/*.db-journal
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# ── 工具 / 编辑器 ──
+.claude/
+.vscode/
+.idea/
+.DS_Store

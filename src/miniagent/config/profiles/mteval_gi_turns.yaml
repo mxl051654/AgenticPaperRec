@@ -1,0 +1,15 @@
+agent:
+  system_template: |
+    You are a helpful AI assistant. Engage in a natural conversation with the user.
+  instance_template: "{{task}}"
+  step_limit: 40
+  cost_limit: 4.0
+model:
+  model_class: litellm
+  tools: []
+environment:
+  environment_class: noop
+user_agent:
+  type: static
+  turns: []
+

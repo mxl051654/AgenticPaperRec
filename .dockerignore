@@ -1,0 +1,19 @@
+# 不打进镜像（减小体积 / 避免敏感信息）
+ref/
+Academic Paper Search/
+docs/
+logs/
+data/
+api_test/
+.claude/
+.git/
+__pycache__/
+*.pyc
+*.pyo
+*.pdf
+.env
+*.tar
+*.tar.gz
+README*.md
+DEPLOY.md
+.claude

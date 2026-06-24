@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paper Service · 个性化论文推荐</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f0f2f5;--sidebar:#1a1a2e;--sidebar-hover:#16213e;--sidebar-active:#0f3460;
+  --card:#fff;--primary:#6c5ce7;--primary-hover:#5b4cbd;--text:#2d3436;--text-light:#636e72;
+  --border:#e0e0e0;--success:#00b894;--warning:#ffa502;--error:#d63031;--radius:10px}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);display:flex;height:100vh;overflow:hidden}
+
+/* Sidebar */
+.sidebar{width:250px;min-width:250px;background:var(--sidebar);color:#fff;display:flex;flex-direction:column;transition:.3s}
+.sidebar-header{padding:20px;border-bottom:1px solid rgba(255,255,255,.1)}
+.sidebar-header h1{font-size:17px;font-weight:700}
+.sidebar-header h1 span{color:var(--primary)}
+.sidebar-header p{font-size:11px;color:rgba(255,255,255,.4);margin-top:4px}
+.user-area{padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.08);display:flex;align-items:center;gap:10px}
+.user-avatar{width:32px;height:32px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0}
+.user-info{flex:1;min-width:0}
+.user-name{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.user-sub{font-size:10px;color:rgba(255,255,255,.4)}
+.icon-btn{background:rgba(255,255,255,.08);border:none;color:#fff;width:28px;height:28px;border-radius:6px;cursor:pointer;font-size:13px}
+.icon-btn:hover{background:rgba(255,255,255,.18)}
+.sidebar-nav{flex:1;overflow-y:auto;padding:8px 0}
+.sidebar-nav::-webkit-scrollbar{width:6px}
+.sidebar-nav::-webkit-scrollbar-thumb{background:rgba(255,255,255,.15);border-radius:3px}
+.nav-section{padding:10px 20px 4px;font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:rgba(255,255,255,.3)}
+.nav-section.with-action{display:flex;justify-content:space-between;align-items:center}
+.nav-section .add-btn{color:var(--primary);cursor:pointer;font-size:16px;line-height:1;background:none;border:none}
+.nav-item{display:flex;align-items:center;gap:10px;padding:9px 20px;cursor:pointer;
+  font-size:13px;color:rgba(255,255,255,.65);transition:.2s;border-left:3px solid transparent}
+.nav-item:hover{background:var(--sidebar-hover);color:#fff}
+.nav-item.active{background:var(--sidebar-active);color:#fff;border-left-color:var(--primary)}
+.nav-icon{font-size:15px;width:18px;text-align:center}
+/* History session item */
+.sess-item{display:flex;align-items:center;gap:8px;padding:8px 12px 8px 20px;cursor:pointer;font-size:12px;
+  color:rgba(255,255,255,.6);transition:.15s;border-left:3px solid transparent}
+.sess-item:hover{background:var(--sidebar-hover);color:#fff}
+.sess-item.active{background:var(--sidebar-active);color:#fff;border-left-color:var(--primary)}
+.sess-title{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sess-del{opacity:0;background:none;border:none;color:rgba(255,255,255,.4);cursor:pointer;font-size:14px;padding:0 2px}
+.sess-item:hover .sess-del{opacity:1}
+.sess-del:hover{color:var(--error)}
+.empty-side{padding:14px 20px;font-size:11px;color:rgba(255,255,255,.3)}
+
+/* Main */
+.main{flex:1;overflow-y:auto;padding:22px 30px}
+.page{display:none}
+.page.active{display:block}
+.page-title{font-size:21px;font-weight:700;margin-bottom:18px;color:var(--text);display:flex;align-items:center;gap:10px}
+.page-title .sub{font-size:12px;color:var(--text-light);font-weight:400}
+
+/* Cards */
+.card{background:var(--card);border-radius:var(--radius);padding:18px 22px;box-shadow:0 1px 8px rgba(0,0,0,.06);margin-bottom:14px}
+.card-title{font-size:13px;font-weight:600;color:var(--text-light);margin-bottom:12px;display:flex;align-items:center;gap:6px}
+
+/* Form */
+.form-row{display:flex;gap:12px;margin-bottom:12px;flex-wrap:wrap;align-items:flex-end}
+.field{display:flex;flex-direction:column;gap:4px}
+.field label{font-size:12px;color:var(--text-light);font-weight:500}
+.field input,.field select,.field textarea{padding:8px 12px;border:1.5px solid var(--border);border-radius:6px;font-size:13px;background:#fff;font-family:inherit}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--primary);outline:none}
+.field textarea{resize:vertical;min-height:56px}
+.field-grow{flex:1;min-width:200px}
+.json-input{width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:6px;font-size:12px;font-family:"SF Mono",Monaco,Consolas,monospace;background:#fafafa;min-height:80px;resize:vertical}
+
+/* Buttons */
+.btn{padding:8px 18px;border:none;border-radius:6px;font-size:13px;font-weight:600;cursor:pointer;transition:.2s;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-hover)}
+.btn-primary:disabled{background:#b2bec3;cursor:not-allowed}
+.btn-danger{background:var(--error);color:#fff}
+.btn-danger:hover{background:#c0392b}
+.btn-outline{background:transparent;border:1.5px solid var(--border);color:var(--text)}
+.btn-outline:hover{border-color:var(--primary);color:var(--primary)}
+.btn-sm{padding:5px 11px;font-size:12px}
+
+/* Chat turns */
+.chat-turn{margin-bottom:14px}
+.turn-user{display:flex;justify-content:flex-end;margin-bottom:8px}
+.turn-user .bubble{background:var(--primary);color:#fff;padding:9px 14px;border-radius:14px 14px 4px 14px;max-width:78%;font-size:13px;line-height:1.6;white-space:pre-wrap}
+.turn-assistant{background:#fff;border-radius:10px;padding:14px 16px;box-shadow:0 1px 8px rgba(0,0,0,.06);border:1px solid var(--border)}
+.event{margin-bottom:8px;padding:8px 12px;border-radius:6px;font-size:13px;animation:fadeIn .3s}
+.event-thinking{background:#f0f4ff;border-left:3px solid #74b9ff}
+.event-tool-exec{background:#fff8e1;border-left:3px solid var(--warning)}
+.event-tool-res{background:#e8f5e9;border-left:3px solid var(--success)}
+.event-done{background:#ede7f6;border-left:3px solid var(--primary)}
+.event-error{background:#ffebee;border-left:3px solid var(--error);color:var(--error)}
+.event-label{font-size:11px;font-weight:600;margin-bottom:2px}
+.event-thinking .event-label{color:#0984e3}.event-tool-exec .event-label{color:#e17055}
+.event-tool-res .event-label{color:var(--success)}.event-done .event-label{color:var(--primary)}
+.event-tool-res pre{white-space:pre-wrap;word-break:break-all;max-height:260px;overflow-y:auto;font-size:12px;font-family:"SF Mono",Monaco,Consolas,monospace;line-height:1.5}
+/* Recommendation panel — normal flow, always kept as the LAST element in the chat list */
+.event-paperlist{background:#fff;border:1.5px solid var(--primary);border-radius:12px;padding:14px 16px;
+  animation:fadeIn .3s;box-shadow:0 2px 12px rgba(108,92,231,.15);margin-top:10px}
+.event-paperlist .event-label{color:var(--primary);font-size:14px;font-weight:700;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between}
+.event-paperlist .paper-list{display:flex;flex-direction:column;gap:8px;padding-right:4px}
+.event-paperlist.collapsed{max-height:42px}
+.event-paperlist.collapsed .paper-list{display:none}
+.event-paperlist .pl-count{display:inline-block;background:var(--primary);color:#fff;border-radius:10px;padding:0 8px;font-size:12px;margin-left:4px;min-width:20px;text-align:center}
+.event-paperlist .pl-toggle{cursor:pointer;font-size:16px;color:var(--text-light);padding:0 6px;user-select:none}
+.event-paperlist .pl-toggle:hover{color:var(--primary)}
+.paper-list{display:flex;flex-direction:column;gap:8px}
+.paper-card{display:flex;gap:12px;padding:10px 12px;background:linear-gradient(90deg,#f8f6ff,#fff);border-radius:8px;border-left:3px solid var(--primary);transition:.15s}
+.paper-card:hover{background:linear-gradient(90deg,#f0ecff,#faf8ff);transform:translateX(2px)}
+.paper-rank{font-size:18px;font-weight:800;color:var(--primary);min-width:34px;text-align:center;background:#ede7f6;border-radius:6px;height:fit-content;padding:2px 6px}
+.paper-body{flex:1;min-width:0}
+.paper-title{font-size:13px;font-weight:600;color:var(--text);line-height:1.4;margin-bottom:4px}
+.paper-meta{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--text-light)}
+.paper-stars{color:#ffa502;letter-spacing:-1px}
+.paper-reason{font-size:12px;color:#0984e3;margin-top:4px;background:#f0f4ff;padding:4px 8px;border-radius:4px}
+.paper-expand-toggle{font-size:11px;color:var(--primary);cursor:pointer;margin-top:4px;user-select:none}
+.paper-expand-toggle:hover{text-decoration:underline}
+.paper-expand{margin-top:6px;padding:8px 10px;background:#f5f7fb;border-radius:6px;font-size:12px;line-height:1.6}
+.paper-abstract{color:var(--text);white-space:pre-wrap}
+.paper-meta-full{margin-top:6px;color:var(--text-light);font-size:11px}
+.loading-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--primary);animation:pulse 1s infinite;margin-right:4px;vertical-align:middle}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.empty{color:#b2bec3;text-align:center;padding:36px;font-size:14px}
+
+/* Chat layout (recommend page): messages scroll on top, input pinned at bottom */
+/* recommend page uses flex layout ONLY when active. Without .active the #id
+   selector (specificity 100) would override .page{display:none} (10) and the
+   page would never hide — so every other page's content stacked beneath it. */
+#page-recommend.active{display:flex;flex-direction:column;height:calc(100vh - 44px)}
+.chat-scroll{flex:1;min-height:0;overflow-y:auto;padding:0 0 14px}
+.chat-bar{flex-shrink:0;background:#fff;border:1px solid var(--border);border-radius:12px;padding:12px 16px;
+  box-shadow:0 -2px 14px rgba(0,0,0,.05);position:sticky;bottom:0}
+.chat-bar textarea{width:100%;resize:none;min-height:56px;max-height:150px;border:1.5px solid var(--border);
+  border-radius:8px;padding:10px 12px;font-size:14px;font-family:inherit;line-height:1.5}
+.chat-bar textarea:focus{border-color:var(--primary);outline:none}
+.chat-options{display:flex;align-items:center;gap:16px;margin-top:10px;flex-wrap:wrap}
+.chat-options .opt{display:flex;align-items:center;gap:6px}
+.chat-options .opt label{font-size:11px;color:var(--text-light);font-weight:600;margin:0;white-space:nowrap}
+.chat-options .opt input,.chat-options .opt select{padding:5px 8px;border:1.5px solid var(--border);border-radius:6px;font-size:12px;background:#fff;font-family:inherit}
+.chat-options .opt input{width:60px}
+.chat-options .opt-grow{flex:1}
+#rec-persona-hint{font-size:11px;color:var(--text-light);margin-top:9px;padding-top:8px;border-top:1px dashed var(--border)}
+#rec-persona-hint:empty{display:none}
+
+/* Auth overlay */
+.auth-overlay{position:fixed;inset:0;background:rgba(26,26,46,.92);display:flex;align-items:center;justify-content:center;z-index:1000}
+.auth-card{background:#fff;border-radius:14px;padding:30px 34px;width:340px;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+.auth-card h2{font-size:20px;margin-bottom:6px}
+.auth-card p.sub{font-size:12px;color:var(--text-light);margin-bottom:20px}
+.auth-tabs{display:flex;gap:6px;margin-bottom:18px;background:#f0f2f5;border-radius:8px;padding:4px}
+.auth-tab{flex:1;padding:8px;text-align:center;font-size:13px;font-weight:600;cursor:pointer;border-radius:6px;color:var(--text-light)}
+.auth-tab.active{background:#fff;color:var(--primary);box-shadow:0 1px 4px rgba(0,0,0,.1)}
+.auth-field{margin-bottom:12px}
+.auth-field label{font-size:12px;color:var(--text-light);font-weight:500;display:block;margin-bottom:4px}
+.auth-field input{width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:6px;font-size:13px}
+.auth-field input:focus{border-color:var(--primary);outline:none}
+.auth-err{color:var(--error);font-size:12px;margin-top:8px;min-height:16px}
+.auth-hint{font-size:11px;margin-top:4px;min-height:14px;line-height:1.3}
+.auth-field input.invalid{border-color:var(--error)}
+.auth-field input.valid{border-color:var(--success)}
+.auth-rules{font-size:11px;color:var(--text-light);line-height:1.6;background:#f5f7fb;border-radius:6px;padding:8px 10px;margin-bottom:14px}
+.auth-rules b{color:var(--text)}
+.auth-card .btn{width:100%;justify-content:center;margin-top:6px}
+
+/* Personalization form */
+.perso-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 30px}
+.perso-group h3{font-size:14px;margin-bottom:12px;color:var(--text);padding-bottom:6px;border-bottom:2px solid var(--primary)}
+.pf-item{margin-bottom:14px}
+.pf-item label{font-size:12px;font-weight:600;color:var(--text);display:block;margin-bottom:3px}
+.pf-item .pf-help{font-size:11px;color:var(--text-light);margin-bottom:5px}
+.pf-item input[type=text],.pf-item select,.pf-item textarea{width:100%;padding:7px 10px;border:1.5px solid var(--border);border-radius:6px;font-size:13px;font-family:inherit}
+.pf-item textarea{min-height:48px;resize:vertical}
+.pf-item input:focus,.pf-item select:focus,.pf-item textarea:focus{border-color:var(--primary);outline:none}
+.pf-bool{display:flex;align-items:center;gap:8px}
+.pf-bool input{width:16px;height:16px;accent-color:var(--primary)}
+.pf-range{display:flex;align-items:center;gap:10px}
+.pf-range input[type=range]{flex:1;accent-color:var(--primary)}
+.pf-range .pf-val{font-size:12px;font-weight:600;color:var(--primary);min-width:34px;text-align:right}
+.pf-yr{display:flex;gap:8px;align-items:center}
+.pf-yr input{width:80px}
+.pf-actions{position:sticky;bottom:0;background:#fff;padding:12px 0;border-top:1px solid var(--border);display:flex;gap:10px;margin-top:8px}
+.badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:600}
+.badge-ok{background:#e8f5e9;color:var(--success)}.badge-err{background:#ffebee;color:var(--error)}
+
+/* generic results (test pages) */
+.result-block{background:#f8f9fa;border-radius:8px;padding:14px 16px;margin-bottom:10px;font-size:13px;border-left:3px solid var(--primary);animation:fadeIn .3s}
+.result-block h4{font-size:13px;color:var(--primary);margin-bottom:6px}
+.result-block pre{white-space:pre-wrap;word-break:break-all;max-height:300px;overflow-y:auto;font-size:12px;font-family:"SF Mono",Monaco,Consolas,monospace;line-height:1.5}
+.pill{padding:3px 11px;border-radius:14px;font-size:12px;border:1.5px solid var(--border);background:#fff;color:var(--text-light)}
+.latency{font-size:11px;color:var(--text-light);margin-top:4px}
+</style>
+</head>
+<body>
+
+<!-- ===== SIDEBAR ===== -->
+<div class="sidebar">
+  <div class="sidebar-header">
+    <h1>📚 Paper <span>Service</span></h1>
+    <p>个性化论文推荐 · 历史会话 · 偏好画像</p>
+  </div>
+
+  <div class="user-area" id="user-area"></div>
+
+  <div class="sidebar-nav">
+    <div class="nav-section">核心功能</div>
+    <div class="nav-item active" data-page="recommend" onclick="switchPage('recommend',this)">
+      <span class="nav-icon">🎯</span> 论文推荐
+    </div>
+    <div class="nav-item" data-page="personalization" onclick="switchPage('personalization',this)">
+      <span class="nav-icon">⚙️</span> 个性化配置
+    </div>
+
+    <div class="nav-section with-action">
+      <span>历史会话</span>
+      <button class="add-btn" title="新建会话" onclick="newSession(event)">＋</button>
+    </div>
+    <div id="history-list"></div>
+
+    <div class="nav-section">API 测试</div>
+    <div class="nav-item" data-page="test-search" onclick="switchPage('test-search',this)">
+      <span class="nav-icon">🔍</span> 知识检索 API
+    </div>
+    <div class="nav-item" data-page="test-fetch" onclick="switchPage('test-fetch',this)">
+      <span class="nav-icon">📄</span> 全文获取 API
+    </div>
+  </div>
+</div>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="main">
+
+<!-- ────────── PAGE: 论文推荐 (chat) ────────── -->
+<div class="page active" id="page-recommend">
+  <div class="page-title">🎯 论文推荐
+    <span class="sub" id="rec-session-label">未选择会话（匿名模式，不会保存历史）</span>
+  </div>
+
+  <!-- messages scroll area -->
+  <div class="chat-scroll" id="rec-output"><div class="empty">输入研究主题，或留空按你的偏好推荐。<br>登录后选择/新建会话，推荐会结合个性化画像并保存到历史。</div></div>
+
+  <!-- input bar pinned at bottom -->
+  <div class="chat-bar">
+    <textarea id="rec-query" placeholder="输入研究主题（如：最近三年LLM Agent方向的研究进展）；留空则按你的偏好推荐　·　Ctrl+Enter 发送"></textarea>
+    <div class="chat-options">
+      <div class="opt"><label>API 检索模式</label>
+        <select id="rec-mode">
+          <option value="keyword">keyword (关键词/BM25)</option>
+          <option value="semantic">semantic (语义向量)</option>
+          <option value="hybrid" selected>hybrid (混合)</option>
+        </select>
+      </div>
+      <div class="opt"><label>Rerank 重排</label>
+        <select id="rec-rerank">
+          <option value="false" selected>关闭 (快)</option>
+          <option value="true">开启 (精排·较慢)</option>
+        </select>
+      </div>
+      <div class="opt"><label>推荐论文数 Top N</label><input type="number" id="rec-topn" value="10" min="1" max="30"></div>
+      <div class="opt-grow"></div>
+      <button class="btn btn-primary" id="rec-go" onclick="doRecommend()">🔍 推荐论文</button>
+      <button class="btn btn-danger" id="rec-stop" onclick="stopRecommend()" style="display:none">⏹ 停止</button>
+    </div>
+    <div id="rec-persona-hint"></div>
+  </div>
+</div>
+
+<!-- ────────── PAGE: 个性化配置 ────────── -->
+<div class="page" id="page-personalization">
+  <div class="page-title">⚙️ 个性化配置
+    <span class="sub">用户画像 (user_profile) + 个性化检索配置 (personalization_config)</span>
+  </div>
+  <div class="card">
+    <div class="card-title">🤖 AI 自动总结画像</div>
+    <div style="font-size:12px;color:var(--text-light);margin-bottom:10px">基于你的历史对话，让模型自主归纳默认的用户画像（user_profile）。</div>
+    <button class="btn btn-primary" id="summarize-btn" onclick="summarizeProfile()">🤖 从历史会话自动总结画像</button>
+    <span id="summarize-status" style="font-size:12px;margin-left:10px"></span>
+  </div>
+  <div class="card">
+    <div class="perso-grid" id="perso-form"><div class="empty">加载中…</div></div>
+    <div class="pf-actions">
+      <button class="btn btn-primary" onclick="savePersonalization()">💾 保存配置</button>
+      <button class="btn btn-outline" onclick="loadPersonalization()">↺ 重新载入</button>
+      <button class="btn btn-outline" onclick="resetPersonalization()">↩ 恢复默认</button>
+      <span id="perso-status" style="font-size:12px;margin-left:auto;align-self:center"></span>
+    </div>
+  </div>
+</div>
+
+<!-- ────────── PAGE: 知识检索 API 测试 ────────── -->
+<div class="page" id="page-test-search">
+  <div class="page-title">🔍 知识检索 API — searchKnowledgeChunks</div>
+  <div class="card">
+    <div class="card-title">请求参数</div>
+    <div class="form-row"><div class="field field-grow">
+      <label>query <span style="color:#999">(必填)</span></label>
+      <input type="text" id="ts-query" value="深度学习在医学影像中的应用">
+    </div></div>
+    <div class="form-row">
+      <div class="field"><label>collection</label><select id="ts-collection">
+        <option value="journal" selected>journal</option><option value="conference">conference</option>
+        <option value="thesis">thesis</option><option value="report">report</option>
+        <option value="patent">patent</option><option value="standard">standard</option>
+        <option value="techupdates">techupdates</option>
+      </select></div>
+      <div class="field"><label>retrieval_mode</label><select id="ts-mode">
+        <option value="" selected>auto</option><option value="keyword">keyword</option>
+        <option value="semantic">semantic</option><option value="hybrid">hybrid</option>
+      </select></div>
+      <div class="field"><label>top_k</label><input type="number" id="ts-topk" value="10" min="1" max="100" style="width:70px"></div>
+      <div class="field"><label>score_threshold</label><input type="number" id="ts-score" value="0.0" min="0" max="1" step="0.1" style="width:70px"></div>
+      <div class="field"><label>enable_rerank</label><select id="ts-rerank"><option value="false" selected>false</option><option value="true">true</option></select></div>
+    </div>
+    <div class="form-row">
+      <div class="field"><label>年份范围</label><div style="display:flex;gap:4px;align-items:center">
+        <input type="number" id="ts-year-from" placeholder="from" style="width:72px" value="2023">
+        <span style="color:#999">—</span>
+        <input type="number" id="ts-year-to" placeholder="to" style="width:72px" value="2026">
+      </div></div>
+      <div class="field field-grow"><label>keywords 过滤</label><input type="text" id="ts-keywords" placeholder='逗号分隔'></div>
+    </div>
+    <div class="form-row"><div class="field field-grow">
+      <label>额外 filters (JSON, 可选)</label>
+      <textarea id="ts-extra-filters" class="json-input" rows="2" placeholder='{"authors":["张三"],"domain":["人工智能"]}'></textarea>
+    </div></div>
+    <div class="form-row">
+      <button class="btn btn-primary" onclick="doTestSearch()">🚀 发送请求</button>
+      <button class="btn btn-outline" onclick="fillSearchDemo('journal')">📋 期刊 Demo</button>
+      <button class="btn btn-outline" onclick="fillSearchDemo('conference')">📋 会议 Demo</button>
+      <button class="btn btn-outline" onclick="fillSearchDemo('techupdates')">📋 科技动态 Demo</button>
+    </div>
+  </div>
+  <div class="card"><div class="card-title">请求体 Preview</div>
+    <pre id="ts-preview" style="background:#f5f5f5;padding:12px;border-radius:6px;font-size:12px;font-family:monospace;max-height:200px;overflow-y:auto"></pre></div>
+  <div class="card"><div class="card-title">响应结果</div><div id="ts-output"><div class="empty">点击发送请求查看结果</div></div></div>
+</div>
+
+<!-- ────────── PAGE: 全文获取 API 测试 ────────── -->
+<div class="page" id="page-test-fetch">
+  <div class="page-title">📄 全文获取 API — fetchPaperInfo</div>
+  <div class="card">
+    <div class="card-title">请求参数</div>
+    <div class="form-row">
+      <div class="field"><label>collection <span style="color:#999">(必填)</span></label><select id="tf-collection">
+        <option value="journal" selected>journal</option><option value="conference">conference</option>
+        <option value="thesis">thesis</option><option value="report">report</option>
+        <option value="patent">patent</option><option value="standard">standard</option>
+        <option value="techupdates">techupdates</option>
+      </select></div>
+      <div class="field field-grow"><label>doc_id <span style="color:#999">(必填)</span></label><input type="text" id="tf-docid" placeholder="QKLW_xxxx..." style="min-width:300px"></div>
+    </div>
+    <div class="form-row">
+      <button class="btn btn-primary" onclick="doTestFetch()">🚀 获取全文</button>
+      <button class="btn btn-outline" onclick="clearFetch()">清空</button>
+    </div>
+  </div>
+  <div class="card"><div class="card-title">全文内容</div><div id="tf-output"><div class="empty">输入 doc_id 后点击获取</div></div></div>
+</div>
+
+</div><!-- /main -->
+
+<!-- ===== AUTH OVERLAY ===== -->
+<div class="auth-overlay" id="auth-overlay">
+  <div class="auth-card">
+    <h2>📚 Paper Service</h2>
+    <p class="sub">登录或注册以开启个性化论文推荐、历史会话与偏好画像</p>
+    <div class="auth-tabs">
+      <div class="auth-tab active" onclick="setAuthTab('login')">登录</div>
+      <div class="auth-tab" onclick="setAuthTab('register')">注册</div>
+    </div>
+    <div class="auth-rules">注册/登录约束：<br><b>用户名</b>：3–32 位，仅字母 / 数字 / 下划线<br><b>密码</b>：至少 6 位</div>
+    <div class="auth-field"><label>用户名</label><input id="auth-username" placeholder="3-32 位字母/数字/下划线" autocomplete="username" maxlength="32">
+      <div class="auth-hint" id="auth-username-hint"></div></div>
+    <div class="auth-field"><label>密码</label><input id="auth-password" type="password" placeholder="至少 6 位" autocomplete="current-password">
+      <div class="auth-hint" id="auth-password-hint"></div></div>
+    <div class="auth-err" id="auth-err"></div>
+    <button class="btn btn-primary" id="auth-submit" onclick="submitAuth()">登录</button>
+  </div>
+</div>
+
+<script>
+// ════════════════════════ AUTH & API ════════════════════════
+const TOKEN_KEY='ps_token', USER_KEY='ps_user';
+let currentUser=null, authMode='login';
+
+function getToken(){return localStorage.getItem(TOKEN_KEY)}
+function setToken(t,u){localStorage.setItem(TOKEN_KEY,t);if(u)localStorage.setItem(USER_KEY,JSON.stringify(u))}
+function clearAuth(){localStorage.removeItem(TOKEN_KEY);localStorage.removeItem(USER_KEY)}
+
+async function api(path,{method='GET',body,auth=true}={}){
+  const headers={'Content-Type':'application/json'};
+  if(auth&&getToken())headers['Authorization']='Bearer '+getToken();
+  const res=await fetch(path,{method,headers,body:body?JSON.stringify(body):undefined});
+  if(res.status===401){clearAuth();showAuthOverlay();throw new Error('未登录')}
+  const txt=await res.text();
+  let data;try{data=txt?JSON.parse(txt):{}}catch(e){data={raw:txt}}
+  if(!res.ok)throw new Error(readableError(data,res.status));
+  return data;
+}
+
+// Turn a FastAPI error body into a human-readable string (fixes "[object Object]")
+function readableError(data,status){
+  if(!data)return 'HTTP '+status;
+  const CN={username:'用户名',password:'密码',title:'标题',query:'查询'};
+  if(typeof data.detail==='string')return data.detail;          // our HTTPException strings
+  if(Array.isArray(data.detail)){                                // 422 validation errors
+    return data.detail.map(e=>{
+      const f=e.loc?e.loc[e.loc.length-1]:'';
+      const label=CN[f]||f;
+      let msg=e.msg||'';
+      // localize the two most common cases
+      if(/at least.*characters/i.test(msg))msg=label+'至少 '+(e.ctx&&e.ctx.min_length||3)+' 个字符';
+      else if(/at most.*characters/i.test(msg))msg=label+'最多 '+(e.ctx&&e.ctx.max_length||32)+' 个字符';
+      else msg=label+': '+msg;
+      return msg;
+    }).join('；');
+  }
+  return data.msg||data.detail||('HTTP '+status);
+}
+
+function showAuthOverlay(){document.getElementById('auth-overlay').style.display='flex'}
+function hideAuthOverlay(){document.getElementById('auth-overlay').style.display='none'}
+function setAuthTab(m){authMode=m;document.querySelectorAll('.auth-tab').forEach((t,i)=>t.classList.toggle('active',['login','register'][i]===m));document.getElementById('auth-submit').textContent=m==='login'?'登录':'注册并登录';document.getElementById('auth-err').textContent='';authValidate();}
+
+async function submitAuth(){
+  const username=document.getElementById('auth-username').value.trim();
+  const password=document.getElementById('auth-password').value;
+  const errEl=document.getElementById('auth-err');
+  errEl.textContent='';
+  // Final guard (Enter key can bypass the disabled button)
+  const why=authWhyInvalid(username,password);
+  if(why){errEl.textContent='未满足约束：'+why;return;}
+  try{
+    const ep=authMode==='login'?'/api/v1/auth/login':'/api/v1/auth/register';
+    const data=await api(ep,{method:'POST',body:{username,password},auth:false});
+    setToken(data.token,{id:data.id,username:data.username});
+    currentUser=data;
+    hideAuthOverlay();onLoggedIn();
+  }catch(e){errEl.textContent=e.message;}
+}
+
+// Live constraint validation for the auth form
+function authWhyInvalid(u,p){
+  const bad=[];
+  if(u.length<3)bad.push('用户名至少 3 个字符');
+  else if(u.length>32)bad.push('用户名最多 32 个字符');
+  else if(!/^[A-Za-z0-9_]+$/.test(u))bad.push('用户名仅允许字母/数字/下划线');
+  if(p.length<6)bad.push('密码至少 6 位');
+  return bad.join('；');
+}
+function authValidate(){
+  const uEl=document.getElementById('auth-username'),pEl=document.getElementById('auth-password');
+  const u=uEl.value.trim(),p=pEl.value;
+  const uh=document.getElementById('auth-username-hint'),ph=document.getElementById('auth-password-hint');
+  const set=(el,hintEl,val,ok,emptyMsg)=>{
+    el.classList.remove('valid','invalid');
+    if(!val){hintEl.textContent=emptyMsg||'';hintEl.style.color='var(--text-light)';return false;}
+    el.classList.add(ok?'valid':'invalid');
+    hintEl.style.color=ok?'var(--success)':'var(--error)';
+    return ok;
+  };
+  let uok=false,pok=false;
+  if(!u){uEl.classList.remove('valid','invalid');uh.textContent='请输入 3-32 位用户名';uh.style.color='var(--text-light)';}
+  else if(u.length<3){uok=set(uEl,uh,u,false);uh.textContent='✗ 至少 3 个字符（当前 '+u.length+'）';}
+  else if(u.length>32){uok=set(uEl,uh,u,false);uh.textContent='✗ 最多 32 个字符';}
+  else if(!/^[A-Za-z0-9_]+$/.test(u)){uok=set(uEl,uh,u,false);uh.textContent='✗ 仅允许字母/数字/下划线';}
+  else{uok=set(uEl,uh,u,true);uh.textContent='✓ 用户名格式正确';}
+  if(!p){pEl.classList.remove('valid','invalid');ph.textContent='请输入至少 6 位密码';ph.style.color='var(--text-light)';}
+  else if(p.length<6){pok=set(pEl,ph,p,false);ph.textContent='✗ 至少 6 位（当前 '+p.length+' 位）';}
+  else{pok=set(pEl,ph,p,true);ph.textContent='✓ 密码长度合格';}
+  const btn=document.getElementById('auth-submit');
+  btn.disabled=!(uok&&pok);
+  btn.title=(!uok||!pok)?('未满足约束：'+authWhyInvalid(u,p)):'';
+}
+
+function logout(){clearAuth();currentUser=null;location.reload();}
+
+async function bootstrap(){
+  const saved=localStorage.getItem(USER_KEY);
+  if(getToken()&&saved){
+    try{const me=await api('/api/v1/auth/me');currentUser=me;hideAuthOverlay();onLoggedIn();return;}catch(e){clearAuth();}
+  }
+  showAuthOverlay();
+}
+
+function onLoggedIn(){
+  renderUserArea();
+  loadSessions();
+  loadPersonalization();
+  // auto-pick first session for the recommend page
+}
+
+function renderUserArea(){
+  const u=currentUser||JSON.parse(localStorage.getItem(USER_KEY)||'null');
+  if(!u){document.getElementById('user-area').innerHTML='';return;}
+  document.getElementById('user-area').innerHTML=`
+    <div class="user-avatar">${esc(u.username[0].toUpperCase())}</div>
+    <div class="user-info"><div class="user-name">${esc(u.username)}</div><div class="user-sub">已登录</div></div>
+    <button class="icon-btn" title="退出登录" onclick="logout()">⏻</button>`;
+}
+
+// ════════════════════════ NAVIGATION ════════════════════════
+function switchPage(id,el){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  if(el)el.classList.add('active');
+  if(id==='personalization')loadPersonalization();
+  if(id==='test-search')updateSearchPreview();
+}
+// Allow nav clicks from anywhere (e.g. fillFetch)
+document.querySelectorAll('.nav-item').forEach(n=>n.addEventListener('click',()=>switchPage(n.dataset.page,n)));
+
+// ════════════════════════ SESSIONS / HISTORY ════════════════════════
+let sessions=[],currentSessionId=null;
+
+async function loadSessions(){
+  try{sessions=await api('/api/v1/sessions');renderSessions();}
+  catch(e){document.getElementById('history-list').innerHTML='<div class="empty-side">加载失败</div>';}
+}
+function renderSessions(){
+  const el=document.getElementById('history-list');
+  if(!sessions.length){el.innerHTML='<div class="empty-side">暂无历史会话<br>点击 ＋ 新建</div>';return;}
+  el.innerHTML=sessions.map(s=>`
+    <div class="sess-item ${s.id===currentSessionId?'active':''}" onclick="selectSession('${s.id}')" title="${esc(s.title)}">
+      <span style="opacity:.6">💬</span>
+      <span class="sess-title">${esc(s.title)}</span>
+      <button class="sess-del" title="删除" onclick="deleteSession(event,'${s.id}')">×</button>
+    </div>`).join('');
+}
+async function newSession(e){
+  if(e)e.stopPropagation();
+  try{const s=await api('/api/v1/sessions',{method:'POST',body:{title:'新会话'}});sessions.unshift(s);
+    currentSessionId=s.id;renderSessions();onSessionChanged();clearChat();
+    switchPage('recommend',document.querySelector('.nav-item[data-page=recommend]'));
+  }catch(err){alert('新建会话失败: '+err.message);}
+}
+async function selectSession(id){
+  currentSessionId=id;renderSessions();
+  try{
+    const data=await api('/api/v1/sessions/'+id);
+    renderSessionMessages(data.messages||[]);
+    onSessionChanged();
+    switchPage('recommend',document.querySelector('.nav-item[data-page=recommend]'));
+  }catch(e){alert('加载会话失败: '+e.message);}
+}
+async function deleteSession(e,id){
+  e.stopPropagation();
+  if(!confirm('删除该会话及其全部历史？'))return;
+  try{await api('/api/v1/sessions/'+id,{method:'DELETE'});
+    sessions=sessions.filter(s=>s.id!==id);
+    if(currentSessionId===id){currentSessionId=null;clearChat();onSessionChanged();}
+    renderSessions();
+  }catch(err){alert('删除失败: '+err.message);}
+}
+function onSessionChanged(){
+  const lab=document.getElementById('rec-session-label');
+  const cur=sessions.find(s=>s.id===currentSessionId);
+  if(cur)lab.textContent='会话：'+cur.title+'  ·  推荐将保存到该会话并应用个性化画像';
+  else lab.textContent='未选择会话（匿名模式，不会保存历史）';
+  renderPersonaHint();
+}
+function clearChat(){document.getElementById('rec-output').innerHTML='<div class="empty">输入查询后点击推荐。</div>';}
+
+// Render restored history as static turns
+function renderSessionMessages(msgs){
+  const out=document.getElementById('rec-output');out.innerHTML='';
+  if(!msgs.length){out.innerHTML='<div class="empty">该会话暂无消息</div>';return;}
+  msgs.forEach(m=>{
+    if(m.role==='user'){appendUserTurn(m.content);}
+    else if(m.role==='assistant'){renderAssistantStatic(out,m.content);}
+  });
+}
+function appendUserTurn(text){
+  const out=document.getElementById('rec-output');
+  const turn=document.createElement('div');turn.className='chat-turn';
+  turn.innerHTML=`<div class="turn-user"><div class="bubble">${esc(text)}</div></div>`;
+  out.appendChild(turn);return turn;
+}
+
+// ════════════════════════ RECOMMEND (chat + SSE) ════════════════════════
+let recController=null;
+
+async function renderPersonaHint(){
+  const el=document.getElementById('rec-persona-hint');el.textContent='';
+  if(!currentSessionId)return;
+  try{
+    const p=await api('/api/v1/users/me/personalization');
+    const pr=p.profile||{};const bits=[];
+    if(pr.research_interests?.length)bits.push('兴趣: '+pr.research_interests.join('/'));
+    if(pr.preferred_methods?.length)bits.push('方法: '+pr.preferred_methods.join('/'));
+    if(pr.negative_preferences?.length)bits.push('排除: '+pr.negative_preferences.join('/'));
+    el.innerHTML='🧑 当前画像 → '+(bits.length?esc(bits.join(' ｜ ')):'<i>空（可在「个性化配置」填写或AI总结）</i>');
+  }catch(e){}
+}
+
+function doRecommend(){
+  const query=document.getElementById('rec-query').value.trim();
+  const mode=document.getElementById('rec-mode').value;
+  const rerank=document.getElementById('rec-rerank').value==='true';
+  const topN=+document.getElementById('rec-topn').value||10;
+  const out=document.getElementById('rec-output');
+
+  // Empty query → recommend by profile (needs login + configured profile).
+  const byProfile=!query;
+  if(byProfile && !getToken()){addErrorTurn('按偏好推荐需要先登录，并在「个性化配置」中设置研究兴趣。');return;}
+
+  // user turn bubble (readable label when query is empty); clear input after send
+  appendUserTurn(byProfile?'（按我的偏好推荐）':query);
+  if(!byProfile)document.getElementById('rec-query').value='';
+  // assistant turn container (live)
+  const aTurn=document.createElement('div');aTurn.className='turn-assistant';aTurn.dataset.live='1';
+  out.appendChild(aTurn);
+
+  document.getElementById('rec-go').disabled=true;
+  document.getElementById('rec-stop').style.display='inline-flex';
+  recController=new AbortController();
+
+  const payload={query,retrieval_mode:mode,enable_rerank:rerank,top_n:topN,stream:true};
+  if(currentSessionId)payload.session_id=currentSessionId;
+
+  fetch('/api/v1/recommend',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+getToken()},
+    body:JSON.stringify(payload),signal:recController.signal})
+    .then(resp=>{const reader=resp.body.getReader();const dec=new TextDecoder();let buf='';
+      function read(){reader.read().then(({done,value})=>{
+        if(done){finishRec();return;}
+        buf+=dec.decode(value,{stream:true});const lines=buf.split('\n');buf=lines.pop();
+        for(const line of lines){
+          if(!line.startsWith('data: '))continue;const d=line.slice(6).trim();
+          if(d==='[DONE]'){finishRec();return;}
+          try{handleRecEvent(JSON.parse(d),aTurn);}catch(e){}
+        }
+        read();
+      }).catch(e=>{if(e.name!=='AbortError')addEvent(aTurn,'error','连接错误');finishRec();});}
+      read();
+    }).catch(e=>{if(e.name!=='AbortError')addEvent(aTurn,'error','请求失败');finishRec();});
+}
+
+function handleRecEvent(ev,aTurn){
+  switch(ev.type){
+    case 'session_start':addEvent(aTurn,'info',`会话 ${ev.session_id}`);break;
+    case 'thinking':{
+      let t=aTurn.querySelector('.live-thinking');
+      if(!t){t=document.createElement('div');t.className='event event-thinking live-thinking';
+        t.innerHTML='<div class="event-label"><span class="loading-dot"></span>🤔 推理中</div><div class="lc"></div>';aTurn.appendChild(t);}
+      t.querySelector('.lc').textContent+=ev.content;pinPaperBoxToEnd(aTurn);break;
+    }
+    case 'tool_executing':{
+      finalizeThinking(aTurn);
+      const args=Object.entries(ev.args||{}).map(([k,v])=>`${k}=${JSON.stringify(v)}`).join(', ');
+      addEvent(aTurn,'tool-exec',`<span class="loading-dot"></span>🔍 搜索: ${esc(ev.tool)}(${esc(args)})`);break;
+    }
+    case 'tool_result':{
+      const execs=aTurn.querySelectorAll('.event-tool-exec');const last=execs[execs.length-1];
+      if(last)last.querySelector('.event-label').innerHTML=`✅ ${esc(ev.tool)} 完成`;
+      const d=document.createElement('div');d.className='event event-tool-res';
+      d.innerHTML=`<details><summary class="event-label">${ev.returncode===0?'✅':'❌'} 检索原始结果 (rc=${ev.returncode})</summary><pre>${esc(ev.output)}</pre></details>`;
+      aTurn.appendChild(d);pinPaperBoxToEnd(aTurn);d.scrollIntoView({behavior:'smooth',block:'end'});break;
+    }
+    case 'status':{
+      // round phase marker (🔍 检索中 / 🧹 过滤中 / ✅ 充分 …)
+      addEvent(aTurn,'tool-exec',`<span class="loading-dot"></span>${esc(ev.content||'')}`);break;
+    }
+    case 'filtered_papers':{
+      appendFilteredPapers(aTurn,ev);break;
+    }
+    case 'done':{
+      finalizeThinking(aTurn);
+      // papers were streamed incrementally via filtered_papers events — no
+      // final text list to parse. Just mark completion (and note if empty).
+      aTurn.querySelectorAll('[data-temp="1"]').forEach(n=>n.remove());
+      const hasList=aTurn.querySelector('.event-paperlist');
+      const d=document.createElement('div');d.className='event event-done';
+      d.innerHTML=`<div class="event-label">${hasList?'✅ 推荐完成':'⚠️ 未找到相关论文'}</div>`;
+      aTurn.appendChild(d);pinPaperBoxToEnd(aTurn);d.scrollIntoView({behavior:'smooth',block:'end'});
+      if(currentSessionId)loadSessions();
+      break;
+    }
+    case 'error':finalizeThinking(aTurn);addEvent(aTurn,'error',`⚠️ ${esc(ev.message)}`);break;
+  }
+}
+function finalizeThinking(aTurn){const t=aTurn.querySelector('.live-thinking');if(t){t.querySelector('.event-label').innerHTML='🤔 推理';t.classList.remove('live-thinking');}}
+function stopRecommend(){if(recController){recController.abort();recController=null;}finishRec();}
+function finishRec(){document.getElementById('rec-go').disabled=false;document.getElementById('rec-stop').style.display='none';}
+function addEvent(aTurn,cls,html){const d=document.createElement('div');d.className='event event-'+cls;d.innerHTML=html;aTurn.appendChild(d);pinPaperBoxToEnd(aTurn);d.scrollIntoView({behavior:'smooth',block:'end'});}
+// Keep the recommendation paper box as the LAST element in the turn's list,
+// so streaming events (thinking/tool) never push it up — it always sits at the bottom.
+function pinPaperBoxToEnd(aTurn){
+  const box=aTurn.querySelector('.event-paperlist');
+  if(box&&box!==aTurn.lastChild)aTurn.appendChild(box);
+}
+// Standalone error turn (e.g. empty-query without a profile)
+function addErrorTurn(msg){const out=document.getElementById('rec-output');const t=document.createElement('div');t.className='turn-assistant';t.innerHTML='<div class="event event-error"><div class="event-label">⚠️ 无法推荐</div>'+esc(msg)+'</div>';out.appendChild(t);t.scrollIntoView({behavior:'smooth',block:'end'});}
+
+// Render a stored assistant submission (history) — no live events
+function renderAssistantStatic(out,text){
+  const aTurn=document.createElement('div');aTurn.className='turn-assistant';
+  const sub=(text||'').replace(/\[DONE\]\s*$/,'').trim();
+  const parsed=parsePaperList(sub);
+  const d=document.createElement('div');d.className='event event-done';
+  d.innerHTML=`<div class="event-label">📋 分析总结</div><div style="white-space:pre-wrap;line-height:1.8">${esc(parsed.analysis)}</div>`;
+  aTurn.appendChild(d);
+  if(parsed.papers.length)renderPaperList(aTurn,parsed.papers);
+  out.appendChild(aTurn);
+}
+
+// ── paper list parsing (kept from original) ──
+function parsePaperList(text){
+  const markers=[/^##\s*推荐论文[^\n]*$/m,/^推荐论文[^\n]*$/m,/^(#+\s*)?(Top\s*\d+[^\n]*)$/m];
+  let splitIdx=-1;for(const re of markers){const m=text.match(re);if(m&&m.index!==undefined){splitIdx=m.index;break;}}
+  let analysis=text,listText='';if(splitIdx>=0){analysis=text.slice(0,splitIdx).trim();listText=text.slice(splitIdx);}
+  const papers=[],lines=listText.split('\n');let cur=null;
+  for(let i=0;i<lines.length;i++){
+    const m=lines[i].match(/^\s*(\d+)[.、)]\s*(.+)/);
+    if(m){if(cur)papers.push(cur);const rank=parseInt(m[1]);const cleaned=m[2].replace(/\*\*/g,'').replace(/\*/g,'');
+      const parts=cleaned.split('|').map(s=>s.trim());let title='',authors='',year='',venue='',stars='';
+      const starMatch=cleaned.match(/相关度[:：]\s*([★☆]+)/);if(starMatch)stars=starMatch[1];
+      if(parts.length>=2){const stripLabel=s=>s.replace(/^(标题|作者|年份|期刊|会议|期刊\/会议|来源|相关度)[:：]/,'').trim();
+        title=stripLabel(parts[0]).replace(/[【】\[\]]/g,'').trim();
+        const yrPart=parts.find(p=>/(\d{4})/.test(p));year=yrPart?(yrPart.match(/(\d{4})/)||[])[1]||'':'';
+        authors=parts.slice(1).map(stripLabel).find(p=>!/^\d{4}$/.test(p.replace(/[^\d]/g,''))&&p&&!/期刊|会议|学位|report/i.test(p))||'';
+        authors=stripLabel(authors).replace(/[【】\[\]]/g,'').trim();
+        const venuePart=parts.find(p=>/期刊|会议|学位|report|journal|conf/i.test(p));venue=venuePart?stripLabel(venuePart):'';
+      }else{title=cleaned;}
+      cur={rank,title,authors,year:(year||'').replace(/[^\d]/g,'').slice(0,4),venue,stars,reason:''};
+      const nextLn=(lines[i+1]||'').trim();if(nextLn&&/^[-•*]/.test(nextLn)){cur.reason=nextLn.replace(/^[-•*]\s*/,'').replace(/^推荐理由[:：]\s*/,'');i++;}
+    }
+  }
+  if(cur)papers.push(cur);
+  const PLACEHOLDER=/^(未找到|未找到详细信息|无|N\/?A|title|author|暂无|未知|none|primary|keyword|round|lever|step|strategy)$/i;
+  const NOTE=/(keywords?\s*shift|primary\s+keywords?|keyword\s+shift|angle\s+shift|collection\s+shift|time\s+(shift|widen)|mode\s+shift|round\s+\d|lever|exploration\s+ladder|step\s+\d)/i;
+  const isJunk=s=>!s||PLACEHOLDER.test(s.trim())||s.trim().length<4||NOTE.test(s);
+  return{analysis,papers:papers.filter(p=>p.title&&!isJunk(p.title))};
+}
+function renderPaperList(aTurn,papers){
+  const wrap=document.createElement('div');wrap.className='event event-paperlist';
+  const max=+document.getElementById('rec-topn').value||10;const shown=papers.slice(0,max);
+  let html=`<div class="event-label">🏆 推荐论文列表 (Top ${shown.length})</div><div class="paper-list">`;
+  shown.forEach(p=>{html+=`<div class="paper-card"><div class="paper-rank">#${p.rank}</div><div class="paper-body">
+    <div class="paper-title">${esc(p.title)}</div><div class="paper-meta">
+    ${p.authors?`<span>👤 ${esc(p.authors)}</span>`:''}${p.year?`<span>📅 ${esc(p.year)}</span>`:''}
+    ${p.venue?`<span>📑 ${esc(p.venue)}</span>`:''}${p.stars?`<span class="paper-stars">${p.stars}</span>`:''}</div>
+    ${p.reason?`<div class="paper-reason">${esc(p.reason)}</div>`:''}</div></div>`;});
+  html+='</div>';wrap.innerHTML=html;aTurn.appendChild(wrap);wrap.scrollIntoView({behavior:'smooth',block:'end'});
+}
+
+// ── incremental filtered-paper cards (orchestrated pipeline) ──
+// One persistent .event-paperlist per assistant turn; each round appends new
+// cards deduped by doc_id. Cards are click-to-expand (abstract + metadata).
+function appendFilteredPapers(aTurn,ev){
+  finalizeThinking(aTurn);
+  // per-round evaluation line goes into the stream FIRST (so the paper box stays last)
+  const e=ev.evaluation||{};
+  const evLine=document.createElement('div');evLine.className='event event-tool-res';
+  evLine.style.marginTop='6px';
+  evLine.innerHTML=`<div class="event-label">第 ${ev.round||'?'} 轮 · 新增 ${ev.papers.length} 篇 · ${e.sufficient?'✅ 评估充分':'⏳ 继续检索'}${e.good?' · 质量良好':''}</div>
+    <div style="font-size:12px;color:var(--text-light)">${esc(e.reason||'')}</div>`;
+  aTurn.appendChild(evLine);
+  // ensure ONE persistent paper box, always moved to the END of the turn
+  let list=aTurn.querySelector('.event-paperlist');
+  if(!list){
+    list=document.createElement('div');list.className='event event-paperlist';
+    list.innerHTML='<div class="event-label"><span class="pl-title">🏆 推荐论文 <span class="pl-count">0</span></span><span class="pl-toggle" onclick="togglePaperDock(this)" title="收起/展开">▾</span></div><div class="paper-list"></div>';
+    list._seen=new Set();
+  }
+  aTurn.appendChild(list); // (re)move to end of the conversation list
+  const pl=list.querySelector('.paper-list');
+  const papers=ev.papers||[];
+  papers.forEach(p=>{
+    const did=p.doc_id||((p.title||'')+'|'+(p.year||''));
+    if(list._seen.has(did))return;
+    list._seen.add(did);
+    const rank=list._seen.size;
+    const stars='★'.repeat(Math.max(1,Math.min(5,Math.round((p.score||0.5)*5))));
+    const card=document.createElement('div');card.className='paper-card';
+    card.innerHTML=
+      `<div class="paper-rank">#${rank}</div>
+       <div class="paper-body">
+         <div class="paper-title">${esc(p.title||'（无标题）')}</div>
+         <div class="paper-meta">
+           ${(p.authors&&p.authors.length)?`<span>👤 ${esc(p.authors.slice(0,3).join(', '))}</span>`:''}
+           ${p.year?`<span>📅 ${esc(p.year)}</span>`:''}
+           ${p.source?`<span>📑 ${esc(p.source)}</span>`:''}
+           <span class="paper-stars">${stars}</span>
+         </div>
+         <div class="paper-expand-toggle" onclick="toggleExpand(this)">▸ 展开摘要</div>
+         <div class="paper-expand" style="display:none">
+           <div class="paper-abstract">${esc(p.abstract||'（无摘要）')}</div>
+           <div class="paper-meta-full">doc_id: <code>${esc(p.doc_id||'')}</code> · score: ${(p.score||0).toFixed(4)}</div>
+         </div>
+       </div>`;
+    pl.appendChild(card);
+  });
+  // update the live count badge
+  const cnt=list.querySelector('.pl-count');if(cnt)cnt.textContent=list._seen.size;
+  // keep the box as the last child of the turn + scroll it into view
+  aTurn.appendChild(list);
+  list.scrollIntoView({behavior:'smooth',block:'end'});
+}
+function togglePaperDock(el){
+  const dock=el.closest('.event-paperlist');if(!dock)return;
+  const collapsed=dock.classList.toggle('collapsed');
+  el.textContent=collapsed?'▸':'▾';
+}
+function toggleExpand(el){
+  const exp=el.parentElement.querySelector('.paper-expand');
+  if(!exp)return;
+  const open=exp.style.display!=='none';
+  exp.style.display=open?'none':'block';
+  el.textContent=open?'▸ 展开摘要':'▾ 收起摘要';
+}
+
+// ════════════════════════ PERSONALIZATION FORM ════════════════════════
+let persoSchema=null, persoData={profile:{},config:{}};
+
+async function loadPersonalization(){
+  try{
+    const data=await api('/api/v1/users/me/personalization');
+    persoSchema={profile:data.fields.profile,config:data.fields.config,defaults:data.defaults};
+    persoData={profile:data.profile,config:data.config};
+    renderPersonalizationForm();
+  }catch(e){document.getElementById('perso-form').innerHTML='<div class="empty">加载失败: '+esc(e.message)+'</div>';}
+}
+
+function renderPersonalizationForm(){
+  const root=document.getElementById('perso-form');root.innerHTML='';
+  const profBox=document.createElement('div');profBox.className='perso-group';
+  profBox.innerHTML='<h3>🧑 用户画像 (user_profile)</h3>';
+  persoSchema.profile.forEach(f=>profBox.appendChild(buildField(f,persoData.profile,'profile')));
+  const cfgBox=document.createElement('div');cfgBox.className='perso-group';
+  cfgBox.innerHTML='<h3>⚙️ 个性化检索配置 (personalization_config)</h3>';
+  persoSchema.config.forEach(f=>cfgBox.appendChild(buildField(f,persoData.config,'config')));
+  root.appendChild(profBox);root.appendChild(cfgBox);
+}
+
+function buildField(f,data,group){
+  const wrap=document.createElement('div');wrap.className='pf-item';
+  const v=data[f.key];
+  let inner='';
+  if(f.type==='tags'){
+    inner=`<input type="text" data-g="${group}" data-k="${f.key}" value="${esc((v||[]).join(', '))}" placeholder="逗号分隔，如: RAG, 个性化推荐">`;
+  }else if(f.type==='enum'){
+    inner=`<select data-g="${group}" data-k="${f.key}">`+f.options.map(o=>`<option value="${o[0]}" ${v===o[0]?'selected':''}>${esc(o[1])}</option>`).join('')+`</select>`;
+  }else if(f.type==='bool'){
+    inner=`<div class="pf-bool"><input type="checkbox" data-g="${group}" data-k="${f.key}" ${v?'checked':''}><span style="font-size:12px;color:var(--text-light)">${v?'已启用':'已关闭'}</span></div>`;
+  }else if(f.type==='number'){
+    if(f.step&&f.step<1){inner=`<div class="pf-range"><input type="range" data-g="${group}" data-k="${f.key}" min="${f.min}" max="${f.max}" step="${f.step}" value="${v}"><span class="pf-val">${(+v).toFixed(2)}</span></div>`;}
+    else{inner=`<input type="number" data-g="${group}" data-k="${f.key}" min="${f.min}" max="${f.max}" step="${f.step||1}" value="${v}" style="width:90px">`;}
+  }else if(f.type==='year_range'){
+    const yr=v||{};inner=`<div class="pf-yr"><input type="number" data-g="${group}" data-k="${f.key}" data-sub="from" placeholder="from" value="${yr.from??''}" style="width:80px"><span style="color:#999">—</span><input type="number" data-g="${group}" data-k="${f.key}" data-sub="to" placeholder="to" value="${yr.to??''}" style="width:80px"></div>`;
+  }
+  wrap.innerHTML=`<label>${esc(f.label)}</label><div class="pf-help">${esc(f.help||'')}</div>`;
+  wrap.insertAdjacentHTML('beforeend',inner);
+  // live updates for range/bool labels
+  const range=wrap.querySelector('input[type=range]');if(range)range.addEventListener('input',e=>wrap.querySelector('.pf-val').textContent=(+e.target.value).toFixed(2));
+  const cb=wrap.querySelector('input[type=checkbox]');if(cb)cb.addEventListener('change',e=>cb.nextElementSibling.textContent=e.target.checked?'已启用':'已关闭');
+  return wrap;
+}
+
+function collectPersonalization(){
+  const profile={},config={};
+  document.querySelectorAll('#perso-form [data-k]').forEach(el=>{
+    const g=el.dataset.g,k=el.dataset.k;
+    const target=g==='profile'?profile:config;
+    if(el.type==='checkbox'){target[k]=el.checked;}
+    else if(el.type==='range'||(el.type==='number'&&el.step&&+el.step<1)){target[k]=+el.value;}
+    else if(el.type==='number'){
+      if(el.dataset.sub){target[k]=target[k]||{};target[k][el.dataset.sub]=el.value?+el.value:null;}
+      else target[k]=+el.value;
+    }else if(el.dataset.sub){target[k]=target[k]||{};target[k][el.dataset.sub]=el.value?+el.value:null;}
+    else if(el.tagName==='SELECT'){target[k]=el.value;}
+    else{const tags=el.value.split(/[,，、\n]/).map(s=>s.trim()).filter(Boolean);target[k]=tags;}
+  });
+  // normalize empty year_range objects
+  if(profile.preferred_year_range&&!profile.preferred_year_range.from&&!profile.preferred_year_range.to)delete profile.preferred_year_range;
+  return{profile,config};
+}
+
+async function savePersonalization(){
+  const{profile,config}=collectPersonalization();
+  const st=document.getElementById('perso-status');st.textContent='保存中…';
+  try{
+    const data=await api('/api/v1/users/me/personalization',{method:'PUT',body:{profile,config}});
+    persoData={profile:data.profile,config:data.config};renderPersonalizationForm();
+    st.innerHTML='<span class="badge badge-ok">已保存 ✓</span>';renderPersonaHint();
+  }catch(e){st.innerHTML='<span class="badge badge-err">'+esc(e.message)+'</span>';}
+}
+
+function resetPersonalization(){
+  if(!confirm('恢复为默认配置（保留空画像）？当前编辑将丢失。'))return;
+  persoData={profile:JSON.parse(JSON.stringify(persoSchema.defaults.profile)),config:JSON.parse(JSON.stringify(persoSchema.defaults.config))};
+  renderPersonalizationForm();
+  document.getElementById('perso-status').textContent='已恢复默认（点击「保存配置」生效）';
+}
+
+async function summarizeProfile(){
+  const btn=document.getElementById('summarize-btn');const st=document.getElementById('summarize-status');
+  btn.disabled=true;st.textContent='🤖 正在基于历史会话总结画像…';
+  try{
+    const data=await api('/api/v1/users/me/personalization/summarize?apply=true',{method:'POST'});
+    st.innerHTML=`<span class="badge badge-ok">已总结${data.applied?'并应用':' ✓'}（参考 ${data.turns_seen} 轮对话）</span>`;
+    loadPersonalization();renderPersonaHint();
+  }catch(e){st.innerHTML='<span class="badge badge-err">'+esc(e.message)+'</span>';}
+  finally{btn.disabled=false;}
+}
+
+// ════════════════════════ SEARCH / FETCH TEST PAGES (unchanged logic) ════════════════════════
+function buildSearchPayload(){
+  const query=document.getElementById('ts-query').value,collection=document.getElementById('ts-collection').value;
+  let mode=document.getElementById('ts-mode').value;const topK=+document.getElementById('ts-topk').value||10;
+  const score=+document.getElementById('ts-score').value||0,rerank=document.getElementById('ts-rerank').value==='true';
+  if(!mode)mode=/[一-鿿]/.test(query)?'keyword':'hybrid';
+  const payload={query,collection,retrieval_mode:mode,top_k:topK,score_threshold:score,enable_rerank:rerank,retrieval_config:200};
+  const filters={};const yf=+document.getElementById('ts-year-from').value,yt=+document.getElementById('ts-year-to').value;
+  if(yf&&yt)filters.year_range={from:yf,to:yt};
+  const kw=document.getElementById('ts-keywords').value.trim();if(kw)filters.keywords=kw.split(',').map(s=>s.trim()).filter(Boolean);
+  const extra=document.getElementById('ts-extra-filters').value.trim();if(extra){try{Object.assign(filters,JSON.parse(extra));}catch(e){}}
+  if(Object.keys(filters).length)payload.filters=filters;return payload;
+}
+function updateSearchPreview(){const el=document.getElementById('ts-preview');if(el)try{el.textContent=JSON.stringify(buildSearchPayload(),null,2);}catch(e){}}
+function doTestSearch(){
+  const payload=buildSearchPayload(),out=document.getElementById('ts-output');
+  out.innerHTML='<div class="empty"><span class="loading-dot"></span> 请求中...</div>';updateSearchPreview();
+  fetch('/api/v1/searchKnowledgeChunks',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+    .then(r=>r.json()).then(d=>renderSearchResult(out,d,0)).catch(e=>out.innerHTML='<div class="result-block"><h4>❌ 请求失败</h4><pre>'+esc(e.message)+'</pre></div>');
+}
+function renderSearchResult(out,data){
+  const results=data.data?.results||[],total=data.data?.total||0;
+  let html=`<div class="result-block"><h4>✅ ${total} 条结果 (${results.length} 返回)</h4></div>`;
+  results.forEach((r,i)=>{const m=r.metadata||{};
+    html+=`<div class="result-block"><h4>[${i+1}] score=${(r.score||0).toFixed(4)}</h4>
+      ${m.title?`<b>${esc(m.title)}</b><br>`:''}
+      <span style="color:var(--text-light);font-size:12px">${m.year?`年份: ${m.year} | `:''}${m.journal?`期刊: ${esc(m.journal)} | `:''}${m.authors?.length?`作者: ${esc(m.authors.slice(0,3).join(', '))} | `:''}doc_id: <code style="font-size:11px">${r.doc_id}</code></span>
+      ${m.abstract?`<p style="margin-top:6px;font-size:12px">${esc(m.abstract.slice(0,250))}${m.abstract.length>250?'...':''}</p>`:''}
+      <div style="margin-top:6px"><button class="btn btn-sm btn-outline" onclick="fillFetch('${r.doc_id}','${r.collection||'journal'}')">📄 获取全文</button></div></div>`;});
+  out.innerHTML=html||'<div class="empty">无结果</div>';
+}
+function fillFetch(docId,coll){document.getElementById('tf-docid').value=docId;document.getElementById('tf-collection').value=coll;switchPage('test-fetch',document.querySelector('.nav-item[data-page=test-fetch]'));}
+function doTestFetch(){
+  const coll=document.getElementById('tf-collection').value,docId=document.getElementById('tf-docid').value.trim();
+  if(!docId)return alert('请输入 doc_id');
+  const out=document.getElementById('tf-output');out.innerHTML='<div class="empty"><span class="loading-dot"></span> 获取中...</div>';
+  fetch('/api/paper/fetchPaperInfo',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({collection:coll,doc_id:docId})})
+    .then(r=>r.json()).then(d=>renderFetchResult(out,d)).catch(e=>out.innerHTML='<div class="result-block"><h4>❌ 请求失败</h4><pre>'+esc(e.message)+'</pre></div>');
+}
+function renderFetchResult(out,data){
+  const ft=data.data?.full_text||'',title=data.data?.title||'';
+  if(!ft){out.innerHTML='<div class="empty">该论文无全文</div>';return;}
+  const truncated=ft.length>5000,display=truncated?ft.slice(0,5000)+'\n...(truncated)':ft;
+  out.innerHTML=`<div class="result-block"><h4>📄 ${title?esc(title):'Full Text'} (${ft.length} chars)${truncated?' — 显示前 5000 字':''}</h4><pre style="max-height:600px;overflow-y:auto">${esc(display)}</pre></div>`;
+}
+function clearFetch(){document.getElementById('tf-docid').value='';document.getElementById('tf-output').innerHTML='<div class="empty">输入 doc_id 后点击获取</div>';}
+function fillSearchDemo(type){
+  const demos={journal:{query:'深度学习在医学影像中的应用',collection:'journal',mode:'hybrid',topk:10,score:0.5,rerank:false,yearFrom:2020,yearTo:2025,keywords:'深度学习,医学影像',extra:''},
+    conference:{query:'multi-agent reinforcement learning collaboration',collection:'conference',mode:'hybrid',topk:5,score:0.1,rerank:false,yearFrom:2022,yearTo:2026,keywords:'',extra:''},
+    techupdates:{query:'OpenAI GPT large language model',collection:'techupdates',mode:'semantic',topk:5,score:0.1,rerank:false,yearFrom:2025,yearTo:2026,keywords:'',extra:'{"domain":["人工智能"],"event_type":["产品发布"]}'}};
+  const d=demos[type];if(!d)return;
+  document.getElementById('ts-query').value=d.query;document.getElementById('ts-collection').value=d.collection;
+  document.getElementById('ts-mode').value=d.mode;document.getElementById('ts-topk').value=d.topk;
+  document.getElementById('ts-score').value=d.score;document.getElementById('ts-rerank').value=String(d.rerank);
+  document.getElementById('ts-year-from').value=d.yearFrom;document.getElementById('ts-year-to').value=d.yearTo;
+  document.getElementById('ts-keywords').value=d.keywords;document.getElementById('ts-extra-filters').value=d.extra;
+  updateSearchPreview();
+}
+document.querySelectorAll('#page-test-search input, #page-test-search select').forEach(el=>{el.addEventListener('change',updateSearchPreview);el.addEventListener('input',updateSearchPreview);});
+
+// ════════════════════════ UTIL ════════════════════════
+function esc(s){s=s==null?'':String(s);const d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+document.getElementById('rec-query').addEventListener('keydown',e=>{if(e.ctrlKey&&e.key==='Enter')doRecommend();});
+document.getElementById('auth-password').addEventListener('keydown',e=>{if(e.key==='Enter')submitAuth();});
+['auth-username','auth-password'].forEach(id=>document.getElementById(id).addEventListener('input',authValidate));
+authValidate(); // start with the submit button disabled until constraints are met
+
+// boot
+bootstrap();
+setTimeout(updateSearchPreview,100);
+</script>
+</body>
+</html>

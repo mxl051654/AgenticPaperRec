@@ -1,0 +1,6112 @@
+[
+  {
+    "label": "1a_mode=hybrid",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid"
+    },
+    "timestamp": "2026-06-11T11:46:08.533014",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "1a_mode=dense",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "dense"
+    },
+    "timestamp": "2026-06-11T11:46:09.417104",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1a_mode=sparse",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "sparse"
+    },
+    "timestamp": "2026-06-11T11:46:09.760134",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1b_dense_journal",
+    "payload": {
+      "query": "neural network",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "dense"
+    },
+    "timestamp": "2026-06-11T11:46:10.102386",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1b_dense_conference",
+    "payload": {
+      "query": "neural network",
+      "collection": "conference",
+      "top_k": 3,
+      "retrieval_mode": "dense"
+    },
+    "timestamp": "2026-06-11T11:46:10.454054",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1b_dense_thesis",
+    "payload": {
+      "query": "neural network",
+      "collection": "thesis",
+      "top_k": 3,
+      "retrieval_mode": "dense"
+    },
+    "timestamp": "2026-06-11T11:46:10.796425",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1b_dense_report",
+    "payload": {
+      "query": "neural network",
+      "collection": "report",
+      "top_k": 3,
+      "retrieval_mode": "dense"
+    },
+    "timestamp": "2026-06-11T11:46:11.126915",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1b_dense_techupdates",
+    "payload": {
+      "query": "neural network",
+      "collection": "techupdates",
+      "top_k": 3,
+      "retrieval_mode": "dense"
+    },
+    "timestamp": "2026-06-11T11:46:11.461339",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1c_sparse_journal",
+    "payload": {
+      "query": "neural network",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "sparse"
+    },
+    "timestamp": "2026-06-11T11:46:11.795910",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1c_sparse_conference",
+    "payload": {
+      "query": "neural network",
+      "collection": "conference",
+      "top_k": 3,
+      "retrieval_mode": "sparse"
+    },
+    "timestamp": "2026-06-11T11:46:12.132500",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1c_sparse_thesis",
+    "payload": {
+      "query": "neural network",
+      "collection": "thesis",
+      "top_k": 3,
+      "retrieval_mode": "sparse"
+    },
+    "timestamp": "2026-06-11T11:46:13.464326",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1c_sparse_report",
+    "payload": {
+      "query": "neural network",
+      "collection": "report",
+      "top_k": 3,
+      "retrieval_mode": "sparse"
+    },
+    "timestamp": "2026-06-11T11:46:13.808355",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1c_sparse_techupdates",
+    "payload": {
+      "query": "neural network",
+      "collection": "techupdates",
+      "top_k": 3,
+      "retrieval_mode": "sparse"
+    },
+    "timestamp": "2026-06-11T11:46:14.236182",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1d_dense_cn",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "dense"
+    },
+    "timestamp": "2026-06-11T11:46:14.568803",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1d_sparse_cn",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "sparse"
+    },
+    "timestamp": "2026-06-11T11:46:15.916609",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1e_dense_rerank=False",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "dense",
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:46:16.254424",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1e_dense_rerank=True",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "dense",
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:46:16.590361",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1e_sparse_rerank=False",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "sparse",
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:46:19.971532",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1e_sparse_rerank=True",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "sparse",
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:46:20.308442",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1f_mode='Hybrid'",
+    "payload": {
+      "query": "AI",
+      "collection": "journal",
+      "top_k": 1,
+      "retrieval_mode": "Hybrid"
+    },
+    "timestamp": "2026-06-11T11:46:20.637584",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1f_mode='HYBRID'",
+    "payload": {
+      "query": "AI",
+      "collection": "journal",
+      "top_k": 1,
+      "retrieval_mode": "HYBRID"
+    },
+    "timestamp": "2026-06-11T11:46:20.974112",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1f_mode='Dense'",
+    "payload": {
+      "query": "AI",
+      "collection": "journal",
+      "top_k": 1,
+      "retrieval_mode": "Dense"
+    },
+    "timestamp": "2026-06-11T11:46:21.307634",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1f_mode='DENSE'",
+    "payload": {
+      "query": "AI",
+      "collection": "journal",
+      "top_k": 1,
+      "retrieval_mode": "DENSE"
+    },
+    "timestamp": "2026-06-11T11:46:21.657798",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1f_mode='Sparse'",
+    "payload": {
+      "query": "AI",
+      "collection": "journal",
+      "top_k": 1,
+      "retrieval_mode": "Sparse"
+    },
+    "timestamp": "2026-06-11T11:46:21.999443",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1f_mode='SPARSE'",
+    "payload": {
+      "query": "AI",
+      "collection": "journal",
+      "top_k": 1,
+      "retrieval_mode": "SPARSE"
+    },
+    "timestamp": "2026-06-11T11:46:22.347650",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1f_mode='hybrid '",
+    "payload": {
+      "query": "AI",
+      "collection": "journal",
+      "top_k": 1,
+      "retrieval_mode": "hybrid "
+    },
+    "timestamp": "2026-06-11T11:46:22.683440",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1f_mode=' hybrid'",
+    "payload": {
+      "query": "AI",
+      "collection": "journal",
+      "top_k": 1,
+      "retrieval_mode": " hybrid"
+    },
+    "timestamp": "2026-06-11T11:46:24.029475",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1g_dense_config=10",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "dense",
+      "retrieval_config": 10
+    },
+    "timestamp": "2026-06-11T11:46:24.379053",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1g_dense_config=50",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "dense",
+      "retrieval_config": 50
+    },
+    "timestamp": "2026-06-11T11:46:24.714291",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1g_dense_config=100",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "dense",
+      "retrieval_config": 100
+    },
+    "timestamp": "2026-06-11T11:46:25.056859",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "1g_dense_config=500",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "dense",
+      "retrieval_config": 500
+    },
+    "timestamp": "2026-06-11T11:46:25.391895",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2a_深度学习_no-rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:46:25.721344",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.032266458495966696,
+      0.025052505250525055,
+      0.024799311926605505
+    ],
+    "first_title": "我国深度学习研究二十年透视"
+  },
+  {
+    "label": "2a_深度学习_rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:46:26.209983",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2a_注意力机_no-rerank",
+    "payload": {
+      "query": "注意力机制",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:46:36.784932",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.03177805800756621,
+      0.02921395544346364,
+      0.029116045245077504
+    ],
+    "first_title": "采用多尺度注意力机制的旋转机械故障诊断方法"
+  },
+  {
+    "label": "2a_注意力机_rerank",
+    "payload": {
+      "query": "注意力机制",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:46:37.233307",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2a_图像分类_no-rerank",
+    "payload": {
+      "query": "图像分类",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:46:48.042437",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.032018442622950824,
+      0.03057889822595705,
+      0.03055037313432836
+    ],
+    "first_title": "基于大数据分析的海量图像快速分类研究"
+  },
+  {
+    "label": "2a_图像分类_rerank",
+    "payload": {
+      "query": "图像分类",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:46:48.679370",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2a_目标检测_no-rerank",
+    "payload": {
+      "query": "目标检测",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:47:00.245281",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.03252247488101534,
+      0.02792120864410021,
+      0.024891774891774892
+    ],
+    "first_title": "基于计算机视觉的钢结构表面缺陷智能识别研究综述"
+  },
+  {
+    "label": "2a_目标检测_rerank",
+    "payload": {
+      "query": "目标检测",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:47:00.787617",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2a_神经网络_no-rerank",
+    "payload": {
+      "query": "神经网络",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:47:12.388812",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.0260840108401084,
+      0.022023809523809525,
+      0.021949182870094237
+    ],
+    "first_title": "基于遗传算法优化神经网络的结冰环境中MVD和LWC预测"
+  },
+  {
+    "label": "2a_神经网络_rerank",
+    "payload": {
+      "query": "神经网络",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:47:13.852473",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2a_自然语言_no-rerank",
+    "payload": {
+      "query": "自然语言处理",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:47:24.659438",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.032266458495966696,
+      0.029571646010002173,
+      0.02819138376017471
+    ],
+    "first_title": "CNN_BiLSTM双通道维吾尔语名词短语指代消解"
+  },
+  {
+    "label": "2a_自然语言_rerank",
+    "payload": {
+      "query": "自然语言处理",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:47:26.130105",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2a_强化学习_no-rerank",
+    "payload": {
+      "query": "强化学习",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:47:36.700808",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.03278688524590164,
+      0.03149801587301587,
+      0.030158730158730156
+    ],
+    "first_title": "基于强化学习与神经网络的动态目标分配算法"
+  },
+  {
+    "label": "2a_强化学习_rerank",
+    "payload": {
+      "query": "强化学习",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:47:37.151797",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2a_生成对抗_no-rerank",
+    "payload": {
+      "query": "生成对抗网络",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:47:47.709460",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.032266458495966696,
+      0.029726775956284153,
+      0.026754075124025514
+    ],
+    "first_title": "基于生成对抗网络的乳腺癌组织病理图像样本均衡化"
+  },
+  {
+    "label": "2a_生成对抗_rerank",
+    "payload": {
+      "query": "生成对抗网络",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:47:48.174518",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2a_卷积神经_no-rerank",
+    "payload": {
+      "query": "卷积神经网络",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:47:58.771080",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.03125763125763126,
+      0.02889344262295082,
+      0.028665028665028666
+    ],
+    "first_title": "基于深度学习的害虫识别技术综述"
+  },
+  {
+    "label": "2a_卷积神经_rerank",
+    "payload": {
+      "query": "卷积神经网络",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:47:59.249439",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2a_大语言模_no-rerank",
+    "payload": {
+      "query": "大语言模型",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:48:09.995059",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.03200204813108039,
+      0.031544957774465976,
+      0.03128054740957967
+    ],
+    "first_title": "自然语言提示驱动的智能信息分析模式研究"
+  },
+  {
+    "label": "2a_大语言模_rerank",
+    "payload": {
+      "query": "大语言模型",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:48:10.455567",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2b_Transfor_no-rerank",
+    "payload": {
+      "query": "Transformer注意力机制",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:48:21.202948",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.032018442622950824,
+      0.032018442622950824,
+      0.03076923076923077
+    ],
+    "first_title": "Transformer神经网络和轴心轨迹在燃机转子故障诊断中的应用"
+  },
+  {
+    "label": "2b_Transfor_rerank",
+    "payload": {
+      "query": "Transformer注意力机制",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:48:21.670019",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2b_deep lea_no-rerank",
+    "payload": {
+      "query": "deep learning深度学习",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:48:32.228705",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.02817460317460317,
+      0.027629397679130595,
+      0.02664576802507837
+    ],
+    "first_title": "基于深度强化学习的自动驾驶车控制算法研究"
+  },
+  {
+    "label": "2b_deep lea_rerank",
+    "payload": {
+      "query": "deep learning深度学习",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:48:33.808605",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2b_CNN卷积神经网_no-rerank",
+    "payload": {
+      "query": "CNN卷积神经网络",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:48:44.587070",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.03125763125763126,
+      0.029906956136464335,
+      0.02964254577157803
+    ],
+    "first_title": "基于大数据分析的海量图像快速分类研究"
+  },
+  {
+    "label": "2b_CNN卷积神经网_rerank",
+    "payload": {
+      "query": "CNN卷积神经网络",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:48:45.039862",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2b_GPT大语言模型_no-rerank",
+    "payload": {
+      "query": "GPT大语言模型",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:48:55.782040",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.0315136476426799,
+      0.029551337359792925,
+      0.0287391216352965
+    ],
+    "first_title": "自然语言提示驱动的智能信息分析模式研究"
+  },
+  {
+    "label": "2b_GPT大语言模型_rerank",
+    "payload": {
+      "query": "GPT大语言模型",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:48:56.229577",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2b_ResNet残差_no-rerank",
+    "payload": {
+      "query": "ResNet残差网络",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:49:06.828232",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.03278688524590164,
+      0.028531243721117136,
+      0.028283227848101264
+    ],
+    "first_title": "基于残差网络的航天器测控系统诊断"
+  },
+  {
+    "label": "2b_ResNet残差_rerank",
+    "payload": {
+      "query": "ResNet残差网络",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:49:07.272278",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2b_BERT预训练模_no-rerank",
+    "payload": {
+      "query": "BERT预训练模型",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:49:17.810516",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.03225806451612903,
+      0.030303030303030304,
+      0.029877369007803793
+    ],
+    "first_title": "基于预训练语言模型的BERT-CNN多层级专利分类研究"
+  },
+  {
+    "label": "2b_BERT预训练模_rerank",
+    "payload": {
+      "query": "BERT预训练模型",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:49:18.257280",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2b_YOLO目标检测_no-rerank",
+    "payload": {
+      "query": "YOLO目标检测",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:49:28.794528",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.031009615384615385,
+      0.02928692699490662,
+      0.02900988017658188
+    ],
+    "first_title": "融合GPNet与图像多尺度特性的红外-可见光道路目标检测优化方法"
+  },
+  {
+    "label": "2b_YOLO目标检测_rerank",
+    "payload": {
+      "query": "YOLO目标检测",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:49:29.072785",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2c_deep learn_no-rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:49:39.884457",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "2c_deep learn_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:49:40.345432",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2c_attention _no-rerank",
+    "payload": {
+      "query": "attention mechanism",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:49:51.265764",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.01775067750677507,
+      0.01730972515856237,
+      0.01639344262295082
+    ],
+    "first_title": "基于可扩展外部知识的分词模型研究"
+  },
+  {
+    "label": "2c_attention _rerank",
+    "payload": {
+      "query": "attention mechanism",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:49:51.750728",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2c_image clas_no-rerank",
+    "payload": {
+      "query": "image classification",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:50:02.498182",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.03252247488101534,
+      0.02854251012145749,
+      0.02684684684684685
+    ],
+    "first_title": "基于大数据分析的海量图像快速分类研究"
+  },
+  {
+    "label": "2c_image clas_rerank",
+    "payload": {
+      "query": "image classification",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:50:03.164956",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2c_object det_no-rerank",
+    "payload": {
+      "query": "object detection",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:50:13.919148",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.028474711270410194,
+      0.0264808362369338,
+      0.025563671006668783
+    ],
+    "first_title": "一种高压线异物检测算法"
+  },
+  {
+    "label": "2c_object det_rerank",
+    "payload": {
+      "query": "object detection",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:50:14.366269",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2d_journal_cn_rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:50:25.124006",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2d_conference_cn_rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "conference",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:50:35.894462",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.539453125,
+      0.515625,
+      0.503125
+    ],
+    "first_title": "A Progressive Single Image Super-Resolution Algorithm"
+  },
+  {
+    "label": "2d_thesis_cn_rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:50:45.171725",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2d_report_cn_rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "report",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:50:56.120134",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2d_techupdates_cn_rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "techupdates",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:51:06.954525",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2d_patent_cn_rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "patent",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:51:17.783260",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2d_standard_cn_rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "standard",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:51:29.609430",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2e_journal_en_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:51:40.378612",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2e_conference_en_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "conference",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:51:51.191560",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2e_thesis_en_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:52:02.964388",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2e_report_en_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "report",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:52:15.031873",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2e_techupdates_en_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "techupdates",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:52:25.883392",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2e_patent_en_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "patent",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:52:36.638446",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.33203125,
+      0.32373046875,
+      0.32373046875
+    ],
+    "first_title": "一种基于参考信息辅助的深度学习的三维重构方法"
+  },
+  {
+    "label": "2e_standard_en_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "standard",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:52:46.973303",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.10693359375,
+      0.033203125,
+      0.033203125
+    ],
+    "first_title": "眼科光学 接触镜 第6部分:机械性能试验方法"
+  },
+  {
+    "label": "2f_q='AI'_rerank",
+    "payload": {
+      "query": "AI",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:52:51.121981",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2f_q='NLP'_rerank",
+    "payload": {
+      "query": "NLP",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:53:01.732936",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.776171875,
+      0.7,
+      0.685546875
+    ],
+    "first_title": "基于方面感知注意力增强的方面情感三元组抽取"
+  },
+  {
+    "label": "2f_q='CV'_rerank",
+    "payload": {
+      "query": "CV",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:53:10.779062",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2f_q='学'_rerank",
+    "payload": {
+      "query": "学",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:53:21.584979",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2f_q='习'_rerank",
+    "payload": {
+      "query": "习",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:53:32.376156",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2f_q='模'_rerank",
+    "payload": {
+      "query": "模",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:53:43.167570",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2f_q='型'_rerank",
+    "payload": {
+      "query": "型",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:53:53.950735",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2g_q='深度学习。'_rerank",
+    "payload": {
+      "query": "深度学习。",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:54:04.721600",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2g_q='注意力机制、'_rerank",
+    "payload": {
+      "query": "注意力机制、自注意力",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:54:15.515071",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2g_q='大语言模型（'_rerank",
+    "payload": {
+      "query": "大语言模型（LLM）",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:54:26.299722",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "2h_cn_conf_rerank",
+    "payload": {
+      "query": "深度学习 神经网络",
+      "collection": "conference",
+      "top_k": 5,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:54:37.103028",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3a_deep learn_no-rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:54:47.564373",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516
+    ],
+    "first_title": "混合式教学中促进深度学习的元认知支架研究"
+  },
+  {
+    "label": "3a_deep learn_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:54:48.152279",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3a_neural net_no-rerank",
+    "payload": {
+      "query": "neural network",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:54:59.014947",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516
+    ],
+    "first_title": "基于BP神经网络高温高湿高压条件下混凝土气体渗透性预测"
+  },
+  {
+    "label": "3a_neural net_rerank",
+    "payload": {
+      "query": "neural network",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:55:00.556750",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3a_machine le_no-rerank",
+    "payload": {
+      "query": "machine learning",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:55:11.365866",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.024003097173828883,
+      0.01745395127748069,
+      0.01639344262295082
+    ],
+    "first_title": "基于反事实和特征归因的机器学习解释方法研究"
+  },
+  {
+    "label": "3a_machine le_rerank",
+    "payload": {
+      "query": "machine learning",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:55:11.862057",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3a_computer v_no-rerank",
+    "payload": {
+      "query": "computer vision",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:55:22.654320",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516
+    ],
+    "first_title": "Interpret Handwritten Multi-ring Chemical Structures Using R"
+  },
+  {
+    "label": "3a_computer v_rerank",
+    "payload": {
+      "query": "computer vision",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:55:23.160500",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3b_深度学习_no-rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:55:33.983090",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.02095995013246065,
+      0.019467061435973352,
+      0.016802784844021958
+    ],
+    "first_title": "基于毫米波信号的实时动作行为感知方法研究"
+  },
+  {
+    "label": "3b_深度学习_rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:55:34.464208",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3b_图像处理_no-rerank",
+    "payload": {
+      "query": "图像处理",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:55:45.172104",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.01873015873015873,
+      0.01639344262295082,
+      0.01639344262295082
+    ],
+    "first_title": "水下图像复原的关键技术研究"
+  },
+  {
+    "label": "3b_图像处理_rerank",
+    "payload": {
+      "query": "图像处理",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:55:45.746444",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3c_thesis_topk=1",
+    "payload": {
+      "query": "neural network",
+      "collection": "thesis",
+      "top_k": 1,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:55:58.524310",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3c_thesis_topk=3",
+    "payload": {
+      "query": "neural network",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:56:09.379121",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3c_thesis_topk=5",
+    "payload": {
+      "query": "neural network",
+      "collection": "thesis",
+      "top_k": 5,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:56:20.224928",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3c_thesis_topk=10",
+    "payload": {
+      "query": "neural network",
+      "collection": "thesis",
+      "top_k": 10,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:56:31.904807",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3d_thesis_config=50",
+    "payload": {
+      "query": "deep learning",
+      "collection": "thesis",
+      "top_k": 5,
+      "enable_rerank": true,
+      "retrieval_config": 50
+    },
+    "timestamp": "2026-06-11T11:56:42.748019",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3d_thesis_config=100",
+    "payload": {
+      "query": "deep learning",
+      "collection": "thesis",
+      "top_k": 5,
+      "enable_rerank": true,
+      "retrieval_config": 100
+    },
+    "timestamp": "2026-06-11T11:56:54.523800",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3d_thesis_config=200",
+    "payload": {
+      "query": "deep learning",
+      "collection": "thesis",
+      "top_k": 5,
+      "enable_rerank": true,
+      "retrieval_config": 200
+    },
+    "timestamp": "2026-06-11T11:57:05.287451",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3d_thesis_config=500",
+    "payload": {
+      "query": "deep learning",
+      "collection": "thesis",
+      "top_k": 5,
+      "enable_rerank": true,
+      "retrieval_config": 500
+    },
+    "timestamp": "2026-06-11T11:57:16.126076",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3e_journal_en_rerank",
+    "payload": {
+      "query": "deep learning neural network",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:57:27.306135",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3e_conference_en_rerank",
+    "payload": {
+      "query": "deep learning neural network",
+      "collection": "conference",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:57:38.145737",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3e_thesis_en_rerank",
+    "payload": {
+      "query": "deep learning neural network",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:57:49.992992",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3e_report_en_rerank",
+    "payload": {
+      "query": "deep learning neural network",
+      "collection": "report",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:58:00.808972",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3e_patent_en_rerank",
+    "payload": {
+      "query": "deep learning neural network",
+      "collection": "patent",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:58:11.651661",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3e_standard_en_rerank",
+    "payload": {
+      "query": "deep learning neural network",
+      "collection": "standard",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:58:22.511507",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "3e_techupdates_en_rerank",
+    "payload": {
+      "query": "deep learning neural network",
+      "collection": "techupdates",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:58:33.295053",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "4a_baseline",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false
+    },
+    "timestamp": "2026-06-11T11:58:44.418804",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.000000",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.0
+    },
+    "timestamp": "2026-06-11T11:58:44.928769",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.015231",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01523077
+    },
+    "timestamp": "2026-06-11T11:58:45.388676",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.015469",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01546875
+    },
+    "timestamp": "2026-06-11T11:58:45.901473",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.015538",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01553846
+    },
+    "timestamp": "2026-06-11T11:58:46.371667",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.015714",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01571429
+    },
+    "timestamp": "2026-06-11T11:58:46.813705",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.015781",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01578125
+    },
+    "timestamp": "2026-06-11T11:58:47.453091",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.015968",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01596774
+    },
+    "timestamp": "2026-06-11T11:58:47.953283",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.016032",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01603175
+    },
+    "timestamp": "2026-06-11T11:58:48.389887",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.016230",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01622951
+    },
+    "timestamp": "2026-06-11T11:58:48.871955",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.016290",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01629032
+    },
+    "timestamp": "2026-06-11T11:58:49.308766",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.016557",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01655738
+    },
+    "timestamp": "2026-06-11T11:58:49.765606",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.017003",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.0170025
+    },
+    "timestamp": "2026-06-11T11:58:50.399654",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.017346",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01734599
+    },
+    "timestamp": "2026-06-11T11:58:50.841983",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4a_th=0.018174",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.01817425
+    },
+    "timestamp": "2026-06-11T11:58:51.289471",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4b_baseline_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:58:51.730599",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "4c_extreme_th=0.0",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.0
+    },
+    "timestamp": "2026-06-11T11:59:01.979122",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4c_extreme_th=0.999",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.999
+    },
+    "timestamp": "2026-06-11T11:59:02.720515",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4c_extreme_th=1.0",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 1.0
+    },
+    "timestamp": "2026-06-11T11:59:03.565928",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4c_extreme_th=1.5",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 1.5
+    },
+    "timestamp": "2026-06-11T11:59:04.037908",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "score_threshold (less_than_equal) input should be less than or equal to 1",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "4c_extreme_th=100.0",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 100.0
+    },
+    "timestamp": "2026-06-11T11:59:04.303098",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "score_threshold (less_than_equal) input should be less than or equal to 1",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "4c_extreme_th=-1.0",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": -1.0
+    },
+    "timestamp": "2026-06-11T11:59:04.559677",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "score_threshold (greater_than_equal) input should be greater than or equal to 0",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "4c_extreme_th=-0.5",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": -0.5
+    },
+    "timestamp": "2026-06-11T11:59:05.857455",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "score_threshold (greater_than_equal) input should be greater than or equal to 0",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "4d_str_threshold",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": "0.02"
+    },
+    "timestamp": "2026-06-11T11:59:06.095975",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625,
+      0.015625,
+      0.015384615384615385
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "4d_int_threshold",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 2
+    },
+    "timestamp": "2026-06-11T11:59:06.545164",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "score_threshold (less_than_equal) input should be less than or equal to 1",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "4e_cn_th=0.0",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.0
+    },
+    "timestamp": "2026-06-11T11:59:06.839101",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.032266458495966696,
+      0.024955436720142603,
+      0.02471590909090909,
+      0.024449182658137884,
+      0.024098124098124098,
+      0.0202020202020202,
+      0.01953399297797638,
+      0.019246190858059342,
+      0.01839080459770115,
+      0.01825944170771757
+    ],
+    "first_title": "我国深度学习研究二十年透视"
+  },
+  {
+    "label": "4e_cn_th=0.02",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.02
+    },
+    "timestamp": "2026-06-11T11:59:07.314252",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.032266458495966696,
+      0.025052505250525055,
+      0.024799311926605505,
+      0.024540757749712976,
+      0.024098124098124098,
+      0.02018336070060208,
+      0.019568715803025428,
+      0.019246190858059342,
+      0.01839080459770115,
+      0.018283828382838284
+    ],
+    "first_title": "我国深度学习研究二十年透视"
+  },
+  {
+    "label": "4e_cn_th=0.05",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.05
+    },
+    "timestamp": "2026-06-11T11:59:07.796978",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.032266458495966696,
+      0.024955436720142603,
+      0.024799311926605505,
+      0.024540757749712976,
+      0.024098124098124098,
+      0.02018336070060208,
+      0.019568715803025428,
+      0.019246190858059342,
+      0.01839080459770115,
+      0.018283828382838284
+    ],
+    "first_title": "我国深度学习研究二十年透视"
+  },
+  {
+    "label": "4e_cn_th=0.1",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 10,
+      "enable_rerank": false,
+      "score_threshold": 0.1
+    },
+    "timestamp": "2026-06-11T11:59:09.279403",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.032266458495966696,
+      0.024955436720142603,
+      0.02471590909090909,
+      0.024449182658137884,
+      0.024098124098124098,
+      0.0202020202020202,
+      0.01953399297797638,
+      0.019246190858059342,
+      0.01839080459770115,
+      0.01825944170771757
+    ],
+    "first_title": "我国深度学习研究二十年透视"
+  },
+  {
+    "label": "5a_eq_int",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": 2022
+      }
+    },
+    "timestamp": "2026-06-11T11:59:09.737647",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_eq_str",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": "2022"
+      }
+    },
+    "timestamp": "2026-06-11T11:59:10.148373",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_gt_int",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "gt": 2022
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:10.497365",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_gte_int",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "gte": 2022
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:10.873568",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_lt_int",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "lt": 2024
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:11.254532",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_lte_int",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "lte": 2024
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:11.607966",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_range_int",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "gte": 2022,
+          "lte": 2024
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:11.967071",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_range_str",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "gte": "2022",
+          "lte": "2024"
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:13.344029",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_range_from_to",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "from": 2022,
+          "to": 2024
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:13.685929",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_range_min_max",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "min": 2022,
+          "max": 2024
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:14.066409",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_in_list",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": [
+          2022,
+          2023,
+          2024
+        ]
+      }
+    },
+    "timestamp": "2026-06-11T11:59:14.475650",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 5,
+    "num_results": 5,
+    "scores": [
+      0.029957522915269395,
+      0.023122039251071508,
+      0.022366769371219904,
+      0.022116324535679376,
+      0.021335629544584768
+    ],
+    "first_title": "高功率电磁学中的智能计算技术"
+  },
+  {
+    "label": "5a_in_list_str",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": [
+          "2022",
+          "2023",
+          "2024"
+        ]
+      }
+    },
+    "timestamp": "2026-06-11T11:59:15.270533",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11001,
+    "msg": "MilvusException: <MilvusException: (code=1100, message=failed to create query plan: cannot parse expression: year in ['2022', '2023', '2024'], error: value 'string_val:\"2022\"' in list cannot be casted to Int64: invalid parameter)>",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_ne",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "ne": 2020
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:15.995829",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_nin",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "nin": [
+            2020,
+            2021
+          ]
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:16.362014",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5a_exists",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "exists": true
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:16.729697",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5b_meta.year",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "metadata.year": {
+          "gte": 2022
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:18.113767",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: metadata.year",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5b_meta.journal",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "metadata.journal": "自动化学报"
+      }
+    },
+    "timestamp": "2026-06-11T11:59:18.493189",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: metadata.journal",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5b_meta.kw_eq",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "metadata.keywords": "深度学习"
+      }
+    },
+    "timestamp": "2026-06-11T11:59:18.866384",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: metadata.keywords",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5b_meta.kw_in",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "metadata.keywords": {
+          "in": [
+            "深度学习"
+          ]
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:19.235520",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: metadata.keywords",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5b_meta.doc_type",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "metadata.doc_type": "journal"
+      }
+    },
+    "timestamp": "2026-06-11T11:59:19.597908",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: metadata.doc_type",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5c_keywords_eq",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "keywords": "深度学习"
+      }
+    },
+    "timestamp": "2026-06-11T11:59:20.986062",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 keywords 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5c_journal_eq",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "journal": "自动化学报"
+      }
+    },
+    "timestamp": "2026-06-11T11:59:21.366252",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 journal 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5c_doc_type_eq",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "doc_type": "journal"
+      }
+    },
+    "timestamp": "2026-06-11T11:59:21.720166",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 doc_type 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5c_title_eq",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "title": "深度学习"
+      }
+    },
+    "timestamp": "2026-06-11T11:59:22.076888",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 title 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5c_authors_eq",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "authors": "马"
+      }
+    },
+    "timestamp": "2026-06-11T11:59:22.433877",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 authors 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5d_and",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "$and": [
+          {
+            "year": {
+              "gte": 2022
+            }
+          }
+        ]
+      }
+    },
+    "timestamp": "2026-06-11T11:59:22.814420",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: $and",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5d_or",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "$or": [
+          {
+            "year": 2022
+          },
+          {
+            "year": 2023
+          }
+        ]
+      }
+    },
+    "timestamp": "2026-06-11T11:59:24.180569",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: $or",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5d_not",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "$not": {
+          "year": 2020
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:24.551074",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: $not",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5d_and_multi",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "$and": [
+          {
+            "year": {
+              "gte": 2022
+            }
+          },
+          {
+            "doc_type": "journal"
+          }
+        ]
+      }
+    },
+    "timestamp": "2026-06-11T11:59:24.928018",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: $and",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5e_es_bool",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "bool": {
+          "must": [
+            {
+              "range": {
+                "year": {
+                  "gte": 2022
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:25.285179",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: bool",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5e_es_query",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "query": {
+          "range": {
+            "year": {
+              "gte": 2022
+            }
+          }
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:25.627627",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: query",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5e_es_filter",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "filter": {
+          "range": {
+            "year": {
+              "gte": 2022
+            }
+          }
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:26.020108",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: filter",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5e_es_match",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "match": {
+          "journal": "自动化学报"
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:26.405483",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: match",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5e_mongo_year",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "$gte": 2022
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:26.751313",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5e_empty_obj",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5,
+      "filters": {}
+    },
+    "timestamp": "2026-06-11T11:59:27.144951",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 5,
+    "num_results": 5,
+    "scores": [
+      0.032266458495966696,
+      0.025052505250525055,
+      0.024799311926605505,
+      0.024540757749712976,
+      0.024098124098124098
+    ],
+    "first_title": "我国深度学习研究二十年透视"
+  },
+  {
+    "label": "5e_null_val",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5
+    },
+    "timestamp": "2026-06-11T11:59:27.927777",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 5,
+    "num_results": 5,
+    "scores": [
+      0.032266458495966696,
+      0.024955436720142603,
+      0.024799311926605505,
+      0.024449182658137884,
+      0.024098124098124098
+    ],
+    "first_title": "我国深度学习研究二十年透视"
+  },
+  {
+    "label": "5f_conf_year",
+    "payload": {
+      "query": "deep learning",
+      "collection": "conference",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "gte": 2023
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:28.705207",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5g_report_year",
+    "payload": {
+      "query": "deep learning",
+      "collection": "report",
+      "top_k": 5,
+      "filters": {
+        "year": {
+          "gte": 2023
+        }
+      }
+    },
+    "timestamp": "2026-06-11T11:59:29.053885",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 不支持的过滤字段: year",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "5h_no_filter",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 5
+    },
+    "timestamp": "2026-06-11T11:59:31.634059",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 5,
+    "num_results": 5,
+    "scores": [
+      0.032266458495966696,
+      0.025052505250525055,
+      0.024799311926605505,
+      0.024540757749712976,
+      0.024098124098124098
+    ],
+    "first_title": "我国深度学习研究二十年透视"
+  },
+  {
+    "label": "6a_standard",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200
+    },
+    "timestamp": "2026-06-11T11:59:31.920335",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "6b_extra_foo",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "foo": "bar"
+    },
+    "timestamp": "2026-06-11T11:59:32.167547",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "foo (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6b_extra_page",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "page": 1
+    },
+    "timestamp": "2026-06-11T11:59:32.539048",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "page (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6b_extra_offset",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "offset": 0
+    },
+    "timestamp": "2026-06-11T11:59:32.899436",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "offset (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6b_extra_lang",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "language": "zh"
+    },
+    "timestamp": "2026-06-11T11:59:33.266572",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "language (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6b_extra_sort",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "sort": "relevance"
+    },
+    "timestamp": "2026-06-11T11:59:34.638466",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "sort (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6b_extra_debug",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "debug": true
+    },
+    "timestamp": "2026-06-11T11:59:35.014058",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "debug (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6b_extra_random",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "random_key": 12345
+    },
+    "timestamp": "2026-06-11T11:59:35.384671",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "random_key (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6c_multi_extra",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "foo": "bar",
+      "baz": 123
+    },
+    "timestamp": "2026-06-11T11:59:35.734380",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "foo (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6d_cap_Query",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "Query": "deep learning"
+    },
+    "timestamp": "2026-06-11T11:59:37.135577",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "Query (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6d_cap_Collection",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "Collection": "journal"
+    },
+    "timestamp": "2026-06-11T11:59:37.525779",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "Collection (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6d_cap_TopK",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "Top_K": 3
+    },
+    "timestamp": "2026-06-11T11:59:37.895055",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "Top_K (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6d_upper_TOPK",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "TOP_K": 3
+    },
+    "timestamp": "2026-06-11T11:59:38.249150",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "TOP_K (extra_forbidden) extra inputs are not permitted",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6e_missing_query",
+    "payload": {
+      "collection": "journal",
+      "top_k": 3
+    },
+    "timestamp": "2026-06-11T11:59:38.635153",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0,
+      0,
+      0
+    ],
+    "first_title": "管理人处分财产制度的修改和完善"
+  },
+  {
+    "label": "6e_missing_collection",
+    "payload": {
+      "query": "AI",
+      "top_k": 3
+    },
+    "timestamp": "2026-06-11T11:59:39.067284",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "collection (missing) field required",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "6e_missing_topk",
+    "payload": {
+      "query": "AI",
+      "collection": "journal"
+    },
+    "timestamp": "2026-06-11T11:59:39.453307",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.020036887994634475,
+      0.016822547234950726,
+      0.016626794258373205,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625
+    ],
+    "first_title": "人工智能技术发展与主要国家技术布局"
+  },
+  {
+    "label": "6f_empty_filters",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "filters": {}
+    },
+    "timestamp": "2026-06-11T11:59:40.305362",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "6f_null_filters",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid",
+      "enable_rerank": false,
+      "score_threshold": 0.0,
+      "retrieval_config": 200,
+      "filters": null
+    },
+    "timestamp": "2026-06-11T11:59:41.063051",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "6g_minimal",
+    "payload": {
+      "query": "AI",
+      "collection": "journal"
+    },
+    "timestamp": "2026-06-11T11:59:41.606938",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 10,
+    "num_results": 10,
+    "scores": [
+      0.020036887994634475,
+      0.016950228542407315,
+      0.016499112950916616,
+      0.01639344262295082,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015873015873015872,
+      0.015625
+    ],
+    "first_title": "人工智能技术发展与主要国家技术布局"
+  },
+  {
+    "label": "6g_minimal_topk",
+    "payload": {
+      "query": "AI",
+      "collection": "journal",
+      "top_k": 3
+    },
+    "timestamp": "2026-06-11T11:59:42.213241",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.020036887994634475,
+      0.016950228542407315,
+      0.016499112950916616
+    ],
+    "first_title": "人工智能技术发展与主要国家技术布局"
+  },
+  {
+    "label": "good_en_hybrid",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid"
+    },
+    "timestamp": "2026-06-11T11:59:43.570663",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.017174245584758725,
+      0.01639344262295082,
+      0.01639344262295082
+    ],
+    "first_title": "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别"
+  },
+  {
+    "label": "good_cn_hybrid",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "hybrid"
+    },
+    "timestamp": "2026-06-11T11:59:44.104914",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "success",
+    "code": 0,
+    "msg": "",
+    "result_type": "OK",
+    "total": 3,
+    "num_results": 3,
+    "scores": [
+      0.032266458495966696,
+      0.025052505250525055,
+      0.02471590909090909
+    ],
+    "first_title": "我国深度学习研究二十年透视"
+  },
+  {
+    "label": "good_en_rerank_journal",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:59:44.696028",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "good_en_rerank_conf",
+    "payload": {
+      "query": "deep learning",
+      "collection": "conference",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T11:59:55.271887",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "bad_dense",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "dense"
+    },
+    "timestamp": "2026-06-11T12:00:06.024881",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "bad_sparse",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "retrieval_mode": "sparse"
+    },
+    "timestamp": "2026-06-11T12:00:06.463692",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "retrieval_mode (enum) input should be 'filter', 'keyword', 'semantic' or 'hybrid'",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "bad_cn_rerank",
+    "payload": {
+      "query": "深度学习",
+      "collection": "journal",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T12:00:06.923981",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "HTTP 500: {'error': {'message': '请求上游地址失败 (request id: 202606111200074518859232Kn7fD9w)', 'type': 'gk_api_error', 'param': '', 'code': 'do_request_failed'}}",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "bad_thesis_rerank",
+    "payload": {
+      "query": "deep learning",
+      "collection": "thesis",
+      "top_k": 3,
+      "enable_rerank": true
+    },
+    "timestamp": "2026-06-11T12:00:14.026072",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 11002,
+    "msg": "ReadTimeout",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  },
+  {
+    "label": "bad_filter_year",
+    "payload": {
+      "query": "deep learning",
+      "collection": "journal",
+      "top_k": 3,
+      "filters": {
+        "year": 2022
+      }
+    },
+    "timestamp": "2026-06-11T12:00:24.904435",
+    "http_status": 200,
+    "raw_body_keys": [
+      "status",
+      "code",
+      "msg",
+      "data"
+    ],
+    "status": "error",
+    "code": 400,
+    "msg": "body (value_error) 过滤字段 year 必须使用数组",
+    "result_type": "NULL_DATA",
+    "total": null,
+    "num_results": 0,
+    "scores": []
+  }
+]

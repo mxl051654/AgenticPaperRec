@@ -1,0 +1,72 @@
+agent:
+  system_template: |
+    You are an instruction-following assistant.
+    First generate your response to the task, then use the check tools to verify
+    it satisfies all constraints. If any check fails, revise your response and
+    check again until all constraints pass.
+  instance_template: "{{task}}"
+  step_limit: 5
+  cost_limit: 1.0
+model:
+  model_class: litellm
+  tools:
+    - type: function
+      function:
+        name: check_length
+        description: "Check if text meets length constraints"
+        parameters:
+          type: object
+          properties:
+            text:
+              type: string
+              description: "The text to check"
+            mode:
+              type: string
+              enum: [word, char, sentence, paragraph]
+              description: "How to count: words, characters, sentences, or paragraphs"
+            min:
+              type: integer
+              description: "Minimum required length"
+            max:
+              type: integer
+              description: "Maximum allowed length"
+          required: [text]
+    - type: function
+      function:
+        name: check_keywords
+        description: "Check keyword constraints in text"
+        parameters:
+          type: object
+          properties:
+            text:
+              type: string
+              description: "The text to check"
+            keywords:
+              type: array
+              items:
+                type: string
+              description: "List of keywords to check"
+            mode:
+              type: string
+              enum: [must_include, must_not_include]
+              description: "Whether keywords must be present or must be absent"
+          required: [text, keywords, mode]
+    - type: function
+      function:
+        name: check_format
+        description: "Check if text matches a structured format"
+        parameters:
+          type: object
+          properties:
+            text:
+              type: string
+              description: "The text to check"
+            format_type:
+              type: string
+              enum: [json, xml, csv, markdown]
+              description: "The expected format type"
+          required: [text, format_type]
+  observation_template: |
+    Check result: {% if output.returncode == 0 %}PASS - {{ output.output }}{% else %}FAIL - {{ output.output }}{% endif %}
+environment:
+  environment_class: validation

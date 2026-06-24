@@ -1,0 +1,75 @@
+agent:
+  system_template: |
+    You are a helpful AI assistant. Follow ALL instructions precisely.
+
+    WORKFLOW:
+    1. Write your response to the user's request as plain text (NOT as a tool call argument).
+    2. Then call the checking tools to verify your response meets each requirement.
+    3. If any check fails, write a revised response and re-check.
+
+    IMPORTANT: Your actual answer must be in your message text content, NOT inside tool call arguments.
+    Tool calls are ONLY for verification — they do NOT count as your response.
+  instance_template: "{{task}}"
+  step_limit: 10
+  cost_limit: 5.0
+model:
+  model_class: litellm
+  tools:
+    - type: function
+      function:
+        name: check_keywords
+        description: "Check if the text includes, excludes, or has a certain frequency of specific keywords."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            mode: {type: string, enum: [include, exclude, frequency], description: "'include' = must contain all keywords, 'exclude' = must NOT contain any, 'frequency' = keyword must appear N times."}
+            keywords: {type: array, items: {type: string}, description: "List of keywords to check."}
+            frequency: {type: integer, description: "Required count (only for mode=frequency)."}
+          required: [text, mode, keywords]
+    - type: function
+      function:
+        name: check_length
+        description: "Check if the text meets a length requirement (words, sentences, or paragraphs)."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            unit: {type: string, enum: [words, sentences, paragraphs], description: "What to count."}
+            relation: {type: string, enum: [at least, less than, exactly], description: "Comparison relation."}
+            count: {type: integer, description: "Target count."}
+          required: [text, unit, relation, count]
+    - type: function
+      function:
+        name: check_format
+        description: "Check if the text follows a specific structural format."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            format_type: {type: string, enum: [json, bullet_list, title, sections, highlights, constrained_response], description: "The format to verify."}
+            count: {type: integer, description: "Expected count."}
+          required: [text, format_type]
+    - type: function
+      function:
+        name: check_startend
+        description: "Check how the text starts or ends."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            check_type: {type: string, enum: [ends_with, starts_with, quoted], description: "What to check."}
+            phrase: {type: string, description: "The phrase to match."}
+          required: [text, check_type]
+    - type: function
+      function:
+        name: check_language
+        description: "Detect the language of the text."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            language: {type: string, description: "Expected language name (e.g. '英语', '中文')."}
+          required: [text, language]
+environment:
+  environment_class: multi_if

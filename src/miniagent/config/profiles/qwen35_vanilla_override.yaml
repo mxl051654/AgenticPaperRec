@@ -1,0 +1,11 @@
+# Qwen3.5-35B-A3B model kwargs override for benchmark runs
+# Use with: --config-spec qwen35_vanilla_override
+model:
+  model_kwargs:
+    temperature: 0.7
+    top_p: 0.8
+    max_tokens: 8192
+    presence_penalty: 1.5
+    chat_template_kwargs:
+      enable_thinking: false
+    drop_params: true

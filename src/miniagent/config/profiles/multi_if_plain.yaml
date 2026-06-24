@@ -1,0 +1,14 @@
+agent:
+  system_template: |
+    You are a helpful AI assistant. Follow all instructions in the user's message carefully.
+  instance_template: "{{task}}"
+  step_limit: 10
+  cost_limit: 3.0
+model:
+  model_class: litellm
+  tools: []
+environment:
+  environment_class: noop
+user_agent:
+  type: static
+  turns: []

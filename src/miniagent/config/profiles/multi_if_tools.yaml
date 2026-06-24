@@ -1,0 +1,123 @@
+agent:
+  system_template: |
+    You are a helpful AI assistant. Follow ALL instructions in the user's message precisely.
+
+    WORKFLOW:
+    1. Write your response to the user's request as plain text (NOT as a tool call argument).
+    2. Then call the checking tools to verify your response meets each requirement.
+    3. If any check fails, write a revised response and re-check.
+
+    IMPORTANT: Your actual answer must be in your message text content, NOT inside tool call arguments.
+    Tool calls are ONLY for verification — they do NOT count as your response.
+  instance_template: "{{task}}"
+  step_limit: 10
+  cost_limit: 5.0
+model:
+  model_class: litellm
+  tools:
+    - type: function
+      function:
+        name: check_keywords
+        description: "Check if the text includes, excludes, or has a certain frequency of specific keywords."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            mode: {type: string, enum: [include, exclude, frequency], description: "'include' = must contain all keywords, 'exclude' = must NOT contain any, 'frequency' = keyword must appear N times."}
+            keywords: {type: array, items: {type: string}, description: "List of keywords to check."}
+            frequency: {type: integer, description: "Required count (only for mode=frequency)."}
+          required: [text, mode, keywords]
+    - type: function
+      function:
+        name: check_length
+        description: "Check if the text meets a length requirement (words, sentences, or paragraphs)."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            unit: {type: string, enum: [words, sentences, paragraphs], description: "What to count."}
+            relation: {type: string, enum: [at least, less than, exactly], description: "Comparison relation."}
+            count: {type: integer, description: "Target count."}
+          required: [text, unit, relation, count]
+    - type: function
+      function:
+        name: check_language
+        description: "Detect the language of the text."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            language: {type: string, description: "Expected language code (e.g. 'en', 'zh', 'fr')."}
+          required: [text, language]
+    - type: function
+      function:
+        name: check_format
+        description: "Check if the text follows a specific structural format."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            format_type: {type: string, enum: [json, bullet_list, title, sections, highlights, constrained_response], description: "The format to verify."}
+            count: {type: integer, description: "Expected count (e.g. number of bullet lists, sections)."}
+            section_headers: {type: array, items: {type: string}, description: "Expected section header names (for sections)."}
+          required: [text, format_type]
+    - type: function
+      function:
+        name: check_startend
+        description: "Check how the text starts or ends."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            check_type: {type: string, enum: [ends_with, starts_with, quoted], description: "'ends_with'/'starts_with' = match phrase, 'quoted' = wrapped in quotes."}
+            phrase: {type: string, description: "The phrase to match (for ends_with/starts_with)."}
+          required: [text, check_type]
+    - type: function
+      function:
+        name: check_content
+        description: "Check content properties like placeholders or postscript."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            check_type: {type: string, enum: [placeholders, postscript], description: "What to check."}
+            count: {type: integer, description: "Expected count (e.g. number of placeholders)."}
+          required: [text, check_type]
+    - type: function
+      function:
+        name: check_case
+        description: "Check letter casing requirements."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            check_type: {type: string, enum: [all_uppercase, all_lowercase, capital_word_frequency], description: "Casing check type."}
+            count: {type: integer, description: "Target count (for capital_word_frequency)."}
+            relation: {type: string, enum: [at least, less than, exactly], description: "Comparison (for capital_word_frequency)."}
+          required: [text, check_type]
+    - type: function
+      function:
+        name: check_punctuation
+        description: "Check punctuation usage."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            check_type: {type: string, enum: [no_comma], description: "'no_comma' = must not contain commas."}
+          required: [text, check_type]
+    - type: function
+      function:
+        name: check_paragraph_first_word
+        description: "Check that a specific paragraph starts with a specific word."
+        parameters:
+          type: object
+          properties:
+            text: {type: string, description: "The response text to check."}
+            paragraph_index: {type: integer, description: "1-based paragraph index."}
+            first_word: {type: string, description: "Expected first word (lowercase)."}
+          required: [text, paragraph_index, first_word]
+environment:
+  environment_class: multi_if
+user_agent:
+  type: static
+  turns: []

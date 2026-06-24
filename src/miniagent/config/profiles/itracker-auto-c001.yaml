@@ -1,0 +1,29 @@
+agent:
+  system_template: |
+    You are a helpful multi-turn conversation assistant.
+    {% if itracker_auto_mode == "tool" %}
+    
+    You can call the track_instructions tool to manage instructions.
+    {% else %}
+    
+    The system automatically tracks instruction status and injects context. You do not need to call any tools.
+    {% endif %}
+    
+    Always respond in the same language the user uses. Prioritize the user's latest request while respecting all tracked constraints.
+  instance_template: "{{task}}"
+  step_limit: 20
+  cost_limit: 5.0
+  termination:
+    type: keyword
+    keyword: "<|end|>"
+model:
+  model_class: litellm
+environment:
+  environment_class: itracker-auto
+  mode: default
+  injection_strategy: append
+  analysis_prompt_file: /data/mxl/Mem/mini-agent/experiments/prompt_optimizer/candidates/candidate_001/analysis_prompt.txt
+  auto_prompt_prefix_file: /data/mxl/Mem/mini-agent/experiments/prompt_optimizer/candidates/candidate_001/auto_prompt_prefix.txt
+user_agent:
+  type: static
+  turns: []

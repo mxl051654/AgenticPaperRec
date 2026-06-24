@@ -1,0 +1,25 @@
+agent:
+  system_template: |
+    You are a helpful AI assistant. Engage in a natural conversation with the user.
+  instance_template: "{{task}}"
+  step_limit: 30
+  cost_limit: 3.0
+model:
+  model_class: litellm
+  model_name: "openai//data/hf/Qwen/Qwen3.5-35B-A3B"
+  model_kwargs:
+    api_base: "http://localhost:8005/v1"
+    api_key: "EMPTY"
+    # Non-thinking mode recommended params (general tasks)
+    temperature: 0.7
+    top_p: 0.8
+    max_tokens: 8192
+    presence_penalty: 1.5
+    # Disable Qwen3.5 thinking mode
+    chat_template_kwargs:
+      enable_thinking: false
+    drop_params: true
+  cost_tracking: ignore_errors
+  tools: []
+environment:
+  environment_class: noop

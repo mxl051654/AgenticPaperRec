@@ -1,0 +1,26 @@
+agent:
+  system_template: |
+    You are a helpful AI assistant. Engage in a natural conversation with the user.
+  instance_template: "{{task}}"
+  step_limit: 40
+  cost_limit: 8.0
+model:
+  model_class: litellm
+  tools: []
+environment:
+  environment_class: memoryos
+  injection_mode: append_user
+  retrieval_top_k: 3
+  llm_model: "/data/hf/Qwen/Qwen2.5-7B-Instruct"
+  openai_api_key: "fake"
+  openai_base_url: "http://localhost:8002/v1"
+  embedding_model_name: "/data/hf/BAAI/bge-m3"
+  short_term_capacity: 10
+  mid_term_capacity: 2000
+  long_term_knowledge_capacity: 100
+  retrieval_queue_capacity: 7
+  mid_term_heat_threshold: 5.0
+  mid_term_similarity_threshold: 0.6
+user_agent:
+  type: static
+  turns: []

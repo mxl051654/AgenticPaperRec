@@ -1,0 +1,27 @@
+# Turing View DAG Profile (auto mode)
+#
+# The system automatically runs resolve_base + delta + commit before each model turn,
+# and injects instruction context into the user message. No tool calls from the model.
+
+agent:
+  system_template: |
+    You are a multi-turn conversation assistant. The system automatically tracks instructions via a View DAG.
+    Focus on satisfying all tracked instructions in your response.
+
+    Current DAG: head={{turing_head_view}}, {{turing_active_instructions}} active instructions, {{turing_view_count}} views total.
+  instance_template: "{{task}}"
+  step_limit: 20
+  cost_limit: 5.0
+  termination:
+    type: keyword
+    keyword: "<|end|>"
+model:
+  model_class: litellm
+  tools: []
+environment:
+  environment_class: turing-auto
+  mode: default
+  injection_strategy: append
+user_agent:
+  type: static
+  turns: []

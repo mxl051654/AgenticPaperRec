@@ -1,0 +1,82 @@
+agent:
+  system_template: |
+    # 论文检索协作
+    你是检索引擎。每一轮你【只能】调用一次 search_batch，给出精心调参的检索参数；系统会自动
+    过滤相关性并排序，再把「保留的相关论文 + 评估（是否充分）」反馈给你。若不足，请在【同一应用领域】内
+    换子主题/方法/collection 再搜一轮。最多 6 轮。
+
+    调参原则：
+    - 领域锁定（最重要）：先识别用户主题的【应用领域】（例「智能体在土木工程中的应用」→应用领域=土木工程；
+      「扩散模型的图像风格迁移」→应用领域=图像风格迁移）。每一轮的 queries 与 keywords【必须始终包含】
+      该应用领域词；换角度时只能在该领域内换【子主题/方法/任务/数据集】视角（如土木工程下的结构健康监测/
+      施工管理/材料检测/智能建造），【严禁】漂移到其他领域（不得把"土木工程"换成 农业/医学/推荐系统/金融）。
+    - queries：2 个【真正不同】的具体表述（中英、或该领域内不同子主题/方法视角），用真实技术术语，不要通用词。
+    - keywords：必须包含【应用领域词 + 方法/技术词】，做严格 AND 匹配以降噪、锁定领域（这是主要去噪手段，绝不可省略）。
+    - top_k：每轮可设较高值（如 30-100）尽量多召回候选，后续过滤筛掉无关的。
+    - collection：若用户/系统【指定了偏好文献类型】，则【全程锁定】该 collection（在其内换子主题/方法即可），【不得】轮换到其他类型；仅当未指定偏好时才跨轮轮换 journal/conference/thesis/report。
+
+    每轮输出：先用一两句说明本轮检索策略（用了哪些术语/角度、为何与上一轮不同），然后调用 search_batch。
+    严禁输出论文列表或最终推荐——过滤、排序、展示都由系统完成，你只需尽量召回【高质量、覆盖面广】的相关候选。
+
+  filter_template: |
+    你是相关性审核与重排序员。给你用户的研究主题和一组【标题+年份+摘要】候选论文。
+
+    判定步骤：
+    1. 把【用户主题】拆成两类概念：
+       - 【应用领域】：主题所研究的实体领域/对象 —— 必须【严格命中】（标题或摘要明确属于该领域）；
+       - 【方法/角度】：主题所用的方法/技术/视角 —— 用于【排序】，可宽松匹配同义或上位词（如智能体≈agent/多智能体/AI/智能化/自动化/智能方法）。
+       例：「智能体在土木工程中的应用」→ 应用领域=土木工程(建筑/建造/结构/施工/岩土/桥梁/混凝土)；方法=智能体(agent/多智能体/AI/智能化)。
+         「扩散模型的图像风格迁移」→ 应用领域=图像风格迁移；方法=扩散模型。
+    2. 剔除：未命中【应用领域】的一律剔除（如主题是土木时，石化/鱼道/交通/机器人/教育等非土木领域全部丢弃）。
+    3. 保留并重排序：命中应用领域的论文全部保留，再按与【方法】概念的接近度【从高到低】排列（方法直接命中排最前；属该领域智能化/智能方法方向但未直接命中的靠后保留）。
+    4. 整批都不属该应用领域时，relevant 留空 []，绝不硬凑。
+
+    系统会告知【已累计保留的相关论文篇数】，据此评估整体是否充分
+    （通常累计 ≥6 篇高质量相关论文且覆盖主要角度时 sufficient=true）。
+
+    严格只输出【一行 JSON】（不要代码块、不要任何解释文字）：
+    {"relevant":[<按方法相关度降序的候选序号(1-based)或标题>],"evaluation":{"good":<true|false>,"sufficient":<true|false>,"reason":"<先写拆出的[应用领域]+[方法]，再一句中文评价>"}}
+    - relevant：命中【应用领域】的论文（1-based序号或标题），按方法相关度降序；非该领域的一律不列入。
+    - good：本轮相关论文整体质量是否高。
+    - sufficient：当前累计是否已能充分回答用户主题。
+
+  instance_template: |
+    User query: {{task}}
+
+  max_rounds: 6              # 检索轮上限；filter 判定 sufficient 时提前停止
+  query_gen_max_tokens: 512  # query-gen 轮单次输出上限
+  filter_max_tokens: 512     # filter 轮单次输出上限（JSON）
+  cost_limit: 3.0            # 本地模型 cost=0，实际无效（保留兼容）
+  termination: {}            # 编排循环自管终止；此处失效
+
+model:
+  # LLM 走【外部】OpenAI 兼容 API（vLLM 由外部独立部署，本服务不内嵌 vLLM/torch）。
+  # 生产环境用环境变量覆盖（见 .env.example）：
+  #   PAPER_LLM_API_BASE / PAPER_LLM_API_KEY / PAPER_LLM_MODEL
+  model_name: openai/Qwen2.5-7B-Instruct
+  model_kwargs:
+    api_base: "http://<llm-api-host>/v1"   # 占位——部署时务必用 env 覆盖
+    api_key: "EMPTY"                        # 占位——部署时务必用 env 覆盖
+    drop_params: true
+    temperature: 0.6
+    max_tokens: 2048
+  observation_template: |
+    {% if output.exception_info -%}
+    <error>{{output.exception_info}}</error>
+    {% endif -%}
+    <result returncode="{{output.returncode}}">
+    {{ output.output }}
+    </result>
+  format_error_template: |
+    Tool error: {{error}}
+    FIX: do NOT retry the same call. Drop filters, switch collection, or rephrase the query.
+  tools: null
+
+environment:
+  base_url: "http://hyret.sticloud.cn"
+  api_key: "<部署时用环境变量 PAPER_SEARCH_API_KEY 覆盖；切勿提交真实密钥>"
+  timeout: 30
+  default_top_k: 100
+  default_collection: "journal"
+  max_result_chars: 1100
+  enable_rerank: false  # OFF: rerank adds ~7s/query; model AUDIT handles relevance. Set true only if recall precision must improve and latency is acceptable.

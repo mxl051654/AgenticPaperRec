@@ -1,0 +1,13 @@
+agent:
+  system_template: "{{system_prompt}}"
+  instance_template: "{{task}}"
+  step_limit: 10
+  cost_limit: 5.0
+model:
+  model_class: litellm
+  tools: []
+environment:
+  environment_class: multi_if
+user_agent:
+  type: static
+  turns: []

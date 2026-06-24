@@ -1,0 +1,4011 @@
+{
+  "query": [
+    {
+      "name": "broad_en",
+      "params": {
+        "query": "deep learning",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.017174245584758725,
+          0.01639344262295082,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_e1049abaaf7d8215f621d41e04dbe1cf",
+          "QKLW_f24a38e0ce50cacc1dd3a82a3ed2f06f",
+          "QKLW_20124d2666f0e4d154d478f79f27670e"
+        ],
+        "titles": [
+          "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别",
+          "我国深度学习研究二十年透视",
+          "基于人工神经网络的高分五号高光谱影像悬浮泥沙浓度反演方法"
+        ],
+        "keywords": [
+          [
+            "无人驾驶",
+            "交通标志牌识别",
+            "深度学习",
+            "深层卷积神经网络",
+            "稠密网络"
+          ],
+          [
+            "学习科学",
+            "深度学习",
+            "研究透视",
+            "发展脉络"
+          ],
+          [
+            "神经网络校正器",
+            "机器学习",
+            "高光谱",
+            "高分五号卫星",
+            "水质",
+            "悬浮泥沙浓度"
+          ]
+        ],
+        "content_preview": [
+          "Key words: Autonomous driving, Traffic sign recognition, Deep learning, Deep convolution neural network, Dense network",
+          "The ﬁndings are: ①The development of deep learning research in China can be summarized into three stages; the early budd",
+          "## 4 Conclusion\nA</sub><sup>T</sup><sub>N</sub><sup>h</sup><sub>N</sub><sup>is</sup><sub>c</sub><sup>s</sup><sub>a</sub>"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "broad_cn",
+      "params": {
+        "query": "深度学习",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.032266458495966696,
+          0.025052505250525055,
+          0.024799311926605505
+        ],
+        "doc_ids": [
+          "QKLW_f24a38e0ce50cacc1dd3a82a3ed2f06f",
+          "QKLW_9850ea84a98d2076da9841c5aeeeee46",
+          "QKLW_1896bf61723a3f8c6c626a70f54748be"
+        ],
+        "titles": [
+          "我国深度学习研究二十年透视",
+          "高功率电磁学中的智能计算技术",
+          "数据驱动的人工智能技术在电力设备状态分析中的研究与应用"
+        ],
+        "keywords": [
+          [
+            "学习科学",
+            "深度学习",
+            "研究透视",
+            "发展脉络"
+          ],
+          [
+            "麦克斯韦方程组",
+            "计算电磁学",
+            "高功率电磁",
+            "人工智能(AI)",
+            "智能电磁计算"
+          ],
+          [
+            "人工智能",
+            "电力设备",
+            "数据驱动",
+            "状态分析",
+            "图像识别",
+            "故障诊断"
+          ]
+        ],
+        "content_preview": [
+          "基于此,本研究旨在通过对我国深度学习相关文献进行系统梳理,了解我国深度学习研究脉络,掌握我国深度学习主要研究领域,探究我国深度学习发展历程,以期能为我国深度学习研究与发展提供一定的指导。核心研究问题包括:①我国深度学习发展脉络如何?各自有什",
+          "除了使用单一模型以外,对于一些特殊的电磁问题,采用多种 AI算法包括深度学习和传统 ML来进行混合建模,也可以获得较好的性能表现<sup>[25]</sup>。在深度学习算法+传统 ML算法的研究中,ML算法在整体模型中的作用主要有:1)数",
+          "### 1.2深度学习\n深度学习是人工智能技术连接主义学派的代表，起源于对人工神经网络的研究。深度学习方法是一类具有多隐层的自动从原始数据中挖掘规律的算法，通过组合各类非线性模块来构建深层网络模\n![TABLE/2_0_CROP.png]("
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "specific_transformer",
+      "params": {
+        "query": "transformer attention mechanism",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.029957522915269395,
+          0.029957522915269395,
+          0.02904040404040404
+        ],
+        "doc_ids": [
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_4f03a9b5b085552eb2eb483ec51a2499",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8"
+        ],
+        "titles": [
+          "",
+          "基于差异化和空间约束的自动图像描述模型",
+          ""
+        ],
+        "keywords": [
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "多头注意力机制",
+            "图像描述",
+            "差异性",
+            "空间约束",
+            "模态融合"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ]
+        ],
+        "content_preview": [
+          "Fig. 4 shows an example of the shifted window mechanism for computing attention in the Swin Transformer Layer and intra-",
+          "![FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg](FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg)\n*生成描述: A boat sitting in the water",
+          "*Fig. 4. An illustration of the shifted window mechanism for computing attention in the Swin Transformer Layer, intra-do"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "specific_llm",
+      "params": {
+        "query": "large language model GPT",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.030679156908665108,
+          0.022769567597153803,
+          0.021954236239950527
+        ],
+        "doc_ids": [
+          "QKLW_8c99243239adcdd0140e5c3a0f86330d",
+          "QKLW_1d8962b76be197911646b414308948d7",
+          "QKLW_1d8962b76be197911646b414308948d7"
+        ],
+        "titles": [
+          "大语言模型对批评隐喻分析中隐喻识别的应用性研究",
+          "自然语言提示驱动的智能信息分析模式研究",
+          "自然语言提示驱动的智能信息分析模式研究"
+        ],
+        "keywords": [
+          [
+            "大语言模型",
+            "ChatGPT",
+            "批评隐喻分析",
+            "隐喻识别",
+            "隐喻阐释",
+            "隐喻说明"
+          ],
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ],
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ]
+        ],
+        "content_preview": [
+          "Key words : large language models; ChatGPT; critical metaphor analysis; metaphor identification; metaphor interpretation",
+          "## Research on the Intelligent Information Analysis Mode Driven by Natural Language Prompting\nLei Ming\n(School of Inform",
+          "## 0  引言\n近年来,以深度学习为代表的人工智能技术取得了突破性进展。研究者在缩放定律指导下,对扩大模型规模进行了持续探索<sup>[1]</sup>。 OpenAI于2020年发布了具有1750亿参数的开创性文本生成模型 GPT-3<"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "specific_diffusion",
+      "params": {
+        "query": "diffusion model image generation",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.01639344262295082,
+          0.01639344262295082,
+          0.016129032258064516
+        ],
+        "doc_ids": [
+          "QKLW_9966cd97914e8a3142859a7fd75ab28d",
+          "QKLW_20124d2666f0e4d154d478f79f27670e",
+          "QKLW_c3aa3f955727b86476bfb2f891ca7fb0"
+        ],
+        "titles": [
+          "WSGSA模型在C2H4/空气湍流扩散火焰温度和烟尘预测中的应用",
+          "基于人工神经网络的高分五号高光谱影像悬浮泥沙浓度反演方法",
+          "逆合成孔径成像雷达隐身目标零样本识别"
+        ],
+        "keywords": [
+          [
+            "辐射换热",
+            "WSGSA模型",
+            "烟尘辐射",
+            "火焰的湍流扩散",
+            "烟灰集料"
+          ],
+          [
+            "神经网络校正器",
+            "机器学习",
+            "高光谱",
+            "高分五号卫星",
+            "水质",
+            "悬浮泥沙浓度"
+          ],
+          [
+            "逆合成孔径成像雷达",
+            "零样本学习",
+            "隐身目标"
+          ]
+        ],
+        "content_preview": [
+          "The GRI3.0 detailed chemical reaction mechanism[18] is adopted.\n### 2.3 Soot generation model\nThe Moss-Brookes two-equat",
+          "process d for the imag‐ s <sup>o</sup><sub>te</sub><sup>f</sup><sub>r</sub><sup>3</sup><sub>m</sub><sup>1</sup><sub>s</s",
+          "A target learning and recognition method with zero-shot learning (ZSL ) is proposed for solving the problem above . Firs"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "specific_cn_nlp",
+      "params": {
+        "query": "自然语言处理 预训练模型",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.029906956136464335,
+          0.029551337359792925,
+          0.02904040404040404
+        ],
+        "doc_ids": [
+          "QKLW_24651f394afa60396acbf6c7eb12e138",
+          "QKLW_32b34a8b312ae779f0dea2d0ca66411f",
+          "QKLW_1d8962b76be197911646b414308948d7"
+        ],
+        "titles": [
+          "基于预训练语言模型的BERT-CNN多层级专利分类研究",
+          "CNN_BiLSTM双通道维吾尔语名词短语指代消解",
+          "自然语言提示驱动的智能信息分析模式研究"
+        ],
+        "keywords": [
+          [
+            "专利",
+            "文本分类",
+            "BERT"
+          ],
+          [
+            "卷积神经网络",
+            "长短时记忆网络",
+            "指代消解",
+            "词向量"
+          ],
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ]
+        ],
+        "content_preview": [
+          "传统的词向量,如 Word2Vec<sup>[</sup>8]和GloVe<sup>[</sup>11],主要通过建立语言模型<sup>[</sup>12]获得,在表达多义词方面存在较大缺陷。为此,Peters等<sup>[13</sup>",
+          "## [作者简介]\n![FIGURE/4_1_CROP.png](FIGURE/4_1_CROP.png)\n张江(1991－),男(汉族),山西大同人,硕士研究生,主要研究领域为自然语言处理。\n田生伟(1973 -）,男（汉族),新疆乌鲁木",
+          "1)自然语言提示以自然语言形式驱动大语言模型。大语言模型的提示方法分为软提示和硬提示两大类<sup>[4]</sup>。软提示指可嵌入模型参数学习过程进行更新的向量,实际使用存在不可解释性和闭源大语言模型的不可更新性两方面问题。硬提示就是以"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "specific_cn_cv",
+      "params": {
+        "query": "计算机视觉 目标检测",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.03177805800756621,
+          0.029211087420042643,
+          0.02803921568627451
+        ],
+        "doc_ids": [
+          "QKLW_bc53a9ae68200dcb360fe379cd602b9d",
+          "QKLW_507a91f788804d745eeaf0127bc8b4f4",
+          "QKLW_d5bc84926c848132ec8e0c03dc10ae48"
+        ],
+        "titles": [
+          "KThin-YOLOV7:轻量级的焊接件表面缺陷检测",
+          "基于计算机视觉的钢结构表面缺陷智能识别研究综述",
+          "基于YOLOv8的车载红外目标检测改进算法研究"
+        ],
+        "keywords": [
+          [
+            "焊接件表面缺陷",
+            "目标检测",
+            "YOLOv7-tiny",
+            "RFB",
+            "ThinNeck",
+            "K-means++"
+          ],
+          [
+            "计算机视觉",
+            "钢结构表面缺陷",
+            "深度学习",
+            "智能识别"
+          ],
+          [
+            "机器视觉",
+            "车载红外目标检测算法",
+            "YOLOv8",
+            "辅助驾驶",
+            "图像识别",
+            "C2F-DA",
+            "Focal-SioU"
+          ]
+        ],
+        "content_preview": [
+          "## 作者简介\n卢开喜，硕士，主要研究方向为目标检测与图像分割。\nE-mail:1632875540@qq. com\n段先华，博士，教授，主要研究方向为计算机视觉、模式识别、数据融合等。\n陶宇诚，硕士，主要研究方向为计算机视觉、目标检测。\n",
+          "#### 1.2.3目标检测\n目标检测是计算机视觉领域的核心问题之一,它的任务是找出图像中的感兴趣目标以及位置和大小。传统的目标检测的方法主要包括区域选择、特征提取和分类三个阶段,随着深度学习技术的进步,其强大的表征能力以及丰富的特征表示使",
+          "## 3 YOLOv8车载夜间红外目标检测算法的改进  \n### 3.1 增加160×160 pixels大特征图预测层\nYOLOv8网络分别使用80×80 pixels,40×40 pixels,20×20 pixels 3种不同输出特征"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "compound_rl",
+      "params": {
+        "query": "reinforcement learning reward shaping policy gradient",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.032018442622950824,
+          0.030303030303030304,
+          0.02761904761904762
+        ],
+        "doc_ids": [
+          "QKLW_993558828bd27131c77994d5c993aa66",
+          "QKLW_6b744d2505db6f767e3ea07724f8c4d5",
+          "QKLW_6b744d2505db6f767e3ea07724f8c4d5"
+        ],
+        "titles": [
+          "基于强化学习的多智能体协同电子对抗方法",
+          "",
+          ""
+        ],
+        "keywords": [
+          [
+            "协同决策",
+            "强化学习",
+            "策略梯度",
+            "电子对抗仿真"
+          ],
+          [
+            "Endoatmosphericinterception",
+            "Missileguidance",
+            "Reinforcementlearning",
+            "Markovdecisionprocess",
+            "Recurrentneuralnetworks"
+          ],
+          [
+            "Endoatmosphericinterception",
+            "Missileguidance",
+            "Reinforcementlearning",
+            "Markovdecisionprocess",
+            "Recurrentneuralnetworks"
+          ]
+        ],
+        "content_preview": [
+          "Key words: collaborative decision-making; reinforcement learning; policy gradient; electronic countermeasure simulation",
+          "Therefore, in the scenario with the shaping reward Eq. (28), even Case 3, where the observation contains only angular in",
+          "#### 3.1.1. What is deterministic policy gradient?\nIn RL, the ultimate goal of an agent is to optimize its policy by max"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "compound_multimodal",
+      "params": {
+        "query": "multimodal fusion vision language model",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.02021800281293952,
+          0.019314019314019312,
+          0.01685024914765277
+        ],
+        "doc_ids": [
+          "QKLW_c507df314400f10dc68796374c757398",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8"
+        ],
+        "titles": [
+          "基于改进DAN的自然场景下越南文字的识别",
+          "",
+          ""
+        ],
+        "keywords": [
+          [
+            "声调语言文字",
+            "越南语文字",
+            "变音符号",
+            "注意力漂移",
+            "场景文本识别"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ]
+        ],
+        "content_preview": [
+          "Based on the decoupled attention network( DAN) algorithm, this paper designs a visual feature and sequence feature fusio",
+          "The organizational structure of this paper is as follows.\nSection II summarizes some relevant research to the proposed f",
+          "## II. RELATED WORK\nThe image fusion and vision Transformer are two of the most relevant techniques to our method, here "
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "abbr_gan",
+      "params": {
+        "query": "GAN generative adversarial network",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.02854251012145749,
+          0.02546333601933924,
+          0.02474972191323693
+        ],
+        "doc_ids": [
+          "QKLW_144f3d088b666feddf712ea3869be787",
+          "QKLW_9d14ddf9b7162ff1ad374d192c510647",
+          "QKLW_446becf3e3ec888747f132da86779156"
+        ],
+        "titles": [
+          "Skip-cycleGAN:一种果园苹果异源图像配准模型",
+          "基于自注意力对抗的深度子空间聚类",
+          "基于生成对抗网络的乳腺癌组织病理图像样本均衡化"
+        ],
+        "keywords": [
+          [
+            "图像配准",
+            "异源图像",
+            "生成对抗网络",
+            "跳跃连接",
+            "岭回归损失"
+          ],
+          [
+            "子空间聚类",
+            "生成对抗网络",
+            "自注意力模型",
+            "深度学习"
+          ],
+          [
+            "机器学习",
+            "样本均衡化",
+            "生成对抗网络",
+            "组织切片",
+            "数据增强"
+          ]
+        ],
+        "content_preview": [
+          "Key words:image registration;heterologous images;generative adversarial network;skip connection;ridge regression loss",
+          "[35] Goodfellow I, Pouget-Abadie J, Mirza M, Xu B, Warde-Farley D, Ozair S, et al. Generative adversarial nets. In: Proc",
+          "判别器逐渐学习分辨真实数据和伪造数据,同时模型通过反馈梯度信息修正生成器。另一方面,修正过的生成器将产生下一批伪数据,用于判别器的检验和优化。经过二者的对抗训练优化代价函数,最终达到稳态。生成器 G尽可能模拟真实数据生成人造样本,判别器 D"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "abbr_rnn",
+      "params": {
+        "query": "RNN LSTM sequence modeling",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.030117753623188408,
+          0.030090497737556562,
+          0.02964426877470356
+        ],
+        "doc_ids": [
+          "QKLW_2663110fcf698d646731bd05956f43d7",
+          "QKLW_2cd356b605a11dfd2174965ee449b26c",
+          "QKLW_9cb1cf4b16a43edba113fd06fc1fab55"
+        ],
+        "titles": [
+          "基于注意力机制和CNN-LSTM融合模型的锂电池SOC预测",
+          "基于遥感和深度学习的输电线路地表水深预测",
+          "基于混合神经网络的短期供热负荷预测模型研究"
+        ],
+        "keywords": [
+          [
+            "锂电池",
+            "荷电状态",
+            "卷积神经网络",
+            "长短时记忆神经网络",
+            "注意力机制"
+          ],
+          [
+            "深度学习模型",
+            "GRU",
+            "LSTM-S2S",
+            "LSTM",
+            "地表水深"
+          ],
+          [
+            "智慧供热",
+            "供热负荷预测",
+            "小波分解",
+            "单支重构",
+            "卷积神经网络",
+            "长短时记忆神经网络"
+          ]
+        ],
+        "content_preview": [
+          "尽管 RNN采用了1种非常深的前馈网络结构,</sub>但理论和经验表明 RNN在序列较长时的预测效果较差</sub>[14]。LSTM神经网络作为 RNN的1种变体,解决了 RNN在训练过程中容易出现的梯度消失与梯度爆炸问题[15]。图3",
+          "LSTM是一种特殊的 RNN。 RNNs最早是在20世纪80年代开发的,这些网络的神经元之间有连接,并形成一个定向循环。这种类型的结构创造了一个内部的自循环单元,使得它能够显示动态的时间行为。 RNNs具有重复模块的链状结构(图2)。图中,",
+          "### 2.2  LSTM\nLSTM神经网络是1种深度学习网络,用于解决递   归神经网络(recurrentneural network,RNN)在处理大规模长时间序列时会产生梯度消失的问题<sup>[11]</sup>。 LSTM神经网"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "very_specific",
+      "params": {
+        "query": "LoRA low-rank adaptation fine-tuning",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.01639344262295082,
+          0.01639344262295082,
+          0.016129032258064516
+        ],
+        "doc_ids": [
+          "QKLW_52b7a03163c63f8ff03686107ce7d280",
+          "QKLW_6b744d2505db6f767e3ea07724f8c4d5",
+          "QKLW_a4db5239b8aeb6cfba2f7c514c334a71"
+        ],
+        "titles": [
+          "",
+          "",
+          "基于参数迁移的变工况轴承故障诊断方法研究"
+        ],
+        "keywords": [
+          [
+            "networkcompression",
+            "channelpruning",
+            "depthwiseseparableconvolution",
+            "batchnormalization"
+          ],
+          [
+            "Endoatmosphericinterception",
+            "Missileguidance",
+            "Reinforcementlearning",
+            "Markovdecisionprocess",
+            "Recurrentneuralnetworks"
+          ],
+          [
+            "变工况",
+            "轴承故障诊断",
+            "深度迁移学习",
+            "参数迁移",
+            "稠密神经网络"
+          ]
+        ],
+        "content_preview": [
+          "### 5.4 Ablation Study on Fine-Tuning\nHere we perform the ablation study on fine-tuning to further validate the effectiv",
+          "![FIGURE/bgxb-e202401036/9_2_CROP.png](FIGURE/bgxb-e202401036/9_2_CROP.png)\n*Fig. 7. Training curves.*\n![TABLE/bgxb-e202",
+          "A depthwise separable convolution layer was introduced to reconstruct the convolutional layer of the dense neural networ"
+        ]
+      },
+      "error": null
+    }
+  ],
+  "collection": [
+    {
+      "name": "collection_journal",
+      "params": {
+        "query": "deep learning neural network",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.031544957774465976,
+          0.021027655048273603,
+          0.02026266416510319
+        ],
+        "doc_ids": [
+          "QKLW_e1049abaaf7d8215f621d41e04dbe1cf",
+          "QKLW_3ca9f58ff20d6c1bc453edebdb030716",
+          "QKLW_472ddfeea27d7901c180237d3b11b03e"
+        ],
+        "titles": [
+          "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别",
+          "",
+          "基于BiLSTM-NFC的地下水埋深预测方法研究"
+        ],
+        "keywords": [
+          [
+            "无人驾驶",
+            "交通标志牌识别",
+            "深度学习",
+            "深层卷积神经网络",
+            "稠密网络"
+          ],
+          [
+            "gaussiancolorednoise",
+            "higher-ordercu-mulant",
+            "multiplesources",
+            "particleswarmoptimization(PSO)algorithm",
+            "PSO-BPneuralnetwork"
+          ],
+          [
+            "地下水埋深预测",
+            "双向长短时记忆循环神经网络",
+            "非全连接神经网络",
+            "深度学习模型",
+            "自适应矩估计优化函数",
+            "耦合激活函数",
+            "动态学习率"
+          ]
+        ],
+        "content_preview": [
+          "Key words: Autonomous driving, Traffic sign recognition, Deep learning, Deep convolution neural network, Dense network",
+          "In terms of generalization performance, Deep Learning (DL) has made significant progress [25-27], and the generalization",
+          "Key words: groundwater depth prediction; bi⁃directional long short term memory recurrent neural network; non⁃fully conne"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "collection_conference",
+      "params": {
+        "query": "deep learning neural network",
+        "collection": "conference",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.03036576949620428,
+          0.027777777777777776,
+          0.026022913256955812
+        ],
+        "doc_ids": [
+          "HY_0FB0F5095F99E1CB94840F36E7D94DD4",
+          "HY_B5F408B7744853564AC050D5F684A05F",
+          "HY_7214603D53F8BB97FA1D8A9CDA526218"
+        ],
+        "titles": [
+          "RELIABILITY ANALYSIS CONSIDERING FOR EDGE COMPUTING SERVER SOFTWARE",
+          "Research on Defect Diagnosis Method of Reactor Acoustic Vibration Method Based on Deep Learning",
+          "Sentiment Analysis on Reviews:Understanding eWOM Using Deep Learning"
+        ],
+        "keywords": [
+          [
+            "ReliabilityAnalysis",
+            "DeepLearning",
+            "EdgeComputing",
+            "OpenSourceSoftware"
+          ],
+          [],
+          [
+            "eWOM",
+            "sentimentanalysis",
+            "machinelearning",
+            "deeplearning"
+          ]
+        ],
+        "content_preview": [
+          "## 2. Reliability Analysis Based on Deep Learning for Edge Computing Software\nThe learning structure of the deep learnin",
+          "## 3 Reactor condition evaluation method based on deep learning\nT Referring to the successful application experience of ",
+          "Deep learning is a sub-field of machine learning based on artificial neural networks (ANN), it can be used in supervised"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "collection_thesis",
+      "params": {
+        "query": "deep learning neural network",
+        "collection": "thesis",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.01639344262295082,
+          0.01639344262295082,
+          0.016129032258064516
+        ],
+        "doc_ids": [
+          "XW_76FEBBC6232FA241D94B4AF81823E0FB",
+          "XW_693B9A4EB5375F4CC50ED75189BDAEB2",
+          "XW_2E444A4B14E7F893C6463A8702B16098"
+        ],
+        "titles": [
+          "智能反射面辅助毫米波MISO系统的信道估计",
+          "基于神经网络地震拓频的逆时偏移成像方法研究",
+          "基于卷积神经网络的人群计数和密度估计算法研究"
+        ],
+        "keywords": [
+          [
+            "毫米波通信",
+            "多输入单输出系统",
+            "智能反射面",
+            "信道估计",
+            "深度学习"
+          ],
+          [
+            "神经网络",
+            "逆时偏移",
+            "成像"
+          ],
+          [
+            "卷积神经网络",
+            "人群计数",
+            "密度估计"
+          ]
+        ],
+        "content_preview": [
+          "Secondly, in the channel estimation research based on deep learning, the neural network framework constructed by deep le",
+          "本文设计的多任务神经网络详细架构如图4-3所示。其中,包括1个输入层,13个卷积层,ReLU和 Tanh两个激活函数以及2个输出层。输入数据元尺寸为6464。在隐藏层,每个卷积层设置32个固定大小为99的卷积核,用于捕获特征,隐藏层参数由两",
+          "## 4  Part IV. crowd counting and density estimation algorithm based on convolutional neural network  \n### 4.1  Density "
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "collection_report",
+      "params": {
+        "query": "deep learning neural network",
+        "collection": "report",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.02291666666666667,
+          0.01639344262295082,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "7a2f4eee5fa339967d782409aa52ebca",
+          "c11c471ad48b1405bf50593dc3633a16",
+          "3d2d7a2ebc21dfdd7bc3222a5c9743b8"
+        ],
+        "titles": [
+          "Compact deep neural network models of the visual cortex",
+          "A flexible digital compute-in-memory chip for edge intelligence",
+          "The Widening AI Value Gap"
+        ],
+        "keywords": [
+          [
+            "Deep Neural Networks",
+            "Visual Cortex",
+            "Model Compression",
+            "Neural Responses",
+            "Macaque V4",
+            "Computational Neuroscience"
+          ],
+          [
+            "flexible electronics",
+            "compute-in-memory",
+            "edge intelligence",
+            "integrated circuit",
+            "neural network",
+            "wearable devices"
+          ],
+          [
+            "AI Value Gap",
+            "Future-built Companies",
+            "Agentic AI",
+            "Revenue Growth",
+            "Cost Reduction",
+            "Digital Transformation",
+            "BCG Research"
+          ]
+        ],
+        "content_preview": [
+          "71. Richards, B. A. et al. A deep learning framework for neuroscience. Nat. Neurosci. 22, 1761–1770 (2019). Article CAS ",
+          "38. Xu, C. et al. Depth-based subgraph convolutional neural networks. In 2018 24th International Conference on Pattern R",
+          "### Subscribe to our Artificial Intelligence E-Alert.\n    Subscribe\n            [Manage Subscriptions ](https://www.bcg."
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "collection_patent",
+      "params": {
+        "query": "deep learning neural network",
+        "collection": "patent",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.01639344262295082,
+          0.01639344262295082,
+          0.016129032258064516
+        ],
+        "doc_ids": [
+          "330d4fa8b1cf1e9809b5eb1f6c719b6d",
+          "a17aa7260311c436649491219baddc15",
+          "961d6d7ccedf865c7489ee7bf3759622"
+        ],
+        "titles": [
+          "一种基于机器学习算法的中压配网馈线分类方法",
+          "一种基于云计算的在线分布式的电能存储系统",
+          "一种基于高光谱特征参数的马铃薯叶片含水量监测方法"
+        ],
+        "keywords": [
+          [],
+          [],
+          []
+        ],
+        "content_preview": [
+          "技术领域\n本发明涉及配电网馈线分类领域，特别是涉及一种基于机器学习算法的中压配网馈线分类方法。\n背景技术\n中压配电网是电能分配的重要环节，数量众多的配电网馈线是造成线损的主要源头。配网线损的主要类型有统计线损、理论线损、管理线损、有损线损、",
+          "\"",
+          "表1 表征植株水分状况的特征光谱数据库\n<base:Image he=\\\"187\\\" wi=\\\"478\\\" file=\\\"556059DEST_PATH_IMAGE001.JPG\\\" imgContent=\\\"drawing\\\" imgFo"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "collection_standard",
+      "params": {
+        "query": "deep learning neural network",
+        "collection": "standard",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.01639344262295082,
+          0.01639344262295082,
+          0.016129032258064516
+        ],
+        "doc_ids": [
+          "058870ffd83f36b9a2cfb1b46c96c71f",
+          "62cbe0cacc2b372af2195873c7a28444",
+          "058870ffd83f36b9a2cfb1b46c96c71f"
+        ],
+        "titles": [
+          "全分布式工业控制网络 第 1 部分: 总则",
+          "眼科光学 接触镜 第6部分:机械性能试验方法",
+          "全分布式工业控制网络 第 1 部分: 总则"
+        ],
+        "keywords": [
+          [],
+          [],
+          []
+        ],
+        "content_preview": [
+          "# 3.2\n网络拓扑 network topology\n对网络中的分支和节点的略图式安排。\n[GB/T 5271.18—2008, 定义 18.01.04]",
+          "1",
+          "# 3.1\n网络 network\n对各个实体及其互联所作的一种安排。\n[GB/T 5271.18—2008，定义 18.01.01]"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "collection_techupdates",
+      "params": {
+        "query": "deep learning neural network",
+        "collection": "techupdates",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.02886002886002886,
+          0.01639344262295082,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "b6b3e43c415e2739405965fd0f034f74",
+          "5a0ad79eb7e8e7efced8c18bdf0f39df",
+          "a95bf5f6e4179352c0e2ca98b596d863"
+        ],
+        "titles": [
+          "开发者发布本地AI会议笔记应用Talat，数据不出设备",
+          "谷歌宣布Gemini 3 Deep Think深度思考大模型升级",
+          "DeepSeek发布梁文锋署名新论文并开源记忆模块Engram"
+        ],
+        "keywords": [
+          [],
+          [],
+          []
+        ],
+        "content_preview": [
+          "开发者发布本地AI会议笔记应用Talat，数据不出设备\n2026年3月24日，独立开发者Nick Payne与Mike Franklin推出Mac端AI会议笔记应用Talat。该应用利用Apple Neural Engine在本地运行语音识",
+          "谷歌宣布Gemini 3 Deep Think深度思考大模型升级\n2026年2月13日，谷歌宣布对Gemini 3 Deep Think进行重大升级，推出专门针对科学、研究与工程场景的“推理模式”。该版本于2月12日起向Google AI ",
+          "DeepSeek发布梁文锋署名新论文并开源记忆模块Engram\n1月12日晚，DeepSeek发布由梁文锋署名的新论文《Conditional Memory via Scalable Lookup》，提出条件记忆概念，通过引入可扩展查找记忆"
+        ]
+      },
+      "error": null
+    }
+  ],
+  "retrieval_mode": [
+    {
+      "name": "mode_hybrid",
+      "params": {
+        "query": "transformer self-attention mechanism",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_mode": "hybrid"
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.029418126757516764,
+          0.028531243721117136,
+          0.027263007840342125,
+          0.0261986301369863,
+          0.02546333601933924
+        ],
+        "doc_ids": [
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_307a4998f5c94a10f51bb135173505d5"
+        ],
+        "titles": [
+          "",
+          "",
+          "",
+          "",
+          "一种基于自注意力机制的用户评论情感分类方法"
+        ],
+        "keywords": [
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "注意力机制",
+            "卷积神经网络",
+            "情感分类",
+            "自然语言处理",
+            "用户评论"
+          ]
+        ],
+        "content_preview": [
+          "Fig. 3. Two successive Swin Transformer Layers. W-MSA and SW-MSA are multi-head self-attention modules with regular and ",
+          "png](EQUATION/zdhxb-ywb202207005/4_4_CROP.png)\n*公式*\n(3)\nThen, the attention function basically computes the dot-product ",
+          "(4) where Wo,Wk,Wv E RCxd are learnable parameters of three linear projection layers, d is the dimension of the query, k",
+          "First of all, we devise a self-attention-based intra-domain fusion unit to effectively integrate the global interactions",
+          "Key words: self-attention; convolutional neural network; sentiment classification; natural language processing; user com"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "mode_dense",
+      "params": {
+        "query": "transformer self-attention mechanism",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_mode": "dense"
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "mode_sparse",
+      "params": {
+        "query": "transformer self-attention mechanism",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_mode": "sparse"
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "cn_mode_hybrid",
+      "params": {
+        "query": "注意力机制 深度学习",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_mode": "hybrid"
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.03252247488101534,
+          0.03252247488101534,
+          0.02967032967032967,
+          0.0293236301369863,
+          0.02749719416386083
+        ],
+        "doc_ids": [
+          "QKLW_ea081107ab4abfb105405939eef26a7c",
+          "QKLW_9d14ddf9b7162ff1ad374d192c510647",
+          "QKLW_cea8dbe28481018b85651e9f9b3a9619",
+          "QKLW_47e3198d031998f821d80b2af151c9a0",
+          "QKLW_ad8d2015d017ed2b4094fe5a779c76b1"
+        ],
+        "titles": [
+          "采用多视角注意力的声音事件定位与检测",
+          "基于自注意力对抗的深度子空间聚类",
+          "基于自适应感受野的多尺度显著性目标检测",
+          "采用多尺度注意力机制的旋转机械故障诊断方法",
+          "基于LSTM-多头混合注意力的可解释换道意图预测"
+        ],
+        "keywords": [
+          [
+            "声音事件定位与检测",
+            "深度学习",
+            "多视角注意力",
+            "通道注意力",
+            "多头自注意力"
+          ],
+          [
+            "子空间聚类",
+            "生成对抗网络",
+            "自注意力模型",
+            "深度学习"
+          ],
+          [
+            "显著性检测",
+            "自适应感受野",
+            "注意力机制",
+            "多尺度特征"
+          ],
+          [
+            "旋转机械",
+            "故障诊断",
+            "随机丢弃",
+            "多尺度特征提取",
+            "注意力机制"
+          ],
+          [
+            "自动驾驶汽车",
+            "换道意图预测",
+            "注意力机制",
+            "长短期记忆神经网络(LSTM)",
+            "Shapley加性解释方法(SHAP)"
+          ]
+        ],
+        "content_preview": [
+          "## 2 注意力机制\n人类听觉注意力可以对感兴趣的声音予以关注,在时频域和空间域中分辨不同属性和不同方位的信号。在深度学习中,注意力机制模拟人类感知系统的机制,对输入特征的不同部分之间动态分配不同的权重或关注程度,自动选择重要特征或信息<s",
+          "在数据表示学习时，我们可以加深网络深度学习更深层的表示[28]，但通常来说网络并不是越深越好，由于AE网络深度过长导致一些信息丢失，尤其是某个特定特征[29-30].为了解决这一问题，注意力模型（Attention model)[30l被提",
+          "## 2 相关工作  \n### 2.1 注意力机制\n注意力机制概念最先被Treisman等[10]<sub>提出,作</sub>为一种特征筛选和增强的有效手段,现已广泛应用在深度学习的各方面。注意力机制可分为空间注意力机制和通道注意力机制,",
+          "## 1注意力机制\n注意力机制和人类视觉注意力机制类似，当人们在观察目标对象时，会重点关注目标对象而忽略其他物品。注意力机制本质是对关注部分给以较高权重，对不需要关注部分给以较低权重，进而从大量信息中有针对性的选择出当前任务的关键信息[12",
+          "人类视觉系统可以快速地发现复杂场景中的显著区域,采用更仔细的识别方法来获取更有效的详细信息,通过选择性感知机制减少数据量并抑制其他不重要的信息。受此启发,注意力机制的核心思想是模仿人类视觉系统的选择性感知机制,动态调整输入数据的特征权重,将"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "cn_mode_dense",
+      "params": {
+        "query": "注意力机制 深度学习",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_mode": "dense"
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "cn_mode_sparse",
+      "params": {
+        "query": "注意力机制 深度学习",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_mode": "sparse"
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    }
+  ],
+  "top_k": [
+    {
+      "name": "topk_1",
+      "params": {
+        "query": "reinforcement learning",
+        "collection": "journal",
+        "top_k": 1
+      },
+      "summary": {
+        "total": 1,
+        "num_returned": 1,
+        "scores": [
+          0.030776515151515152
+        ],
+        "doc_ids": [
+          "QKLW_b6064d9dab06d3a8291bca68e26c1bc3"
+        ],
+        "titles": [
+          "基于Dueling DDQN的无人车换道决策模型"
+        ],
+        "keywords": [
+          [
+            "无人车",
+            "换道决策",
+            "双深度Q网络"
+          ]
+        ],
+        "content_preview": [
+          "[15] MIRCHEVSKA B,PEK C,WERLINGM,et al.High-level decision making for safe and reasonable autonomous lane changing using"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "topk_3",
+      "params": {
+        "query": "reinforcement learning",
+        "collection": "journal",
+        "top_k": 3
+      },
+      "summary": {
+        "total": 3,
+        "num_returned": 3,
+        "scores": [
+          0.030776515151515152,
+          0.028474711270410194,
+          0.025460793502030614
+        ],
+        "doc_ids": [
+          "QKLW_b6064d9dab06d3a8291bca68e26c1bc3",
+          "QKLW_993558828bd27131c77994d5c993aa66",
+          "QKLW_b6064d9dab06d3a8291bca68e26c1bc3"
+        ],
+        "titles": [
+          "基于Dueling DDQN的无人车换道决策模型",
+          "基于强化学习的多智能体协同电子对抗方法",
+          "基于Dueling DDQN的无人车换道决策模型"
+        ],
+        "keywords": [
+          [
+            "无人车",
+            "换道决策",
+            "双深度Q网络"
+          ],
+          [
+            "协同决策",
+            "强化学习",
+            "策略梯度",
+            "电子对抗仿真"
+          ],
+          [
+            "无人车",
+            "换道决策",
+            "双深度Q网络"
+          ]
+        ],
+        "content_preview": [
+          "[15] MIRCHEVSKA B,PEK C,WERLINGM,et al.High-level decision making for safe and reasonable autonomous lane changing using",
+          "Key words: collaborative decision-making; reinforcement learning; policy gradient; electronic countermeasure simulation",
+          "[18] WANG P,CHAN C Y,DE LA FORTELLE A.A reinforcement learning based approach for automated lane change maneuvers[C]</su"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "topk_5",
+      "params": {
+        "query": "reinforcement learning",
+        "collection": "journal",
+        "top_k": 5
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.030776515151515152,
+          0.028474711270410194,
+          0.025460793502030614,
+          0.02201757171588864,
+          0.021030405405405406
+        ],
+        "doc_ids": [
+          "QKLW_b6064d9dab06d3a8291bca68e26c1bc3",
+          "QKLW_993558828bd27131c77994d5c993aa66",
+          "QKLW_b6064d9dab06d3a8291bca68e26c1bc3",
+          "QKLW_3570fd3e8b41b9aabdf1941346735b9f",
+          "QKLW_5a0994f45648049901d4255c5534be88"
+        ],
+        "titles": [
+          "基于Dueling DDQN的无人车换道决策模型",
+          "基于强化学习的多智能体协同电子对抗方法",
+          "基于Dueling DDQN的无人车换道决策模型",
+          "基于粒子群优化和深度强化学习的策略搜索方法",
+          "基于分层强化学习的无人机机动决策"
+        ],
+        "keywords": [
+          [
+            "无人车",
+            "换道决策",
+            "双深度Q网络"
+          ],
+          [
+            "协同决策",
+            "强化学习",
+            "策略梯度",
+            "电子对抗仿真"
+          ],
+          [
+            "无人车",
+            "换道决策",
+            "双深度Q网络"
+          ],
+          [
+            "粒子群优化",
+            "策略搜索",
+            "深度强化学习",
+            "策略梯度",
+            "强化学习"
+          ],
+          [
+            "机动决策",
+            "强化学习",
+            "分层网络",
+            "策略梯度",
+            "人工智能"
+          ]
+        ],
+        "content_preview": [
+          "[15] MIRCHEVSKA B,PEK C,WERLINGM,et al.High-level decision making for safe and reasonable autonomous lane changing using",
+          "Key words: collaborative decision-making; reinforcement learning; policy gradient; electronic countermeasure simulation",
+          "[18] WANG P,CHAN C Y,DE LA FORTELLE A.A reinforcement learning based approach for automated lane change maneuvers[C]</su",
+          "## 1 引言\n深度强化学习DRL(Deep Reinforcement Learning)<sup>[</sup>1]结合了深度学习 DL(DeepLearn- ing)<sup>[</sup>2]的感知能力和强化学习RL(Reinfor",
+          "## Research on UAV Maneuver Decision-making Based on Hierarchical Reinforcement Learning\nYANG Shengqi<sup>1</sup>,TIAN M"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "topk_10",
+      "params": {
+        "query": "reinforcement learning",
+        "collection": "journal",
+        "top_k": 10
+      },
+      "summary": {
+        "total": 10,
+        "num_returned": 10,
+        "scores": [
+          0.030776515151515152,
+          0.028474711270410194,
+          0.025460793502030614,
+          0.02201757171588864,
+          0.021030405405405406,
+          0.020543350662418247,
+          0.020192136630492796,
+          0.019285714285714288,
+          0.01886936592818946,
+          0.01768756795940558
+        ],
+        "doc_ids": [
+          "QKLW_b6064d9dab06d3a8291bca68e26c1bc3",
+          "QKLW_993558828bd27131c77994d5c993aa66",
+          "QKLW_b6064d9dab06d3a8291bca68e26c1bc3",
+          "QKLW_3570fd3e8b41b9aabdf1941346735b9f",
+          "QKLW_5a0994f45648049901d4255c5534be88",
+          "QKLW_5a0994f45648049901d4255c5534be88",
+          "QKLW_6b744d2505db6f767e3ea07724f8c4d5",
+          "QKLW_2a3ed427fecaf149ae68e8def7362870",
+          "QKLW_7723d3b2fedff4d5f78a595a371d8a05",
+          "QKLW_63fc7396615cdc212c065aa7a537f2d5"
+        ],
+        "titles": [
+          "基于Dueling DDQN的无人车换道决策模型",
+          "基于强化学习的多智能体协同电子对抗方法",
+          "基于Dueling DDQN的无人车换道决策模型",
+          "基于粒子群优化和深度强化学习的策略搜索方法",
+          "基于分层强化学习的无人机机动决策",
+          "基于分层强化学习的无人机机动决策",
+          "",
+          "基于值学习与策略梯度的深度强化学习在核工程领域的适配性分析",
+          "基于深度强化学习的智能船舶航迹跟踪控制",
+          "基于深度强化学习的自动驾驶车控制算法研究"
+        ],
+        "keywords": [
+          [
+            "无人车",
+            "换道决策",
+            "双深度Q网络"
+          ],
+          [
+            "协同决策",
+            "强化学习",
+            "策略梯度",
+            "电子对抗仿真"
+          ],
+          [
+            "无人车",
+            "换道决策",
+            "双深度Q网络"
+          ],
+          [
+            "粒子群优化",
+            "策略搜索",
+            "深度强化学习",
+            "策略梯度",
+            "强化学习"
+          ],
+          [
+            "机动决策",
+            "强化学习",
+            "分层网络",
+            "策略梯度",
+            "人工智能"
+          ],
+          [
+            "机动决策",
+            "强化学习",
+            "分层网络",
+            "策略梯度",
+            "人工智能"
+          ],
+          [
+            "Endoatmosphericinterception",
+            "Missileguidance",
+            "Reinforcementlearning",
+            "Markovdecisionprocess",
+            "Recurrentneuralnetworks"
+          ],
+          [
+            "人工智能",
+            "深度强化学习",
+            "值函数",
+            "策略梯度"
+          ],
+          [
+            "智能船舶",
+            "航迹跟踪控制",
+            "深度强化学习",
+            "视线导航法"
+          ],
+          [
+            "神经网络",
+            "强化学习",
+            "自动驾驶",
+            "DDPG算法",
+            "actor-critic网络",
+            "LSTM"
+          ]
+        ],
+        "content_preview": [
+          "[15] MIRCHEVSKA B,PEK C,WERLINGM,et al.High-level decision making for safe and reasonable autonomous lane changing using",
+          "Key words: collaborative decision-making; reinforcement learning; policy gradient; electronic countermeasure simulation",
+          "[18] WANG P,CHAN C Y,DE LA FORTELLE A.A reinforcement learning based approach for automated lane change maneuvers[C]</su",
+          "## 1 引言\n深度强化学习DRL(Deep Reinforcement Learning)<sup>[</sup>1]结合了深度学习 DL(DeepLearn- ing)<sup>[</sup>2]的感知能力和强化学习RL(Reinfor",
+          "## Research on UAV Maneuver Decision-making Based on Hierarchical Reinforcement Learning\nYANG Shengqi<sup>1</sup>,TIAN M",
+          "Key words:maneuver decision-making;reinforcement learning;hierarchical network;policy gradient; artificial intelligence\n",
+          "It is unacceptable for an endoatmospheric interception that contains considerable uncertainties.\nReinforcement learning ",
+          "## Adaptability Analysis of Value-based and Policy-based Deep Reinforcement Learning in Nuclear Field\nTAN Sichaol,23,*, ",
+          "Key words: intelligent ships;tracking control;deep reinforcement learning (DRL);line-of-sight algorithm",
+          "## Research on Autopilot Control Algorithm Based on Deep Reinforcement Learning\nWANG Bingchen, SI Huaiwei, TAN Guozhen\n("
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "topk_20",
+      "params": {
+        "query": "reinforcement learning",
+        "collection": "journal",
+        "top_k": 20
+      },
+      "summary": {
+        "total": 20,
+        "num_returned": 20,
+        "scores": [
+          0.030776515151515152,
+          0.028474711270410194,
+          0.025460793502030614,
+          0.02201757171588864,
+          0.021030405405405406,
+          0.020543350662418247,
+          0.020192136630492796,
+          0.019285714285714288,
+          0.01886936592818946,
+          0.01781524926686217,
+          0.01639344262295082,
+          0.01639344262295082,
+          0.016129032258064516,
+          0.015873015873015872,
+          0.015873015873015872,
+          0.015384615384615385,
+          0.015384615384615385,
+          0.014705882352941176,
+          0.014705882352941176,
+          0.014492753623188406
+        ],
+        "doc_ids": [
+          "QKLW_b6064d9dab06d3a8291bca68e26c1bc3",
+          "QKLW_993558828bd27131c77994d5c993aa66",
+          "QKLW_b6064d9dab06d3a8291bca68e26c1bc3",
+          "QKLW_3570fd3e8b41b9aabdf1941346735b9f",
+          "QKLW_5a0994f45648049901d4255c5534be88",
+          "QKLW_5a0994f45648049901d4255c5534be88",
+          "QKLW_6b744d2505db6f767e3ea07724f8c4d5",
+          "QKLW_2a3ed427fecaf149ae68e8def7362870",
+          "QKLW_7723d3b2fedff4d5f78a595a371d8a05",
+          "QKLW_63fc7396615cdc212c065aa7a537f2d5",
+          "QKLW_2a3ed427fecaf149ae68e8def7362870",
+          "QKLW_3570fd3e8b41b9aabdf1941346735b9f",
+          "QKLW_41c72f59bbaa7f9da953b298a41839cf",
+          "QKLW_bd2e618eb2af66d6dbc0b749ffec86b7",
+          "QKLW_3570fd3e8b41b9aabdf1941346735b9f",
+          "QKLW_6b744d2505db6f767e3ea07724f8c4d5",
+          "QKLW_3570fd3e8b41b9aabdf1941346735b9f",
+          "QKLW_6b744d2505db6f767e3ea07724f8c4d5",
+          "QKLW_3570fd3e8b41b9aabdf1941346735b9f",
+          "QKLW_6b744d2505db6f767e3ea07724f8c4d5"
+        ],
+        "titles": [
+          "基于Dueling DDQN的无人车换道决策模型",
+          "基于强化学习的多智能体协同电子对抗方法",
+          "基于Dueling DDQN的无人车换道决策模型",
+          "基于粒子群优化和深度强化学习的策略搜索方法",
+          "基于分层强化学习的无人机机动决策",
+          "基于分层强化学习的无人机机动决策",
+          "",
+          "基于值学习与策略梯度的深度强化学习在核工程领域的适配性分析",
+          "基于深度强化学习的智能船舶航迹跟踪控制",
+          "基于深度强化学习的自动驾驶车控制算法研究",
+          "基于值学习与策略梯度的深度强化学习在核工程领域的适配性分析",
+          "基于粒子群优化和深度强化学习的策略搜索方法",
+          "",
+          "面向能耗的柔性作业车间调度研究方法综述",
+          "基于粒子群优化和深度强化学习的策略搜索方法",
+          "",
+          "基于粒子群优化和深度强化学习的策略搜索方法",
+          "",
+          "基于粒子群优化和深度强化学习的策略搜索方法",
+          ""
+        ],
+        "keywords": [
+          [
+            "无人车",
+            "换道决策",
+            "双深度Q网络"
+          ],
+          [
+            "协同决策",
+            "强化学习",
+            "策略梯度",
+            "电子对抗仿真"
+          ],
+          [
+            "无人车",
+            "换道决策",
+            "双深度Q网络"
+          ],
+          [
+            "粒子群优化",
+            "策略搜索",
+            "深度强化学习",
+            "策略梯度",
+            "强化学习"
+          ],
+          [
+            "机动决策",
+            "强化学习",
+            "分层网络",
+            "策略梯度",
+            "人工智能"
+          ],
+          [
+            "机动决策",
+            "强化学习",
+            "分层网络",
+            "策略梯度",
+            "人工智能"
+          ],
+          [
+            "Endoatmosphericinterception",
+            "Missileguidance",
+            "Reinforcementlearning",
+            "Markovdecisionprocess",
+            "Recurrentneuralnetworks"
+          ],
+          [
+            "人工智能",
+            "深度强化学习",
+            "值函数",
+            "策略梯度"
+          ],
+          [
+            "智能船舶",
+            "航迹跟踪控制",
+            "深度强化学习",
+            "视线导航法"
+          ],
+          [
+            "神经网络",
+            "强化学习",
+            "自动驾驶",
+            "DDPG算法",
+            "actor-critic网络",
+            "LSTM"
+          ],
+          [
+            "人工智能",
+            "深度强化学习",
+            "值函数",
+            "策略梯度"
+          ],
+          [
+            "粒子群优化",
+            "策略搜索",
+            "深度强化学习",
+            "策略梯度",
+            "强化学习"
+          ],
+          [
+            "edgecomputing",
+            "heterogeneity",
+            "matchingtheory",
+            "servicefunction",
+            "unmannedaerialvehicle"
+          ],
+          [
+            "柔性作业车间调度",
+            "能耗",
+            "节能",
+            "多目标优化"
+          ],
+          [
+            "粒子群优化",
+            "策略搜索",
+            "深度强化学习",
+            "策略梯度",
+            "强化学习"
+          ],
+          [
+            "Endoatmosphericinterception",
+            "Missileguidance",
+            "Reinforcementlearning",
+            "Markovdecisionprocess",
+            "Recurrentneuralnetworks"
+          ],
+          [
+            "粒子群优化",
+            "策略搜索",
+            "深度强化学习",
+            "策略梯度",
+            "强化学习"
+          ],
+          [
+            "Endoatmosphericinterception",
+            "Missileguidance",
+            "Reinforcementlearning",
+            "Markovdecisionprocess",
+            "Recurrentneuralnetworks"
+          ],
+          [
+            "粒子群优化",
+            "策略搜索",
+            "深度强化学习",
+            "策略梯度",
+            "强化学习"
+          ],
+          [
+            "Endoatmosphericinterception",
+            "Missileguidance",
+            "Reinforcementlearning",
+            "Markovdecisionprocess",
+            "Recurrentneuralnetworks"
+          ]
+        ],
+        "content_preview": [
+          "[15] MIRCHEVSKA B,PEK C,WERLINGM,et al.High-level decision making for safe and reasonable autonomous lane changing using",
+          "Key words: collaborative decision-making; reinforcement learning; policy gradient; electronic countermeasure simulation",
+          "[18] WANG P,CHAN C Y,DE LA FORTELLE A.A reinforcement learning based approach for automated lane change maneuvers[C]</su",
+          "## 1 引言\n深度强化学习DRL(Deep Reinforcement Learning)<sup>[</sup>1]结合了深度学习 DL(DeepLearn- ing)<sup>[</sup>2]的感知能力和强化学习RL(Reinfor",
+          "## Research on UAV Maneuver Decision-making Based on Hierarchical Reinforcement Learning\nYANG Shengqi<sup>1</sup>,TIAN M",
+          "Key words:maneuver decision-making;reinforcement learning;hierarchical network;policy gradient; artificial intelligence\n",
+          "It is unacceptable for an endoatmospheric interception that contains considerable uncertainties.\nReinforcement learning ",
+          "## Adaptability Analysis of Value-based and Policy-based Deep Reinforcement Learning in Nuclear Field\nTAN Sichaol,23,*, ",
+          "Key words: intelligent ships;tracking control;deep reinforcement learning (DRL);line-of-sight algorithm",
+          "## Research on Autopilot Control Algorithm Based on Deep Reinforcement Learning\nWANG Bingchen, SI Huaiwei, TAN Guozhen\n(",
+          "In the field of nuclear engineering, decision-making often involves high-dimensional state parameters, and these state p",
+          "Keywords:particleswarmoptimization;strategysearch;deepreinforcementlearning;policygradi ent;reinforcementlearning",
+          "### 2.2 Machine Learning-Based Methods\nMachine learning techniques had been widely adopted for task scheduling and resou",
+          "### 3.2 基于机器学习\n常用的机器学习方法主要有强化学习(Reinforcement Learning, RL)、深度强化学习(Deep Reinforcement Learning,DRL)与神经网络(Neural Network,",
+          "## 2 相关工作\n标准的强化学习模型被表示为一个马尔可夫 决策过程MDP(MarkovDecisionProcess),由一个agent和一个环境E在多个离散的时间步骤上交互组成<sup>[3</sup>]。在每一个时间步骤t,agent",
+          "[42] Furfaro R, Scorsoglio A, Linares R, Massari M. Adaptive generalized ZEM-ZEV feedback guidance for planetary landing",
+          "[19] C'EdricC,OlivierS,PierreYO.GEP-PG:Decouplingex         plorationandexploitationindeepreinforcementlearningalgorithm",
+          "[31] Xie R, Dempster AG. An on-line deep learning framework for low-thrust trajectory optimisation. Aero Sci Technol 202",
+          "## Astrategysearchmethodbasedonparticleswarm optimizationanddeepreinforcementlearning\nPENGKun-yan,YINXiang,LIUXiao-zhu,L",
+          "[37] Schulman J, Wolski F, Dhariwal P, Radford A, Klimov O. Proximal policy optimizationalgorithms.2017.ArXivPreprArXiv1"
+        ]
+      },
+      "error": null
+    }
+  ],
+  "score_threshold": [
+    {
+      "name": "threshold_0.0",
+      "params": {
+        "query": "transformer attention",
+        "collection": "journal",
+        "top_k": 10,
+        "score_threshold": 0.0
+      },
+      "summary": {
+        "total": 10,
+        "num_returned": 10,
+        "scores": [
+          0.02797067901234568,
+          0.026438310608579978,
+          0.022886949116457313,
+          0.020949469519870527,
+          0.019159852493185827,
+          0.017429623783214943,
+          0.017322291235334714,
+          0.01698161389172625,
+          0.016478696741854634,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_4f03a9b5b085552eb2eb483ec51a2499",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_72b1d5dfecf920ad4ff857e2a6a425fa",
+          "QKLW_33b2d828e18b9e5a6c736e770b5cecd4",
+          "QKLW_677a0d8960ecd531503f2ac169268227",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72"
+        ],
+        "titles": [
+          "",
+          "基于差异化和空间约束的自动图像描述模型",
+          "",
+          "",
+          "",
+          "基于改进Transformer时序算法的区域经济预测",
+          "Transformer神经网络和轴心轨迹在燃机转子故障诊断中的应用",
+          "融合 MobileNetv3 与 Transformer 的钢板缺陷实时检测算法",
+          "",
+          ""
+        ],
+        "keywords": [
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "多头注意力机制",
+            "图像描述",
+            "差异性",
+            "空间约束",
+            "模态融合"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "区域经济预测",
+            "Transformer",
+            "Copula函数",
+            "主成分分析",
+            "多头注意力"
+          ],
+          [
+            "故障诊断",
+            "轴心轨迹",
+            "Transformer神经网络",
+            "独立成分分析",
+            "相对位置编码",
+            "图像识别"
+          ],
+          [
+            "机器视觉",
+            "缺陷检测",
+            "MobileNetv3网络",
+            "Transformer模块"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ]
+        ],
+        "content_preview": [
+          "Fig. 3. Two successive Swin Transformer Layers. W-MSA and SW-MSA are multi-head self-attention modules with regular and ",
+          "![FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg](FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg)\n*生成描述: A boat sitting in the water",
+          "Fig. 4 shows an example of the shifted window mechanism for computing attention in the Swin Transformer Layer and intra-",
+          "png](EQUATION/zdhxb-ywb202207005/4_4_CROP.png)\n*公式*\n(3)\nThen, the attention function basically computes the dot-product ",
+          "*Fig. 4. An illustration of the shifted window mechanism for computing attention in the Swin Transformer Layer, intra-do",
+          "## 1  基础知识  \n### 1.1  Transformer模型\nTransformer模型使用自注意力结构替代了自然语言任务中常用的循环神经网络( recurrent neural network,RNN)结构.相比于 RNN结构,",
+          "与卷积神经网络、循环神经网络等模型不同, Transformer中单纯的 sel-attention机制无法捕捉输入的顺序,即无法区分位置信息。针对该问题, Transformer神经网络提出者的解决方案是加入绝对位置编码(Position",
+          "![FIGURE/jsjjczzxt202312002/5_0_CROP.png](FIGURE/jsjjczzxt202312002/5_0_CROP.png)\n*图4Transformer模块结构图*\n为了满足使用Transformer",
+          "doi:10.1109/TGRS.2018.2886643. Shi, Q., M. Liu, S. Li, X. Liu, F. Wang, and L. Zhang. 2021.“A Deeply Supervised Attentio",
+          "(4) where Wo,Wk,Wv E RCxd are learnable parameters of three linear projection layers, d is the dimension of the query, k"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "threshold_0.01",
+      "params": {
+        "query": "transformer attention",
+        "collection": "journal",
+        "top_k": 10,
+        "score_threshold": 0.01
+      },
+      "summary": {
+        "total": 10,
+        "num_returned": 10,
+        "scores": [
+          0.02797067901234568,
+          0.026438310608579978,
+          0.022886949116457313,
+          0.020949469519870527,
+          0.019159852493185827,
+          0.017429623783214943,
+          0.017322291235334714,
+          0.01698161389172625,
+          0.016478696741854634,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_4f03a9b5b085552eb2eb483ec51a2499",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_72b1d5dfecf920ad4ff857e2a6a425fa",
+          "QKLW_33b2d828e18b9e5a6c736e770b5cecd4",
+          "QKLW_677a0d8960ecd531503f2ac169268227",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72"
+        ],
+        "titles": [
+          "",
+          "基于差异化和空间约束的自动图像描述模型",
+          "",
+          "",
+          "",
+          "基于改进Transformer时序算法的区域经济预测",
+          "Transformer神经网络和轴心轨迹在燃机转子故障诊断中的应用",
+          "融合 MobileNetv3 与 Transformer 的钢板缺陷实时检测算法",
+          "",
+          ""
+        ],
+        "keywords": [
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "多头注意力机制",
+            "图像描述",
+            "差异性",
+            "空间约束",
+            "模态融合"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "区域经济预测",
+            "Transformer",
+            "Copula函数",
+            "主成分分析",
+            "多头注意力"
+          ],
+          [
+            "故障诊断",
+            "轴心轨迹",
+            "Transformer神经网络",
+            "独立成分分析",
+            "相对位置编码",
+            "图像识别"
+          ],
+          [
+            "机器视觉",
+            "缺陷检测",
+            "MobileNetv3网络",
+            "Transformer模块"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ]
+        ],
+        "content_preview": [
+          "Fig. 3. Two successive Swin Transformer Layers. W-MSA and SW-MSA are multi-head self-attention modules with regular and ",
+          "![FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg](FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg)\n*生成描述: A boat sitting in the water",
+          "Fig. 4 shows an example of the shifted window mechanism for computing attention in the Swin Transformer Layer and intra-",
+          "png](EQUATION/zdhxb-ywb202207005/4_4_CROP.png)\n*公式*\n(3)\nThen, the attention function basically computes the dot-product ",
+          "*Fig. 4. An illustration of the shifted window mechanism for computing attention in the Swin Transformer Layer, intra-do",
+          "## 1  基础知识  \n### 1.1  Transformer模型\nTransformer模型使用自注意力结构替代了自然语言任务中常用的循环神经网络( recurrent neural network,RNN)结构.相比于 RNN结构,",
+          "与卷积神经网络、循环神经网络等模型不同, Transformer中单纯的 sel-attention机制无法捕捉输入的顺序,即无法区分位置信息。针对该问题, Transformer神经网络提出者的解决方案是加入绝对位置编码(Position",
+          "![FIGURE/jsjjczzxt202312002/5_0_CROP.png](FIGURE/jsjjczzxt202312002/5_0_CROP.png)\n*图4Transformer模块结构图*\n为了满足使用Transformer",
+          "doi:10.1109/TGRS.2018.2886643. Shi, Q., M. Liu, S. Li, X. Liu, F. Wang, and L. Zhang. 2021.“A Deeply Supervised Attentio",
+          "(4) where Wo,Wk,Wv E RCxd are learnable parameters of three linear projection layers, d is the dimension of the query, k"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "threshold_0.02",
+      "params": {
+        "query": "transformer attention",
+        "collection": "journal",
+        "top_k": 10,
+        "score_threshold": 0.02
+      },
+      "summary": {
+        "total": 10,
+        "num_returned": 10,
+        "scores": [
+          0.02797067901234568,
+          0.026438310608579978,
+          0.022886949116457313,
+          0.020949469519870527,
+          0.019159852493185827,
+          0.017429623783214943,
+          0.017322291235334714,
+          0.01698161389172625,
+          0.016478696741854634,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_4f03a9b5b085552eb2eb483ec51a2499",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_72b1d5dfecf920ad4ff857e2a6a425fa",
+          "QKLW_33b2d828e18b9e5a6c736e770b5cecd4",
+          "QKLW_677a0d8960ecd531503f2ac169268227",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72"
+        ],
+        "titles": [
+          "",
+          "基于差异化和空间约束的自动图像描述模型",
+          "",
+          "",
+          "",
+          "基于改进Transformer时序算法的区域经济预测",
+          "Transformer神经网络和轴心轨迹在燃机转子故障诊断中的应用",
+          "融合 MobileNetv3 与 Transformer 的钢板缺陷实时检测算法",
+          "",
+          ""
+        ],
+        "keywords": [
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "多头注意力机制",
+            "图像描述",
+            "差异性",
+            "空间约束",
+            "模态融合"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "区域经济预测",
+            "Transformer",
+            "Copula函数",
+            "主成分分析",
+            "多头注意力"
+          ],
+          [
+            "故障诊断",
+            "轴心轨迹",
+            "Transformer神经网络",
+            "独立成分分析",
+            "相对位置编码",
+            "图像识别"
+          ],
+          [
+            "机器视觉",
+            "缺陷检测",
+            "MobileNetv3网络",
+            "Transformer模块"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ]
+        ],
+        "content_preview": [
+          "Fig. 3. Two successive Swin Transformer Layers. W-MSA and SW-MSA are multi-head self-attention modules with regular and ",
+          "![FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg](FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg)\n*生成描述: A boat sitting in the water",
+          "Fig. 4 shows an example of the shifted window mechanism for computing attention in the Swin Transformer Layer and intra-",
+          "png](EQUATION/zdhxb-ywb202207005/4_4_CROP.png)\n*公式*\n(3)\nThen, the attention function basically computes the dot-product ",
+          "*Fig. 4. An illustration of the shifted window mechanism for computing attention in the Swin Transformer Layer, intra-do",
+          "## 1  基础知识  \n### 1.1  Transformer模型\nTransformer模型使用自注意力结构替代了自然语言任务中常用的循环神经网络( recurrent neural network,RNN)结构.相比于 RNN结构,",
+          "与卷积神经网络、循环神经网络等模型不同, Transformer中单纯的 sel-attention机制无法捕捉输入的顺序,即无法区分位置信息。针对该问题, Transformer神经网络提出者的解决方案是加入绝对位置编码(Position",
+          "![FIGURE/jsjjczzxt202312002/5_0_CROP.png](FIGURE/jsjjczzxt202312002/5_0_CROP.png)\n*图4Transformer模块结构图*\n为了满足使用Transformer",
+          "doi:10.1109/TGRS.2018.2886643. Shi, Q., M. Liu, S. Li, X. Liu, F. Wang, and L. Zhang. 2021.“A Deeply Supervised Attentio",
+          "(4) where Wo,Wk,Wv E RCxd are learnable parameters of three linear projection layers, d is the dimension of the query, k"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "threshold_0.03",
+      "params": {
+        "query": "transformer attention",
+        "collection": "journal",
+        "top_k": 10,
+        "score_threshold": 0.03
+      },
+      "summary": {
+        "total": 10,
+        "num_returned": 10,
+        "scores": [
+          0.02797067901234568,
+          0.026438310608579978,
+          0.022886949116457313,
+          0.020949469519870527,
+          0.019159852493185827,
+          0.017429623783214943,
+          0.017322291235334714,
+          0.01698161389172625,
+          0.016478696741854634,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_4f03a9b5b085552eb2eb483ec51a2499",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_72b1d5dfecf920ad4ff857e2a6a425fa",
+          "QKLW_33b2d828e18b9e5a6c736e770b5cecd4",
+          "QKLW_677a0d8960ecd531503f2ac169268227",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72"
+        ],
+        "titles": [
+          "",
+          "基于差异化和空间约束的自动图像描述模型",
+          "",
+          "",
+          "",
+          "基于改进Transformer时序算法的区域经济预测",
+          "Transformer神经网络和轴心轨迹在燃机转子故障诊断中的应用",
+          "融合 MobileNetv3 与 Transformer 的钢板缺陷实时检测算法",
+          "",
+          ""
+        ],
+        "keywords": [
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "多头注意力机制",
+            "图像描述",
+            "差异性",
+            "空间约束",
+            "模态融合"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "区域经济预测",
+            "Transformer",
+            "Copula函数",
+            "主成分分析",
+            "多头注意力"
+          ],
+          [
+            "故障诊断",
+            "轴心轨迹",
+            "Transformer神经网络",
+            "独立成分分析",
+            "相对位置编码",
+            "图像识别"
+          ],
+          [
+            "机器视觉",
+            "缺陷检测",
+            "MobileNetv3网络",
+            "Transformer模块"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ]
+        ],
+        "content_preview": [
+          "Fig. 3. Two successive Swin Transformer Layers. W-MSA and SW-MSA are multi-head self-attention modules with regular and ",
+          "![FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg](FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg)\n*生成描述: A boat sitting in the water",
+          "Fig. 4 shows an example of the shifted window mechanism for computing attention in the Swin Transformer Layer and intra-",
+          "png](EQUATION/zdhxb-ywb202207005/4_4_CROP.png)\n*公式*\n(3)\nThen, the attention function basically computes the dot-product ",
+          "*Fig. 4. An illustration of the shifted window mechanism for computing attention in the Swin Transformer Layer, intra-do",
+          "## 1  基础知识  \n### 1.1  Transformer模型\nTransformer模型使用自注意力结构替代了自然语言任务中常用的循环神经网络( recurrent neural network,RNN)结构.相比于 RNN结构,",
+          "与卷积神经网络、循环神经网络等模型不同, Transformer中单纯的 sel-attention机制无法捕捉输入的顺序,即无法区分位置信息。针对该问题, Transformer神经网络提出者的解决方案是加入绝对位置编码(Position",
+          "![FIGURE/jsjjczzxt202312002/5_0_CROP.png](FIGURE/jsjjczzxt202312002/5_0_CROP.png)\n*图4Transformer模块结构图*\n为了满足使用Transformer",
+          "doi:10.1109/TGRS.2018.2886643. Shi, Q., M. Liu, S. Li, X. Liu, F. Wang, and L. Zhang. 2021.“A Deeply Supervised Attentio",
+          "(4) where Wo,Wk,Wv E RCxd are learnable parameters of three linear projection layers, d is the dimension of the query, k"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "threshold_0.05",
+      "params": {
+        "query": "transformer attention",
+        "collection": "journal",
+        "top_k": 10,
+        "score_threshold": 0.05
+      },
+      "summary": {
+        "total": 10,
+        "num_returned": 10,
+        "scores": [
+          0.02797067901234568,
+          0.026438310608579978,
+          0.022886949116457313,
+          0.020949469519870527,
+          0.019159852493185827,
+          0.017573054649537376,
+          0.017322291235334714,
+          0.01698161389172625,
+          0.016478696741854634,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_4f03a9b5b085552eb2eb483ec51a2499",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_72b1d5dfecf920ad4ff857e2a6a425fa",
+          "QKLW_33b2d828e18b9e5a6c736e770b5cecd4",
+          "QKLW_677a0d8960ecd531503f2ac169268227",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72"
+        ],
+        "titles": [
+          "",
+          "基于差异化和空间约束的自动图像描述模型",
+          "",
+          "",
+          "",
+          "基于改进Transformer时序算法的区域经济预测",
+          "Transformer神经网络和轴心轨迹在燃机转子故障诊断中的应用",
+          "融合 MobileNetv3 与 Transformer 的钢板缺陷实时检测算法",
+          "",
+          ""
+        ],
+        "keywords": [
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "多头注意力机制",
+            "图像描述",
+            "差异性",
+            "空间约束",
+            "模态融合"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "区域经济预测",
+            "Transformer",
+            "Copula函数",
+            "主成分分析",
+            "多头注意力"
+          ],
+          [
+            "故障诊断",
+            "轴心轨迹",
+            "Transformer神经网络",
+            "独立成分分析",
+            "相对位置编码",
+            "图像识别"
+          ],
+          [
+            "机器视觉",
+            "缺陷检测",
+            "MobileNetv3网络",
+            "Transformer模块"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ]
+        ],
+        "content_preview": [
+          "Fig. 3. Two successive Swin Transformer Layers. W-MSA and SW-MSA are multi-head self-attention modules with regular and ",
+          "![FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg](FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg)\n*生成描述: A boat sitting in the water",
+          "Fig. 4 shows an example of the shifted window mechanism for computing attention in the Swin Transformer Layer and intra-",
+          "png](EQUATION/zdhxb-ywb202207005/4_4_CROP.png)\n*公式*\n(3)\nThen, the attention function basically computes the dot-product ",
+          "*Fig. 4. An illustration of the shifted window mechanism for computing attention in the Swin Transformer Layer, intra-do",
+          "## 1  基础知识  \n### 1.1  Transformer模型\nTransformer模型使用自注意力结构替代了自然语言任务中常用的循环神经网络( recurrent neural network,RNN)结构.相比于 RNN结构,",
+          "与卷积神经网络、循环神经网络等模型不同, Transformer中单纯的 sel-attention机制无法捕捉输入的顺序,即无法区分位置信息。针对该问题, Transformer神经网络提出者的解决方案是加入绝对位置编码(Position",
+          "![FIGURE/jsjjczzxt202312002/5_0_CROP.png](FIGURE/jsjjczzxt202312002/5_0_CROP.png)\n*图4Transformer模块结构图*\n为了满足使用Transformer",
+          "doi:10.1109/TGRS.2018.2886643. Shi, Q., M. Liu, S. Li, X. Liu, F. Wang, and L. Zhang. 2021.“A Deeply Supervised Attentio",
+          "(4) where Wo,Wk,Wv E RCxd are learnable parameters of three linear projection layers, d is the dimension of the query, k"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "threshold_0.1",
+      "params": {
+        "query": "transformer attention",
+        "collection": "journal",
+        "top_k": 10,
+        "score_threshold": 0.1
+      },
+      "summary": {
+        "total": 10,
+        "num_returned": 10,
+        "scores": [
+          0.02797067901234568,
+          0.026438310608579978,
+          0.022886949116457313,
+          0.020949469519870527,
+          0.019159852493185827,
+          0.017429623783214943,
+          0.017322291235334714,
+          0.01698161389172625,
+          0.016478696741854634,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_4f03a9b5b085552eb2eb483ec51a2499",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_72b1d5dfecf920ad4ff857e2a6a425fa",
+          "QKLW_33b2d828e18b9e5a6c736e770b5cecd4",
+          "QKLW_677a0d8960ecd531503f2ac169268227",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72"
+        ],
+        "titles": [
+          "",
+          "基于差异化和空间约束的自动图像描述模型",
+          "",
+          "",
+          "",
+          "基于改进Transformer时序算法的区域经济预测",
+          "Transformer神经网络和轴心轨迹在燃机转子故障诊断中的应用",
+          "融合 MobileNetv3 与 Transformer 的钢板缺陷实时检测算法",
+          "",
+          ""
+        ],
+        "keywords": [
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "多头注意力机制",
+            "图像描述",
+            "差异性",
+            "空间约束",
+            "模态融合"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "区域经济预测",
+            "Transformer",
+            "Copula函数",
+            "主成分分析",
+            "多头注意力"
+          ],
+          [
+            "故障诊断",
+            "轴心轨迹",
+            "Transformer神经网络",
+            "独立成分分析",
+            "相对位置编码",
+            "图像识别"
+          ],
+          [
+            "机器视觉",
+            "缺陷检测",
+            "MobileNetv3网络",
+            "Transformer模块"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ]
+        ],
+        "content_preview": [
+          "Fig. 3. Two successive Swin Transformer Layers. W-MSA and SW-MSA are multi-head self-attention modules with regular and ",
+          "![FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg](FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg)\n*生成描述: A boat sitting in the water",
+          "Fig. 4 shows an example of the shifted window mechanism for computing attention in the Swin Transformer Layer and intra-",
+          "png](EQUATION/zdhxb-ywb202207005/4_4_CROP.png)\n*公式*\n(3)\nThen, the attention function basically computes the dot-product ",
+          "*Fig. 4. An illustration of the shifted window mechanism for computing attention in the Swin Transformer Layer, intra-do",
+          "## 1  基础知识  \n### 1.1  Transformer模型\nTransformer模型使用自注意力结构替代了自然语言任务中常用的循环神经网络( recurrent neural network,RNN)结构.相比于 RNN结构,",
+          "与卷积神经网络、循环神经网络等模型不同, Transformer中单纯的 sel-attention机制无法捕捉输入的顺序,即无法区分位置信息。针对该问题, Transformer神经网络提出者的解决方案是加入绝对位置编码(Position",
+          "![FIGURE/jsjjczzxt202312002/5_0_CROP.png](FIGURE/jsjjczzxt202312002/5_0_CROP.png)\n*图4Transformer模块结构图*\n为了满足使用Transformer",
+          "doi:10.1109/TGRS.2018.2886643. Shi, Q., M. Liu, S. Li, X. Liu, F. Wang, and L. Zhang. 2021.“A Deeply Supervised Attentio",
+          "(4) where Wo,Wk,Wv E RCxd are learnable parameters of three linear projection layers, d is the dimension of the query, k"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "threshold_0.2",
+      "params": {
+        "query": "transformer attention",
+        "collection": "journal",
+        "top_k": 10,
+        "score_threshold": 0.2
+      },
+      "summary": {
+        "total": 10,
+        "num_returned": 10,
+        "scores": [
+          0.02797067901234568,
+          0.026438310608579978,
+          0.022886949116457313,
+          0.020949469519870527,
+          0.019159852493185827,
+          0.017429623783214943,
+          0.017322291235334714,
+          0.01698161389172625,
+          0.016478696741854634,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_4f03a9b5b085552eb2eb483ec51a2499",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_72b1d5dfecf920ad4ff857e2a6a425fa",
+          "QKLW_33b2d828e18b9e5a6c736e770b5cecd4",
+          "QKLW_677a0d8960ecd531503f2ac169268227",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72"
+        ],
+        "titles": [
+          "",
+          "基于差异化和空间约束的自动图像描述模型",
+          "",
+          "",
+          "",
+          "基于改进Transformer时序算法的区域经济预测",
+          "Transformer神经网络和轴心轨迹在燃机转子故障诊断中的应用",
+          "融合 MobileNetv3 与 Transformer 的钢板缺陷实时检测算法",
+          "",
+          ""
+        ],
+        "keywords": [
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "多头注意力机制",
+            "图像描述",
+            "差异性",
+            "空间约束",
+            "模态融合"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "区域经济预测",
+            "Transformer",
+            "Copula函数",
+            "主成分分析",
+            "多头注意力"
+          ],
+          [
+            "故障诊断",
+            "轴心轨迹",
+            "Transformer神经网络",
+            "独立成分分析",
+            "相对位置编码",
+            "图像识别"
+          ],
+          [
+            "机器视觉",
+            "缺陷检测",
+            "MobileNetv3网络",
+            "Transformer模块"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ]
+        ],
+        "content_preview": [
+          "Fig. 3. Two successive Swin Transformer Layers. W-MSA and SW-MSA are multi-head self-attention modules with regular and ",
+          "![FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg](FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg)\n*生成描述: A boat sitting in the water",
+          "Fig. 4 shows an example of the shifted window mechanism for computing attention in the Swin Transformer Layer and intra-",
+          "png](EQUATION/zdhxb-ywb202207005/4_4_CROP.png)\n*公式*\n(3)\nThen, the attention function basically computes the dot-product ",
+          "*Fig. 4. An illustration of the shifted window mechanism for computing attention in the Swin Transformer Layer, intra-do",
+          "## 1  基础知识  \n### 1.1  Transformer模型\nTransformer模型使用自注意力结构替代了自然语言任务中常用的循环神经网络( recurrent neural network,RNN)结构.相比于 RNN结构,",
+          "与卷积神经网络、循环神经网络等模型不同, Transformer中单纯的 sel-attention机制无法捕捉输入的顺序,即无法区分位置信息。针对该问题, Transformer神经网络提出者的解决方案是加入绝对位置编码(Position",
+          "![FIGURE/jsjjczzxt202312002/5_0_CROP.png](FIGURE/jsjjczzxt202312002/5_0_CROP.png)\n*图4Transformer模块结构图*\n为了满足使用Transformer",
+          "doi:10.1109/TGRS.2018.2886643. Shi, Q., M. Liu, S. Li, X. Liu, F. Wang, and L. Zhang. 2021.“A Deeply Supervised Attentio",
+          "(4) where Wo,Wk,Wv E RCxd are learnable parameters of three linear projection layers, d is the dimension of the query, k"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "threshold_0.5",
+      "params": {
+        "query": "transformer attention",
+        "collection": "journal",
+        "top_k": 10,
+        "score_threshold": 0.5
+      },
+      "summary": {
+        "total": 10,
+        "num_returned": 10,
+        "scores": [
+          0.02797067901234568,
+          0.026438310608579978,
+          0.022886949116457313,
+          0.020949469519870527,
+          0.019159852493185827,
+          0.017429623783214943,
+          0.017322291235334714,
+          0.01698161389172625,
+          0.016478696741854634,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_4f03a9b5b085552eb2eb483ec51a2499",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_a9b6e213ea01e8165f24048c80d53fc8",
+          "QKLW_72b1d5dfecf920ad4ff857e2a6a425fa",
+          "QKLW_33b2d828e18b9e5a6c736e770b5cecd4",
+          "QKLW_677a0d8960ecd531503f2ac169268227",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72",
+          "QKLW_2ba50db1c11b2635df2dc42c8d614b72"
+        ],
+        "titles": [
+          "",
+          "基于差异化和空间约束的自动图像描述模型",
+          "",
+          "",
+          "",
+          "基于改进Transformer时序算法的区域经济预测",
+          "Transformer神经网络和轴心轨迹在燃机转子故障诊断中的应用",
+          "融合 MobileNetv3 与 Transformer 的钢板缺陷实时检测算法",
+          "",
+          ""
+        ],
+        "keywords": [
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "多头注意力机制",
+            "图像描述",
+            "差异性",
+            "空间约束",
+            "模态融合"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "Cross-domainlong-rangelearning",
+            "imagefusion",
+            "Swintransformer"
+          ],
+          [
+            "区域经济预测",
+            "Transformer",
+            "Copula函数",
+            "主成分分析",
+            "多头注意力"
+          ],
+          [
+            "故障诊断",
+            "轴心轨迹",
+            "Transformer神经网络",
+            "独立成分分析",
+            "相对位置编码",
+            "图像识别"
+          ],
+          [
+            "机器视觉",
+            "缺陷检测",
+            "MobileNetv3网络",
+            "Transformer模块"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ],
+          [
+            "Changedetection(CD)",
+            "Siamesetransformers",
+            "attentionmechanism",
+            "semantictoken",
+            "temporalfeaturefusion"
+          ]
+        ],
+        "content_preview": [
+          "Fig. 3. Two successive Swin Transformer Layers. W-MSA and SW-MSA are multi-head self-attention modules with regular and ",
+          "![FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg](FIGURE/bjhkhtdxxb202402011/5_R8_ORIG.jpg)\n*生成描述: A boat sitting in the water",
+          "Fig. 4 shows an example of the shifted window mechanism for computing attention in the Swin Transformer Layer and intra-",
+          "png](EQUATION/zdhxb-ywb202207005/4_4_CROP.png)\n*公式*\n(3)\nThen, the attention function basically computes the dot-product ",
+          "*Fig. 4. An illustration of the shifted window mechanism for computing attention in the Swin Transformer Layer, intra-do",
+          "## 1  基础知识  \n### 1.1  Transformer模型\nTransformer模型使用自注意力结构替代了自然语言任务中常用的循环神经网络( recurrent neural network,RNN)结构.相比于 RNN结构,",
+          "与卷积神经网络、循环神经网络等模型不同, Transformer中单纯的 sel-attention机制无法捕捉输入的顺序,即无法区分位置信息。针对该问题, Transformer神经网络提出者的解决方案是加入绝对位置编码(Position",
+          "![FIGURE/jsjjczzxt202312002/5_0_CROP.png](FIGURE/jsjjczzxt202312002/5_0_CROP.png)\n*图4Transformer模块结构图*\n为了满足使用Transformer",
+          "doi:10.1109/TGRS.2018.2886643. Shi, Q., M. Liu, S. Li, X. Liu, F. Wang, and L. Zhang. 2021.“A Deeply Supervised Attentio",
+          "(4) where Wo,Wk,Wv E RCxd are learnable parameters of three linear projection layers, d is the dimension of the query, k"
+        ]
+      },
+      "error": null
+    }
+  ],
+  "rerank": [
+    {
+      "name": "rerank_False",
+      "params": {
+        "query": "large language model emergent abilities",
+        "collection": "journal",
+        "top_k": 5,
+        "enable_rerank": false
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.022495532429307262,
+          0.021028951486697964,
+          0.01958098307816277,
+          0.01639344262295082,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_1d8962b76be197911646b414308948d7",
+          "QKLW_8c99243239adcdd0140e5c3a0f86330d",
+          "QKLW_1d8962b76be197911646b414308948d7",
+          "QKLW_d7fd7688efc7a22ff91b65bf37efea74",
+          "QKLW_20124d2666f0e4d154d478f79f27670e"
+        ],
+        "titles": [
+          "自然语言提示驱动的智能信息分析模式研究",
+          "大语言模型对批评隐喻分析中隐喻识别的应用性研究",
+          "自然语言提示驱动的智能信息分析模式研究",
+          "一种基于深度学习的恶意代码克隆检测技术",
+          "基于人工神经网络的高分五号高光谱影像悬浮泥沙浓度反演方法"
+        ],
+        "keywords": [
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ],
+          [
+            "大语言模型",
+            "ChatGPT",
+            "批评隐喻分析",
+            "隐喻识别",
+            "隐喻阐释",
+            "隐喻说明"
+          ],
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ],
+          [
+            "深度学习",
+            "高级持续性威胁(APT)组织",
+            "克隆检测",
+            "控制流图(CFG)",
+            "系统函数调用图"
+          ],
+          [
+            "神经网络校正器",
+            "机器学习",
+            "高光谱",
+            "高分五号卫星",
+            "水质",
+            "悬浮泥沙浓度"
+          ]
+        ],
+        "content_preview": [
+          "## Research on the Intelligent Information Analysis Mode Driven by Natural Language Prompting\nLei Ming\n(School of Inform",
+          "Key words : large language models; ChatGPT; critical metaphor analysis; metaphor identification; metaphor interpretation",
+          "Keywords: intelligent information analysis; large language model; natural language prompting; human-in-the-loop; prompt ",
+          "[6] GOSTEV A,KUZNETSOV I.Stuxnet/Duqu:The evolution of drivers[EB/OL].(2011-12-28)[2020-08-01].http:∥www. securelist.com",
+          "## 4 Conclusion\nA</sub><sup>T</sup><sub>N</sub><sup>h</sup><sub>N</sub><sup>is</sup><sub>c</sub><sup>s</sup><sub>a</sub>"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "rerank_True",
+      "params": {
+        "query": "large language model emergent abilities",
+        "collection": "journal",
+        "top_k": 5,
+        "enable_rerank": true
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.609765625,
+          0.54873046875,
+          0.517236328125,
+          0.51064453125,
+          0.505029296875
+        ],
+        "doc_ids": [
+          "QKLW_1d8962b76be197911646b414308948d7",
+          "QKLW_8c99243239adcdd0140e5c3a0f86330d",
+          "QKLW_1d8962b76be197911646b414308948d7",
+          "QKLW_aadf85d0e07989f0554fee844212ea2c",
+          "QKLW_76917630a97822b5188f7552f3102beb"
+        ],
+        "titles": [
+          "自然语言提示驱动的智能信息分析模式研究",
+          "大语言模型对批评隐喻分析中隐喻识别的应用性研究",
+          "自然语言提示驱动的智能信息分析模式研究",
+          "融合知识图谱和大语言模型的虚假健康信息识别方法研究",
+          "基于VegaPrime和着色语言的模拟器红外成像仿真"
+        ],
+        "keywords": [
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ],
+          [
+            "大语言模型",
+            "ChatGPT",
+            "批评隐喻分析",
+            "隐喻识别",
+            "隐喻阐释",
+            "隐喻说明"
+          ],
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ],
+          [
+            "虚假健康信息",
+            "ChatGPT",
+            "KG-LLM",
+            "机器学习",
+            "知识图谱"
+          ],
+          [
+            "红外成像",
+            "视景仿真",
+            "三维模型",
+            "着色语言",
+            "模拟训练"
+          ]
+        ],
+        "content_preview": [
+          "## Research on the Intelligent Information Analysis Mode Driven by Natural Language Prompting\nLei Ming\n(School of Inform",
+          "Key words : large language models; ChatGPT; critical metaphor analysis; metaphor identification; metaphor interpretation",
+          "Keywords: intelligent information analysis; large language model; natural language prompting; human-in-the-loop; prompt ",
+          "Research on False Health Information Recognition Method Integrating Knowledge Graph\nand Large Language Model\nYang Yaxian",
+          "## Infrared Imaging Simulation of Simulator Based on VegaPrime and Shading Language\nZHOU Xiuzhi,SUN Zhongyun\n(Department"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "cn_rerank_False",
+      "params": {
+        "query": "大语言模型 涌现能力",
+        "collection": "journal",
+        "top_k": 5,
+        "enable_rerank": false
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.032266458495966696,
+          0.03200204813108039,
+          0.031009615384615385,
+          0.030886196246139225,
+          0.03007688828584351
+        ],
+        "doc_ids": [
+          "QKLW_1d8962b76be197911646b414308948d7",
+          "QKLW_1d8962b76be197911646b414308948d7",
+          "QKLW_1d8962b76be197911646b414308948d7",
+          "QKLW_1d8962b76be197911646b414308948d7",
+          "QKLW_1d8962b76be197911646b414308948d7"
+        ],
+        "titles": [
+          "自然语言提示驱动的智能信息分析模式研究",
+          "自然语言提示驱动的智能信息分析模式研究",
+          "自然语言提示驱动的智能信息分析模式研究",
+          "自然语言提示驱动的智能信息分析模式研究",
+          "自然语言提示驱动的智能信息分析模式研究"
+        ],
+        "keywords": [
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ],
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ],
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ],
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ],
+          [
+            "智能信息分析",
+            "大语言模型",
+            "自然语言提示",
+            "人在环路",
+            "提示工程"
+          ]
+        ],
+        "content_preview": [
+          "### 1.3  提示驱动的智能信息分析相关研究\n现有研究就大语言模型赋能信息分析进行了探索,同时揭示了提示驱动的重要性。赵浜等<sup>[6]</sup>从技术层面对国内外大语言模型在情报领域典型任务上进行了测试,认为运用提示工程能够大幅",
+          "#### 3.2.1  自然语言提示驱动的智能信息分析工作流\n1)问题解析和信息规划。由于现阶段大语言模型解决复杂任务的推理能力有限,一般需要将复杂问题拆分为细粒度具体问题<sup>[8]</sup>。本文认为,问题解析需要以信息分析人员为",
+          "1)自然语言提示以自然语言形式驱动大语言模型。大语言模型的提示方法分为软提示和硬提示两大类<sup>[4]</sup>。软提示指可嵌入模型参数学习过程进行更新的向量,实际使用存在不可解释性和闭源大语言模型的不可更新性两方面问题。硬提示就是以",
+          "## 1  提示驱动的智能信息分析  \n### 1.1  大语言模型“预训练+提示+预测” 新范式\nGPT-3及后续工作提出使用提示驱动大语言模型产生预测输出,在下游任务取得了优异表现,标志着大语言模型转向“预训练+提示+预测”新范式<su",
+          "Keywords: intelligent information analysis; large language model; natural language prompting; human-in-the-loop; prompt "
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "cn_rerank_True",
+      "params": {
+        "query": "大语言模型 涌现能力",
+        "collection": "journal",
+        "top_k": 5,
+        "enable_rerank": true
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    }
+  ],
+  "retrieval_config": [
+    {
+      "name": "config_50",
+      "params": {
+        "query": "graph neural network",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_config": 50
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.02946912242686891,
+          0.029138513513513514,
+          0.028404512489927477,
+          0.028309409888357256,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_3909cb76f01375cb7eca18a5323ca0cd",
+          "QKLW_bd1cee28c8b4612d066a163f3b5d84af"
+        ],
+        "titles": [
+          "邻居关系感知的图卷积网络推荐模型",
+          "邻居关系感知的图卷积网络推荐模型",
+          "邻居关系感知的图卷积网络推荐模型",
+          "基于图深度学习的大宗商品价格预测研究",
+          "融合用户偏好的图神经网络推荐模型"
+        ],
+        "keywords": [
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图深度学习",
+            "价格预测",
+            "产业链",
+            "大宗商品"
+          ],
+          [
+            "推荐系统",
+            "知识图谱",
+            "图神经网络",
+            "偏好传播",
+            "个性化推荐"
+          ]
+        ],
+        "content_preview": [
+          "### 1.2 基于邻居关系辅助的GCN推荐模型\n传统基于GCN的推荐模型在执行网络聚合操作时往往忽略了网络中不同邻居之间的差异性,也即邻居关系信息。Wang等人<sup>[20]</sup>基于图注意力网络的思想,提出了 MCCF(mul",
+          "## Neighbor Relation-Aware Graph Convolutional Network for Recommendation\nSUN Aijing, WANG Guoqing\nSchool of Telecommuni",
+          "Key words:graph neural network; neighbor relation; review text; sentiment score; timestamp\n随着互联网的快速普及,信息呈爆发式的增长。面对纷繁杂乱的信",
+          "[11] Zitnik M, Agrawal M, Leskovec J. Modeling polypharmacy side effects with graph convolutional networks[ J]. Bioinfor",
+          "## Graph Neural Network Recommendation Model Integrating User Preferences\nXIONG Zhong-min ,SHU Gui-wen and GUO Huai-yu\nC"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "config_100",
+      "params": {
+        "query": "graph neural network",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_config": 100
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.02946912242686891,
+          0.029138513513513514,
+          0.028404512489927477,
+          0.028309409888357256,
+          0.0277569392348087
+        ],
+        "doc_ids": [
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_3909cb76f01375cb7eca18a5323ca0cd",
+          "QKLW_bd1cee28c8b4612d066a163f3b5d84af"
+        ],
+        "titles": [
+          "邻居关系感知的图卷积网络推荐模型",
+          "邻居关系感知的图卷积网络推荐模型",
+          "邻居关系感知的图卷积网络推荐模型",
+          "基于图深度学习的大宗商品价格预测研究",
+          "融合用户偏好的图神经网络推荐模型"
+        ],
+        "keywords": [
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图深度学习",
+            "价格预测",
+            "产业链",
+            "大宗商品"
+          ],
+          [
+            "推荐系统",
+            "知识图谱",
+            "图神经网络",
+            "偏好传播",
+            "个性化推荐"
+          ]
+        ],
+        "content_preview": [
+          "### 1.2 基于邻居关系辅助的GCN推荐模型\n传统基于GCN的推荐模型在执行网络聚合操作时往往忽略了网络中不同邻居之间的差异性,也即邻居关系信息。Wang等人<sup>[20]</sup>基于图注意力网络的思想,提出了 MCCF(mul",
+          "## Neighbor Relation-Aware Graph Convolutional Network for Recommendation\nSUN Aijing, WANG Guoqing\nSchool of Telecommuni",
+          "Key words:graph neural network; neighbor relation; review text; sentiment score; timestamp\n随着互联网的快速普及,信息呈爆发式的增长。面对纷繁杂乱的信",
+          "[11] Zitnik M, Agrawal M, Leskovec J. Modeling polypharmacy side effects with graph convolutional networks[ J]. Bioinfor",
+          "Keywords Recommendation system ,Knowledge graph ,Graph neural network , Preference propagation , Personalized recommenda"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "config_200",
+      "params": {
+        "query": "graph neural network",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_config": 200
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.02946912242686891,
+          0.029138513513513514,
+          0.028404512489927477,
+          0.028309409888357256,
+          0.0277569392348087
+        ],
+        "doc_ids": [
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_3909cb76f01375cb7eca18a5323ca0cd",
+          "QKLW_bd1cee28c8b4612d066a163f3b5d84af"
+        ],
+        "titles": [
+          "邻居关系感知的图卷积网络推荐模型",
+          "邻居关系感知的图卷积网络推荐模型",
+          "邻居关系感知的图卷积网络推荐模型",
+          "基于图深度学习的大宗商品价格预测研究",
+          "融合用户偏好的图神经网络推荐模型"
+        ],
+        "keywords": [
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图深度学习",
+            "价格预测",
+            "产业链",
+            "大宗商品"
+          ],
+          [
+            "推荐系统",
+            "知识图谱",
+            "图神经网络",
+            "偏好传播",
+            "个性化推荐"
+          ]
+        ],
+        "content_preview": [
+          "### 1.2 基于邻居关系辅助的GCN推荐模型\n传统基于GCN的推荐模型在执行网络聚合操作时往往忽略了网络中不同邻居之间的差异性,也即邻居关系信息。Wang等人<sup>[20]</sup>基于图注意力网络的思想,提出了 MCCF(mul",
+          "## Neighbor Relation-Aware Graph Convolutional Network for Recommendation\nSUN Aijing, WANG Guoqing\nSchool of Telecommuni",
+          "Key words:graph neural network; neighbor relation; review text; sentiment score; timestamp\n随着互联网的快速普及,信息呈爆发式的增长。面对纷繁杂乱的信",
+          "[11] Zitnik M, Agrawal M, Leskovec J. Modeling polypharmacy side effects with graph convolutional networks[ J]. Bioinfor",
+          "Keywords Recommendation system ,Knowledge graph ,Graph neural network , Preference propagation , Personalized recommenda"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "config_300",
+      "params": {
+        "query": "graph neural network",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_config": 300
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.02946912242686891,
+          0.029138513513513514,
+          0.028404512489927477,
+          0.028309409888357256,
+          0.0277569392348087
+        ],
+        "doc_ids": [
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_3909cb76f01375cb7eca18a5323ca0cd",
+          "QKLW_bd1cee28c8b4612d066a163f3b5d84af"
+        ],
+        "titles": [
+          "邻居关系感知的图卷积网络推荐模型",
+          "邻居关系感知的图卷积网络推荐模型",
+          "邻居关系感知的图卷积网络推荐模型",
+          "基于图深度学习的大宗商品价格预测研究",
+          "融合用户偏好的图神经网络推荐模型"
+        ],
+        "keywords": [
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图深度学习",
+            "价格预测",
+            "产业链",
+            "大宗商品"
+          ],
+          [
+            "推荐系统",
+            "知识图谱",
+            "图神经网络",
+            "偏好传播",
+            "个性化推荐"
+          ]
+        ],
+        "content_preview": [
+          "### 1.2 基于邻居关系辅助的GCN推荐模型\n传统基于GCN的推荐模型在执行网络聚合操作时往往忽略了网络中不同邻居之间的差异性,也即邻居关系信息。Wang等人<sup>[20]</sup>基于图注意力网络的思想,提出了 MCCF(mul",
+          "## Neighbor Relation-Aware Graph Convolutional Network for Recommendation\nSUN Aijing, WANG Guoqing\nSchool of Telecommuni",
+          "Key words:graph neural network; neighbor relation; review text; sentiment score; timestamp\n随着互联网的快速普及,信息呈爆发式的增长。面对纷繁杂乱的信",
+          "[11] Zitnik M, Agrawal M, Leskovec J. Modeling polypharmacy side effects with graph convolutional networks[ J]. Bioinfor",
+          "Keywords Recommendation system ,Knowledge graph ,Graph neural network , Preference propagation , Personalized recommenda"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "config_500",
+      "params": {
+        "query": "graph neural network",
+        "collection": "journal",
+        "top_k": 5,
+        "retrieval_config": 500
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.02946912242686891,
+          0.029138513513513514,
+          0.028404512489927477,
+          0.028309409888357256,
+          0.0277569392348087
+        ],
+        "doc_ids": [
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_060218e6543e1bc64bf525ac4ce6220e",
+          "QKLW_3909cb76f01375cb7eca18a5323ca0cd",
+          "QKLW_bd1cee28c8b4612d066a163f3b5d84af"
+        ],
+        "titles": [
+          "邻居关系感知的图卷积网络推荐模型",
+          "邻居关系感知的图卷积网络推荐模型",
+          "邻居关系感知的图卷积网络推荐模型",
+          "基于图深度学习的大宗商品价格预测研究",
+          "融合用户偏好的图神经网络推荐模型"
+        ],
+        "keywords": [
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图神经网络",
+            "邻居关系",
+            "评论文本",
+            "情感倾向",
+            "评分时间"
+          ],
+          [
+            "图深度学习",
+            "价格预测",
+            "产业链",
+            "大宗商品"
+          ],
+          [
+            "推荐系统",
+            "知识图谱",
+            "图神经网络",
+            "偏好传播",
+            "个性化推荐"
+          ]
+        ],
+        "content_preview": [
+          "### 1.2 基于邻居关系辅助的GCN推荐模型\n传统基于GCN的推荐模型在执行网络聚合操作时往往忽略了网络中不同邻居之间的差异性,也即邻居关系信息。Wang等人<sup>[20]</sup>基于图注意力网络的思想,提出了 MCCF(mul",
+          "## Neighbor Relation-Aware Graph Convolutional Network for Recommendation\nSUN Aijing, WANG Guoqing\nSchool of Telecommuni",
+          "Key words:graph neural network; neighbor relation; review text; sentiment score; timestamp\n随着互联网的快速普及,信息呈爆发式的增长。面对纷繁杂乱的信",
+          "[11] Zitnik M, Agrawal M, Leskovec J. Modeling polypharmacy side effects with graph convolutional networks[ J]. Bioinfor",
+          "Keywords Recommendation system ,Knowledge graph ,Graph neural network , Preference propagation , Personalized recommenda"
+        ]
+      },
+      "error": null
+    }
+  ],
+  "filters": [
+    {
+      "name": "no_filter",
+      "params": {
+        "query": "deep learning",
+        "collection": "journal",
+        "top_k": 5,
+        "filters": null
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.017174245584758725,
+          0.01639344262295082,
+          0.01639344262295082,
+          0.016129032258064516,
+          0.016129032258064516
+        ],
+        "doc_ids": [
+          "QKLW_e1049abaaf7d8215f621d41e04dbe1cf",
+          "QKLW_f24a38e0ce50cacc1dd3a82a3ed2f06f",
+          "QKLW_20124d2666f0e4d154d478f79f27670e",
+          "QKLW_a0496538dd497fd04f0836fcf35a78f1",
+          "QKLW_20124d2666f0e4d154d478f79f27670e"
+        ],
+        "titles": [
+          "基于宽浅稠密网络的无人驾驶汽车交通标志牌识别",
+          "我国深度学习研究二十年透视",
+          "基于人工神经网络的高分五号高光谱影像悬浮泥沙浓度反演方法",
+          "深度学习在油气管道漏磁检测领域的应用",
+          "基于人工神经网络的高分五号高光谱影像悬浮泥沙浓度反演方法"
+        ],
+        "keywords": [
+          [
+            "无人驾驶",
+            "交通标志牌识别",
+            "深度学习",
+            "深层卷积神经网络",
+            "稠密网络"
+          ],
+          [
+            "学习科学",
+            "深度学习",
+            "研究透视",
+            "发展脉络"
+          ],
+          [
+            "神经网络校正器",
+            "机器学习",
+            "高光谱",
+            "高分五号卫星",
+            "水质",
+            "悬浮泥沙浓度"
+          ],
+          [
+            "深度学习",
+            "油气管道",
+            "漏磁检测",
+            "发展趋势"
+          ],
+          [
+            "神经网络校正器",
+            "机器学习",
+            "高光谱",
+            "高分五号卫星",
+            "水质",
+            "悬浮泥沙浓度"
+          ]
+        ],
+        "content_preview": [
+          "Key words: Autonomous driving, Traffic sign recognition, Deep learning, Deep convolution neural network, Dense network",
+          "The ﬁndings are: ①The development of deep learning research in China can be summarized into three stages; the early budd",
+          "## 4 Conclusion\nA</sub><sup>T</sup><sub>N</sub><sup>h</sup><sub>N</sub><sup>is</sup><sub>c</sub><sup>s</sup><sub>a</sub>",
+          "In recent years, many scholars have applied deep learning to the data analysis of pipeline leakage detection, and have a",
+          "<sup>ti</sup><sub>I</sub><sup>v</sup><sub>n</sub><sup>at</sup><sub>t</sub><sup>i</sup><sub>h</sub><sup>o</sup><sub>e</su"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "year_2023",
+      "params": {
+        "query": "deep learning",
+        "collection": "journal",
+        "top_k": 5,
+        "filters": {
+          "year": {
+            "gte": 2023
+          }
+        }
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "year_2020_2022",
+      "params": {
+        "query": "deep learning",
+        "collection": "journal",
+        "top_k": 5,
+        "filters": {
+          "year": {
+            "gte": 2020,
+            "lte": 2022
+          }
+        }
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "year_2024",
+      "params": {
+        "query": "deep learning",
+        "collection": "journal",
+        "top_k": 5,
+        "filters": {
+          "year": {
+            "gte": 2024
+          }
+        }
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    }
+  ],
+  "fetch_paper": [],
+  "combined": [
+    {
+      "name": "LLM reasoning c_baseline",
+      "params": {
+        "query": "LLM reasoning chain-of-thought",
+        "collection": "journal",
+        "retrieval_mode": "hybrid",
+        "enable_rerank": false,
+        "score_threshold": 0.0,
+        "top_k": 5,
+        "retrieval_config": 200
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.01639344262295082,
+          0.01639344262295082,
+          0.016129032258064516,
+          0.016129032258064516,
+          0.015873015873015872
+        ],
+        "doc_ids": [
+          "QKLW_78584ec59936493437bb2053cfb29c9f",
+          "QKLW_f585c69f4450ada79688c81273a41495",
+          "QKLW_8c99243239adcdd0140e5c3a0f86330d",
+          "QKLW_315a12a647fabdd406c431d264126e6f",
+          "QKLW_aadf85d0e07989f0554fee844212ea2c"
+        ],
+        "titles": [
+          "基于混合蚁群算法的冷链电动汽车车辆路径问题",
+          "基于小波分解表面波的涂层平板表面缺陷检测方法研究",
+          "大语言模型对批评隐喻分析中隐喻识别的应用性研究",
+          "雌二醇对非小细胞肺癌A549细胞迁移及侵袭能力的影响",
+          "融合知识图谱和大语言模型的虚假健康信息识别方法研究"
+        ],
+        "keywords": [
+          [
+            "冷链物流",
+            "物流配送",
+            "电动汽车",
+            "车辆路径问题",
+            "蚁群算法"
+          ],
+          [
+            "激光超声",
+            "表面波",
+            "数值研究",
+            "缺陷检测",
+            "小波分解"
+          ],
+          [
+            "大语言模型",
+            "ChatGPT",
+            "批评隐喻分析",
+            "隐喻识别",
+            "隐喻阐释",
+            "隐喻说明"
+          ],
+          [
+            "雌二醇",
+            "雌激素受体β",
+            "非小细胞肺癌",
+            "A549细胞",
+            "细胞迁移",
+            "细胞侵袭"
+          ],
+          [
+            "虚假健康信息",
+            "ChatGPT",
+            "KG-LLM",
+            "机器学习",
+            "知识图谱"
+          ]
+        ],
+        "content_preview": [
+          "## Cold chain electric vehicle routing problem based on hybrid ant colony optimization\nLIU Zhishuo*, LIU Ruosi, CHEN Zhe",
+          "**",
+          "通过运用结合ChatGPT的CMA分析F演讲，本文将 LLM（ChatGPT）运用到 CMA 的隐喻识别中。我们发现ChatGPT除了提高隐喻识别的客观性之外，最大助力是对分析过程起到的启示作用。同时，也遇到3个问题：一是隐喻识别的结果与预",
+          "**",
+          "### 3.2  实验结果\n1)知识图谱可视化。利用 Neo4j图数据库高效的存储和管理能力,对知识图谱进行可视化展示。 构建的虚假信息知识图谱由8706个实体节点和8703条相互关联的信息组成,具体见图4。\n2) KG-LLM运行结果与对"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "LLM reasoning c_dense_rerank",
+      "params": {
+        "query": "LLM reasoning chain-of-thought",
+        "collection": "journal",
+        "retrieval_mode": "dense",
+        "enable_rerank": true,
+        "score_threshold": 0.0,
+        "top_k": 5,
+        "retrieval_config": 200
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "LLM reasoning c_sparse_strict",
+      "params": {
+        "query": "LLM reasoning chain-of-thought",
+        "collection": "journal",
+        "retrieval_mode": "sparse",
+        "enable_rerank": false,
+        "score_threshold": 0.03,
+        "top_k": 5,
+        "retrieval_config": 200
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "LLM reasoning c_hybrid_rerank_strict",
+      "params": {
+        "query": "LLM reasoning chain-of-thought",
+        "collection": "journal",
+        "retrieval_mode": "hybrid",
+        "enable_rerank": true,
+        "score_threshold": 0.02,
+        "top_k": 5,
+        "retrieval_config": 300
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "diffusion model_baseline",
+      "params": {
+        "query": "diffusion model denoising",
+        "collection": "journal",
+        "retrieval_mode": "hybrid",
+        "enable_rerank": false,
+        "score_threshold": 0.0,
+        "top_k": 5,
+        "retrieval_config": 200
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.022189638318670577,
+          0.017655677655677656,
+          0.016638392274566097,
+          0.01639344262295082,
+          0.01639344262295082
+        ],
+        "doc_ids": [
+          "QKLW_cf6da1321dc754ab2f1eaa7e1022d28c",
+          "QKLW_1c15ed4cb544002aaadd71cea2f17d27",
+          "QKLW_1c15ed4cb544002aaadd71cea2f17d27",
+          "QKLW_1c15ed4cb544002aaadd71cea2f17d27",
+          "QKLW_20124d2666f0e4d154d478f79f27670e"
+        ],
+        "titles": [
+          "改进CEEMDAN结合新型小波变换的激光雷达去噪算法",
+          "",
+          "",
+          "",
+          "基于人工神经网络的高分五号高光谱影像悬浮泥沙浓度反演方法"
+        ],
+        "keywords": [
+          [
+            "激光雷达",
+            "去噪",
+            "自适应噪声完备集合经验模态分解",
+            "小波阈值函数"
+          ],
+          [
+            "Machinefaultdiagnosis",
+            "ReproducingkernelHilbertspace(RKHS)",
+            "Regularizationproblem",
+            "Denoisinglayer",
+            "Neuralnetwork"
+          ],
+          [
+            "Machinefaultdiagnosis",
+            "ReproducingkernelHilbertspace(RKHS)",
+            "Regularizationproblem",
+            "Denoisinglayer",
+            "Neuralnetwork"
+          ],
+          [
+            "Machinefaultdiagnosis",
+            "ReproducingkernelHilbertspace(RKHS)",
+            "Regularizationproblem",
+            "Denoisinglayer",
+            "Neuralnetwork"
+          ],
+          [
+            "神经网络校正器",
+            "机器学习",
+            "高光谱",
+            "高分五号卫星",
+            "水质",
+            "悬浮泥沙浓度"
+          ]
+        ],
+        "content_preview": [
+          "Keywords: lidar; denoising; complete ensemble empirical mode decomposition with adaptive noise(CEEMDAN); wavelet thresho",
+          "The remainder of the paper is as follows. In Section 2, we briefly introduce the theoretical basis of the RKHS based den",
+          "## 5 ExperimentandAnalysis\nTo validate the proposed denoising layer for machinery fault diagnosis, the proposed interpre",
+          "(6) Model Training and Validation\nTrain the combined network with the training data set. Update the proposed denoising l",
+          "process d for the imag‐ s <sup>o</sup><sub>te</sub><sup>f</sup><sub>r</sub><sup>3</sup><sub>m</sub><sup>1</sup><sub>s</s"
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "diffusion model_dense_rerank",
+      "params": {
+        "query": "diffusion model denoising",
+        "collection": "journal",
+        "retrieval_mode": "dense",
+        "enable_rerank": true,
+        "score_threshold": 0.0,
+        "top_k": 5,
+        "retrieval_config": 200
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "diffusion model_sparse_strict",
+      "params": {
+        "query": "diffusion model denoising",
+        "collection": "journal",
+        "retrieval_mode": "sparse",
+        "enable_rerank": false,
+        "score_threshold": 0.03,
+        "top_k": 5,
+        "retrieval_config": 200
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "diffusion model_hybrid_rerank_strict",
+      "params": {
+        "query": "diffusion model denoising",
+        "collection": "journal",
+        "retrieval_mode": "hybrid",
+        "enable_rerank": true,
+        "score_threshold": 0.02,
+        "top_k": 5,
+        "retrieval_config": 300
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "contrastive lea_baseline",
+      "params": {
+        "query": "contrastive learning representation",
+        "collection": "journal",
+        "retrieval_mode": "hybrid",
+        "enable_rerank": false,
+        "score_threshold": 0.0,
+        "top_k": 5,
+        "retrieval_config": 200
+      },
+      "summary": {
+        "total": 5,
+        "num_returned": 5,
+        "scores": [
+          0.03200204813108039,
+          0.03177805800756621,
+          0.03149801587301587,
+          0.022803699033207232,
+          0.020578013535760015
+        ],
+        "doc_ids": [
+          "QKLW_46d08d40c20ce825dc0f483c527f61cb",
+          "QKLW_17b5bb94eca68c0e464af53c87118144",
+          "QKLW_a05bd7234731b422094884f7410cc4d3",
+          "QKLW_a05bd7234731b422094884f7410cc4d3",
+          "QKLW_a05bd7234731b422094884f7410cc4d3"
+        ],
+        "titles": [
+          "基于RFB和超网络的跨尺度多层次真实失真图像质量评价方法",
+          "基于改进对比学习和并行融合神经网络的室内WiFi定位算法",
+          "基于自监督学习和二阶表示的小样本图像分类",
+          "基于自监督学习和二阶表示的小样本图像分类",
+          "基于自监督学习和二阶表示的小样本图像分类"
+        ],
+        "keywords": [
+          [
+            "图像质量评价",
+            "无参考",
+            "真实失真",
+            "跨尺度学习",
+            "多特征融合",
+            "双分支特征提取"
+          ],
+          [
+            "室内定位",
+            "对比学习",
+            "卷积神经网络",
+            "长短期记忆",
+            "特征融合"
+          ],
+          [
+            "小样本图像分类",
+            "自监督学习",
+            "有监督学习",
+            "二阶表示",
+            "任务难度指标"
+          ],
+          [
+            "小样本图像分类",
+            "自监督学习",
+            "有监督学习",
+            "二阶表示",
+            "任务难度指标"
+          ],
+          [
+            "小样本图像分类",
+            "自监督学习",
+            "有监督学习",
+            "二阶表示",
+            "任务难度指标"
+          ]
+        ],
+        "content_preview": [
+          "[12] LIU S T, HUANG D, WANG Y H. Receptive field block netfor accurate and fast object detection [C]// Proceedings of th",
+          "![FIGURE/yqyb202401010/2_img150_ORIG.jpg](FIGURE/yqyb202401010/2_img150_ORIG.jpg)\n*图2  改进的对比学习框架 Fig.2  Improved contras",
+          "This paper conducts research along the two key clues of pre-training and meta-learning. The training on the base set is ",
+          "To address the above issues, we first propose a multi-task co-optimization pre-training method. It is based on the contr",
+          "Few-shot learning(FSL)and higher-order representation learning(HoRL) are the major research interests in our laboratory."
+        ]
+      },
+      "error": null
+    },
+    {
+      "name": "contrastive lea_dense_rerank",
+      "params": {
+        "query": "contrastive learning representation",
+        "collection": "journal",
+        "retrieval_mode": "dense",
+        "enable_rerank": true,
+        "score_threshold": 0.0,
+        "top_k": 5,
+        "retrieval_config": 200
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "contrastive lea_sparse_strict",
+      "params": {
+        "query": "contrastive learning representation",
+        "collection": "journal",
+        "retrieval_mode": "sparse",
+        "enable_rerank": false,
+        "score_threshold": 0.03,
+        "top_k": 5,
+        "retrieval_config": 200
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    },
+    {
+      "name": "contrastive lea_hybrid_rerank_strict",
+      "params": {
+        "query": "contrastive learning representation",
+        "collection": "journal",
+        "retrieval_mode": "hybrid",
+        "enable_rerank": true,
+        "score_threshold": 0.02,
+        "top_k": 5,
+        "retrieval_config": 300
+      },
+      "summary": {
+        "total": 0,
+        "num_returned": 0,
+        "scores": [],
+        "doc_ids": [],
+        "titles": [],
+        "keywords": [],
+        "content_preview": []
+      },
+      "error": null
+    }
+  ]
+}

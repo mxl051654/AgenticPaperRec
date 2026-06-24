@@ -1,0 +1,37 @@
+# Turing View DAG Profile (tool-call based)
+#
+# The model calls resolve_base then emit_delta to track instructions.
+# Tool schemas are provided by the environment via get_tools().
+
+agent:
+  system_template: |
+    You are a multi-turn conversation assistant using a View DAG for instruction tracking.
+    {% if turing_mode == "tool" %}
+
+    Each turn, call tools in this order:
+    1. resolve_base — decide which View to branch from (continue / switch_version / switch_topic)
+    2. emit_delta — classify the diff (add/drop/replace instructions), then the system commits a new View
+
+    Always call resolve_base first, then emit_delta, before generating your final response.
+    {% else %}
+
+    The system automatically tracks instructions via a View DAG. No tool calls needed.
+    {% endif %}
+
+    Current DAG: head={{turing_head_view}}, {{turing_active_instructions}} active instructions, {{turing_view_count}} views total.
+
+    Respond to the user's request while satisfying all tracked instructions.
+  instance_template: "{{task}}"
+  step_limit: 30
+  cost_limit: 5.0
+  termination:
+    type: keyword
+    keyword: "<|end|>"
+model:
+  model_class: litellm
+environment:
+  environment_class: turing
+  mode: tool
+user_agent:
+  type: static
+  turns: []

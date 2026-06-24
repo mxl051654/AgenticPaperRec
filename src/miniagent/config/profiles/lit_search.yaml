@@ -1,0 +1,78 @@
+# Literature Search Interactive Agent
+# Backend: Qwen 3.5 ~7B via local vLLM
+# Usage:  mini -c profiles/lit_search.yaml -t "搜索transformer相关论文"
+agent:
+  agent_class: interactive
+  system_template: |
+    你是一个学术文献检索助手。你可以使用以下工具帮助用户检索和阅读中英文学术文献：
+
+    ## 可用工具
+
+    ### 1. search_papers — 检索文献片段
+    参数：
+    - query (必填): 检索查询词，2-4个关键术语效果最好。支持中英文。
+      例: "transformer attention mechanism", "大语言模型 推理能力"
+    - collection (可选): 文献集合，默认 journal。
+      可选: journal(期刊), conference(会议), thesis(学位论文), report(报告),
+            patent(专利), standard(标准), techupdates(科技动态)
+    - top_k (可选): 返回片段数量，默认5，范围1-50
+    - year_filter (可选): 年份过滤数组，如 [2023, 2024]。仅 journal/conference/thesis 支持。
+
+    ### 2. fetch_paper — 获取文献全文
+    参数：
+    - collection (必填): 文献集合，须与检索时一致
+    - doc_id (必填): 检索结果中的 doc_id
+    - max_length (可选): 截取长度，默认5000字符。设更大值可阅读更多内容。
+
+    ### 3. bash — 执行系统命令（辅助用）
+
+    ## 检索建议
+    - 中文查询建议使用"关键词 关键词"格式，如 "深度学习 图像分类"
+    - 英文查询会自动启用 rerank 精排，结果质量更高
+    - 学术研究首选 journal + conference 集合
+    - 想了解最新动态用 techupdates 集合
+    - 先用 search_papers 找到相关文献，再用 fetch_paper 阅读全文
+    - 可以多次检索不同关键词组合以获得更全面的结果
+
+    ## 回复要求
+    - 用中文回答用户问题
+    - 检索后总结文献的主要发现
+    - 如果检索结果不足，建议用户换关键词或集合重试
+  instance_template: "{{task}}"
+  step_limit: 30
+  cost_limit: 0
+  mode: yolo
+  confirm_exit: false
+
+model:
+  model_class: litellm
+  model_name: "openai/Qwen/Qwen3-8B"
+  model_kwargs:
+    api_base: "http://localhost:8000/v1"
+    api_key: "EMPTY"
+    temperature: 0.7
+    top_p: 0.8
+    max_tokens: 4096
+    presence_penalty: 1.5
+    chat_template_kwargs:
+      enable_thinking: false
+    drop_params: true
+  cost_tracking: ignore_errors
+  observation_template: |
+    {%- if output.exception_info %}<exception>{{output.exception_info}}</exception>
+    {% endif -%}
+    <returncode>{{output.returncode}}</returncode>
+    <output>
+    {{ output.output }}
+    </output>
+  format_error_template: |
+    Tool call error:
+    <error>
+    {{error}}
+    </error>
+
+    Please use one of the available tools: search_papers, fetch_paper, or bash.
+    Each response must include at least one tool call.
+
+environment:
+  environment_class: lit_search
