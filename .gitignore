@@ -13,9 +13,8 @@ paper-service-bundle.tar.gz
 ref/
 Academic Paper Search/
 
-# ── 不上传的目录（文档 / 部署构建 / 测试 / 日志 / 数据）──
+# ── 不上传的目录（文档 / 测试 / 日志 / 数据）──
 docs/
-deploy/
 api_test/
 logs/
 data/

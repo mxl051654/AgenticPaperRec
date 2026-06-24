@@ -1,0 +1,25 @@
+# 一键部署：docker compose --env-file ../.env up -d
+# 或用 ../deploy.sh（自动 load 镜像 tar + up）
+services:
+  paper-service:
+    image: paper-service:2.0
+    container_name: paper-service
+    restart: unless-stopped
+    ports:
+      - "8001:8001"
+    environment:
+      # 全部来自 .env（外部 LLM/检索/服务配置）；env_file 注入
+      TZ: ${TZ:-Asia/Shanghai}
+    env_file:
+      - ../.env
+    volumes:
+      - paper-data:/data           # SQLite 持久化（PAPER_SERVICE_DATA_DIR=/data）
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys;sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8001/health',timeout=4).status==200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+
+volumes:
+  paper-data: {}
